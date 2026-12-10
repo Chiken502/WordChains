@@ -1,7 +1,7 @@
 # Word Chains
 current version : v0.6b
 
-Word Chains is a word puzzle game made in Godot 4.7. In it you try to reach the target word by changing only one letter at a time. [Play it now on itch.io](https://chicken502.itch.io/word-chains)
+Word Chains is a word puzzle game made in Godot 4.8. In it you try to reach the target word by changing only one letter at a time. [Play it now on itch.io](https://chicken502.itch.io/word-chains)
 
 ![Game level example, static](ExampleImgs/wideshot.png)
 
