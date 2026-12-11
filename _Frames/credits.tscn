@@ -81,6 +81,7 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -188.0
 grow_horizontal = 2
 grow_vertical = 0
 
@@ -185,20 +186,24 @@ text = "S"
 label_settings = SubResource("LabelSettings_c5orr")
 
 [node name="Title" type="Label" parent="." unique_id=1433060846]
+custom_minimum_size = Vector2(0, 68)
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -118.0
+offset_left = -200.0
 offset_top = 40.0
-offset_right = 118.0
+offset_right = 200.0
 offset_bottom = 108.0
 grow_horizontal = 2
 offset_transform_enabled = true
 mouse_filter = 0
 text = "CREDITS"
 label_settings = ExtResource("3_5ljro")
+horizontal_alignment = 1
 uppercase = true
+resize_font_to_fit = true
+maximum_font_size = 48
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=431682666]
 layout_mode = 1
@@ -217,11 +222,14 @@ offset_transform_enabled = true
 theme_override_constants/separation = 0
 
 [node name="Label" type="Label" parent="VBoxContainer" unique_id=489251859]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 offset_transform_enabled = true
 mouse_filter = 0
 text = "CREDITS_GAME_MADE"
 label_settings = SubResource("LabelSettings_hkiig")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Label2" type="Label" parent="VBoxContainer" unique_id=1602475410]
 layout_mode = 2
@@ -232,11 +240,14 @@ label_settings = SubResource("LabelSettings_sckn6")
 horizontal_alignment = 2
 
 [node name="Label3" type="Label" parent="VBoxContainer" unique_id=1845338050]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 offset_transform_enabled = true
 mouse_filter = 0
 text = "CREDITS_GODOT_SPLASH"
 label_settings = SubResource("LabelSettings_hkiig")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Label4" type="Label" parent="VBoxContainer" unique_id=672674862]
 layout_mode = 2
@@ -247,13 +258,16 @@ label_settings = SubResource("LabelSettings_vo65t")
 horizontal_alignment = 2
 
 [node name="Label5" type="Label" parent="VBoxContainer" unique_id=962414310]
-custom_minimum_size = Vector2(50, 0)
+custom_minimum_size = Vector2(50, 92)
 layout_mode = 2
 offset_transform_enabled = true
 mouse_filter = 0
 text = "CREDITS_GODOT_SPLASH_SOUNDS"
 label_settings = SubResource("LabelSettings_hkiig")
 autowrap_mode = 3
+resize_font_to_fit = true
+minimum_font_size = 26
+maximum_font_size = 40
 
 [node name="Label6" type="Label" parent="VBoxContainer" unique_id=1044640258]
 layout_mode = 2
@@ -264,11 +278,14 @@ label_settings = SubResource("LabelSettings_lms4j")
 horizontal_alignment = 2
 
 [node name="Label7" type="Label" parent="VBoxContainer" unique_id=848945277]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 offset_transform_enabled = true
 mouse_filter = 0
 text = "CREDITS_FONTS"
 label_settings = SubResource("LabelSettings_hkiig")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Label8" type="Label" parent="VBoxContainer" unique_id=1215788957]
 layout_mode = 2

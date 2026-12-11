@@ -39,6 +39,7 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -188.0
 grow_horizontal = 2
 grow_vertical = 0
 
@@ -91,9 +92,10 @@ vertical_alignment = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2131180654]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.5
-anchor_right = 0.5
+anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 25.0
+offset_right = -25.0
 offset_bottom = -188.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -105,13 +107,17 @@ layout_mode = 2
 
 [node name="Title" type="Label" parent="VBoxContainer" unique_id=1126799534]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 68)
 layout_mode = 2
+size_flags_horizontal = 17
 offset_transform_enabled = true
 mouse_filter = 1
 text = "SETTINGS"
 label_settings = ExtResource("3_x0uk4")
 horizontal_alignment = 1
 uppercase = true
+resize_font_to_fit = true
+maximum_font_size = 48
 
 [node name="Spacer2" type="Control" parent="VBoxContainer" unique_id=858924735]
 layout_mode = 2
@@ -123,9 +129,13 @@ offset_transform_enabled = true
 theme_override_constants/separation = 44
 
 [node name="Label" type="Label" parent="VBoxContainer/Color" unique_id=2044065118]
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+size_flags_horizontal = 3
 text = "SETTINGS_COLOR"
 label_settings = ExtResource("4_h37ls")
+resize_font_to_fit = true
+maximum_font_size = 32
 
 [node name="OptionButton" type="OptionButton" parent="VBoxContainer/Color" unique_id=318284854]
 layout_mode = 2
@@ -143,9 +153,13 @@ offset_transform_enabled = true
 theme_override_constants/separation = 43
 
 [node name="Label" type="Label" parent="VBoxContainer/Music" unique_id=1082011452]
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+size_flags_horizontal = 3
 text = "SETTINGS_MUSIC"
 label_settings = ExtResource("4_h37ls")
+resize_font_to_fit = true
+maximum_font_size = 32
 
 [node name="HSlider" type="HSlider" parent="VBoxContainer/Music" unique_id=78421592]
 layout_mode = 2
@@ -163,9 +177,13 @@ offset_transform_enabled = true
 theme_override_constants/separation = 34
 
 [node name="Label" type="Label" parent="VBoxContainer/Sound" unique_id=723964161]
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+size_flags_horizontal = 3
 text = "SETTINGS_SOUND"
 label_settings = ExtResource("4_h37ls")
+resize_font_to_fit = true
+maximum_font_size = 32
 
 [node name="HSlider" type="HSlider" parent="VBoxContainer/Sound" unique_id=1804269823]
 layout_mode = 2
@@ -182,9 +200,13 @@ offset_transform_enabled = true
 theme_override_constants/separation = 84
 
 [node name="Label" type="Label" parent="VBoxContainer/ScreenShake" unique_id=377312275]
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+size_flags_horizontal = 3
 text = "SETTINGS_SCREEN_SHAKE"
 label_settings = ExtResource("4_h37ls")
+resize_font_to_fit = true
+maximum_font_size = 32
 
 [node name="CheckBox" type="CheckBox" parent="VBoxContainer/ScreenShake" unique_id=1415117339]
 layout_mode = 2
@@ -200,9 +222,13 @@ offset_transform_enabled = true
 theme_override_constants/separation = 86
 
 [node name="Label" type="Label" parent="VBoxContainer/HintFlash" unique_id=2059155637]
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+size_flags_horizontal = 3
 text = "SETTINGS_HINT_FLASHING"
 label_settings = ExtResource("4_h37ls")
+resize_font_to_fit = true
+maximum_font_size = 32
 
 [node name="CheckBox" type="CheckBox" parent="VBoxContainer/HintFlash" unique_id=1520277470]
 layout_mode = 2
@@ -221,9 +247,13 @@ custom_minimum_size = Vector2(0, 12)
 layout_mode = 2
 
 [node name="Label" type="Label" parent="VBoxContainer/Nickname" unique_id=345500714]
+custom_minimum_size = Vector2(0, 45)
 layout_mode = 2
+size_flags_horizontal = 17
 text = "LEADERBOARD_NAME_PLACEHOLDER"
 label_settings = ExtResource("4_h37ls")
+resize_font_to_fit = true
+maximum_font_size = 32
 
 [node name="LineEdit" type="LineEdit" parent="VBoxContainer/Nickname" unique_id=341988913]
 layout_mode = 2

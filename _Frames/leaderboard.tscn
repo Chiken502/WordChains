@@ -72,6 +72,7 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -188.0
 grow_horizontal = 2
 grow_vertical = 0
 
@@ -127,12 +128,16 @@ custom_minimum_size = Vector2(0, 30)
 layout_mode = 2
 
 [node name="Title" type="Label" parent="VBoxContainer" unique_id=2022684207]
+custom_minimum_size = Vector2(409, 68)
 layout_mode = 2
+size_flags_horizontal = 17
 offset_transform_enabled = true
 mouse_filter = 1
 text = "LEADERBOARD"
 label_settings = ExtResource("2_ly34k")
 uppercase = true
+resize_font_to_fit = true
+maximum_font_size = 48
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=969894008]
 visible = false

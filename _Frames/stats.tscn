@@ -31,6 +31,7 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -188.0
 grow_horizontal = 2
 grow_vertical = 0
 
@@ -66,9 +67,10 @@ text = "Home"
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=778377744]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.5
-anchor_right = 0.5
+anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 25.0
+offset_right = -25.0
 offset_bottom = -188.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -80,16 +82,21 @@ layout_mode = 2
 
 [node name="Title" type="Label" parent="VBoxContainer" unique_id=114714435]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 103)
 layout_mode = 2
+size_flags_horizontal = 17
 offset_transform_enabled = true
 mouse_filter = 1
 text = "STATS"
 label_settings = ExtResource("2_gkl3p")
 horizontal_alignment = 1
+autowrap_mode = 3
 uppercase = true
+resize_font_to_fit = true
+maximum_font_size = 48
 
 [node name="Spacer2" type="Control" parent="VBoxContainer" unique_id=2114979091]
-custom_minimum_size = Vector2(0, 65)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 
 [node name="PuzzlesCompleted" type="HBoxContainer" parent="VBoxContainer" unique_id=151468222]
@@ -98,10 +105,13 @@ layout_mode = 2
 offset_transform_enabled = true
 
 [node name="Label" type="Label" parent="VBoxContainer/PuzzlesCompleted" unique_id=1708858924]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
-size_flags_horizontal = 2
+size_flags_horizontal = 19
 text = "STATS_PUZZLES_COMPLETED"
 label_settings = ExtResource("3_q1elt")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Spacer" type="Control" parent="VBoxContainer/PuzzlesCompleted" unique_id=87561727]
 custom_minimum_size = Vector2(20, 0)
@@ -119,10 +129,13 @@ layout_mode = 2
 offset_transform_enabled = true
 
 [node name="Label" type="Label" parent="VBoxContainer/DailysCompleted" unique_id=525097459]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
-size_flags_horizontal = 2
+size_flags_horizontal = 19
 text = "STATS_DAILYS_COMPLETED"
 label_settings = ExtResource("3_q1elt")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Spacer" type="Control" parent="VBoxContainer/DailysCompleted" unique_id=624221046]
 custom_minimum_size = Vector2(20, 0)
@@ -140,10 +153,13 @@ layout_mode = 2
 offset_transform_enabled = true
 
 [node name="Label" type="Label" parent="VBoxContainer/TimedModesCompleted" unique_id=1565772402]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
-size_flags_horizontal = 2
+size_flags_horizontal = 19
 text = "STATS_TIME_COMPLETED"
 label_settings = ExtResource("3_q1elt")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Spacer" type="Control" parent="VBoxContainer/TimedModesCompleted" unique_id=663724661]
 custom_minimum_size = Vector2(20, 0)
@@ -161,10 +177,13 @@ layout_mode = 2
 offset_transform_enabled = true
 
 [node name="Label" type="Label" parent="VBoxContainer/BestTimedMode" unique_id=1407843804]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
-size_flags_horizontal = 2
+size_flags_horizontal = 19
 text = "STATS_BEST_TIMED"
 label_settings = ExtResource("3_q1elt")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Spacer" type="Control" parent="VBoxContainer/BestTimedMode" unique_id=2098816795]
 custom_minimum_size = Vector2(20, 0)
@@ -182,10 +201,13 @@ layout_mode = 2
 offset_transform_enabled = true
 
 [node name="Label" type="Label" parent="VBoxContainer/HintsUsed" unique_id=1443907726]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
-size_flags_horizontal = 2
+size_flags_horizontal = 19
 text = "STATS_TOTAL_HINTS"
 label_settings = ExtResource("3_q1elt")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Spacer" type="Control" parent="VBoxContainer/HintsUsed" unique_id=562183695]
 custom_minimum_size = Vector2(20, 0)
@@ -203,10 +225,13 @@ layout_mode = 2
 offset_transform_enabled = true
 
 [node name="Label" type="Label" parent="VBoxContainer/UndosUsed" unique_id=568008638]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
-size_flags_horizontal = 2
+size_flags_horizontal = 19
 text = "STATS_TOTAL_UNDOS"
 label_settings = ExtResource("3_q1elt")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Spacer" type="Control" parent="VBoxContainer/UndosUsed" unique_id=924120630]
 custom_minimum_size = Vector2(20, 0)
@@ -224,10 +249,13 @@ layout_mode = 2
 offset_transform_enabled = true
 
 [node name="Label" type="Label" parent="VBoxContainer/LettersDraged" unique_id=1158065295]
+custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
-size_flags_horizontal = 2
+size_flags_horizontal = 19
 text = "STATS_TOTAL_LETTERS_DRAGGED"
 label_settings = ExtResource("3_q1elt")
+resize_font_to_fit = true
+maximum_font_size = 40
 
 [node name="Spacer" type="Control" parent="VBoxContainer/LettersDraged" unique_id=1025842465]
 custom_minimum_size = Vector2(20, 0)
