@@ -92,10 +92,11 @@ vertical_alignment = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2131180654]
 layout_mode = 1
 anchors_preset = -1
-anchor_right = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 25.0
-offset_right = -25.0
+offset_left = -228.0
+offset_right = 228.0
 offset_bottom = -188.0
 grow_horizontal = 2
 grow_vertical = 2

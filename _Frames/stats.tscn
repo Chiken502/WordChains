@@ -67,10 +67,11 @@ text = "Home"
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=778377744]
 layout_mode = 1
 anchors_preset = -1
-anchor_right = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 25.0
-offset_right = -25.0
+offset_left = -228.0
+offset_right = 228.0
 offset_bottom = -188.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -82,7 +83,7 @@ layout_mode = 2
 
 [node name="Title" type="Label" parent="VBoxContainer" unique_id=114714435]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 103)
+custom_minimum_size = Vector2(56, 103)
 layout_mode = 2
 size_flags_horizontal = 17
 offset_transform_enabled = true
