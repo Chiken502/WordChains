@@ -2,6 +2,10 @@ STRING ID,_DESCRIPTION,en,fr,es,de
 LANGUAGE_CODE,IETF language tag(s) without dash,enUS enGB,frFR,esES esAR esMX,deDE deCH deAT
 LANGUAGE_EN,[LanguageName] in english,English,French,Spanish,German
 LANGUAGE_DIRECTION,ltr or rtl (text direction used by game code),ltr,ltr,ltr,ltr
+LANGUAGE_NAME_ENGLISH,,English,Anglaise,Inglés,Englische
+LANGUAGE_NAME_FRENCH,,French,Français,Francés,Französisch
+LANGUAGE_NAME_SPANISH,,Spanish,Espagnol,Español,Spanisch
+LANGUAGE_NAME_GERMAN,,German,Allemand,Alemán,Deutsch
 GAME_DAILY_PUZZLE,,Daily Puzzle,Casse-tête quotidien,Acertijo diario,Tägliches Rätsel
 GAME_LEVELS_COMPLETED,,Levels Completed,Niveaux terminés,Niveles completados,Abgeschlossene Level
 GAME_EASY_MODE,,Easy,Facile,Fácil,Einfach
@@ -69,6 +73,8 @@ Nota: Esto no borrará tu configuración.","Bist du sicher, dass du deinen Spiel
 Hinweis: Ihre Einstellungen werden dadurch nicht gelöscht."
 SETTINGS_CANCEL,,Cancel,Annuler,Cancelar,Abbrechen
 SETTINGS_DELETE_SAVE,,Delete Save File,Supprimer le fichier de sauvegarde,Eliminar archivo guardado,Speicherdatei löschen
+SETTINGS_UI_LANGUAGE,,Master Language,Maîtriser la langue,Dominar el idioma,Sprache beherrschen
+SETTINGS_USE_SELECTED,,Use Selected,Utiliser la sélection,Usar seleccionado,Auswahl verwenden
 COLORS_RED,,Red,Rouge,Rojo,Rot
 COLORS_ORANGE,,Orange,Orange,Naranja,Orange
 COLORS_YELLOW,,Yellow,Jaune,Amarillo,Gelb

@@ -11,6 +11,7 @@ var last_sound_feedback: float ## last time sound feedback time
 var settings_changed = false ## If the settings have been changed and need to be saved
 var nickname_changed = false ## If nickname has been changed and the game save needs updated
 
+var other_langauges = ["EN", "ES", "DE", "FR"]
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -20,6 +21,9 @@ func _ready() -> void:
 	# Set up option buttons options
 	for colors in ColorManager.colors:
 		$ScrollContainer/VBoxContainer/Color/OptionButton.add_item(tr("COLORS_" + colors[0].to_upper()))
+	
+	if GameManager.master_language != "n/a":
+		$ScrollContainer/VBoxContainer/Language/OptionButton.selected = other_langauges.find(GameManager.master_language.to_upper()) + 1
 
 	$ScrollContainer/VBoxContainer/Color/OptionButton.selected = ColorManager.current_color
 
@@ -35,6 +39,7 @@ func _ready() -> void:
 		%TutorialButton,
 		%ResetButton,
 		%HintFlash,
+		%Language
 	]:
 		control.mouse_entered.connect(_on_control_mouse_entered.bind(control))
 		control.mouse_exited.connect(_on_control_mouse_exited.bind(control))
@@ -89,7 +94,7 @@ func save_settings():
 func _on_control_mouse_entered(control: Control) -> void:
 	var tween = get_tree().create_tween()
 
-	tween.tween_property(control, "offset_transform_scale", Vector2(1.1, 1.1), 0.1)
+	tween.tween_property(control, "offset_transform_scale", Vector2(1, 1.2), 0.1)
 
 
 func _on_control_mouse_exited(control: Control) -> void:
@@ -102,7 +107,7 @@ func _on_button_up(button: Button):
 	if not button.disabled:
 		var tween = get_tree().create_tween()
 
-		tween.tween_property(button, "offset_transform_scale", Vector2(1.1, 1.1), 0.1)
+		tween.tween_property(button, "offset_transform_scale", Vector2(1, 1.2), 0.1)
 
 
 func _on_button_down(button: Button):
@@ -116,6 +121,18 @@ func _on_button_down(button: Button):
 func _on_option_button_item_selected(index: int) -> void:
 	settings_changed = true
 	ColorManager.change_color(index)
+
+
+func _on_language_item_selected(index: int) -> void:
+	settings_changed = true
+	
+	if index != 0:
+		var new_lang = other_langauges[index - 1]
+		GameManager.master_language = new_lang
+
+		TranslationServer.set_locale(new_lang.to_lower())
+	else:
+		GameManager.master_language = "n/a"
 
 
 func _on_check_box_pressed() -> void:

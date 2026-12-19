@@ -13,7 +13,8 @@ func save_settings():
 		"musicDB": AudioServer.get_bus_volume_db(AudioServer.get_bus_index("Music Bus")),
 		"gameColor": ColorManager.colors[ColorManager.current_color][0],
 		"cameraShake": GameManager.screen_shake_on,
-		"hintFlash": GameManager.hint_flashing
+		"hintFlash": GameManager.hint_flashing,
+		"masterLanguage" : GameManager.master_language
 	}
 
 	settings_file.store_var(settings_data)
@@ -73,6 +74,8 @@ func load_game():
 	ColorManager.change_color(ColorManager.get_color_idx(settings_data.get("gameColor", "Blue")))
 	GameManager.screen_shake_on = settings_data.get("cameraShake", true)
 	GameManager.hint_flashing = settings_data.get("hintFlash", true)
+	
+	GameManager.master_language = settings_data.get("masterLanguage", "n/a")
 	print("Settings Loaded")
 
 	var save_data = {}
