@@ -37,7 +37,7 @@ func _ready() -> void:
 			print("Submitting Score")
 		
 		$VBoxContainer/VBoxContainer.hide()
-		$VBoxContainer/ScrollContainer/VBoxContainer2/Label.show()
+		$VBoxContainer/ScrollContainer/VBoxContainer2/HBoxContainer.show()
 		show_leaderboard()
 		GameManager.daily_mode = false
 		GameManager.timed_mode = false
@@ -68,7 +68,7 @@ func show_leaderboard():
 ## Leader board request received
 func _on_leaderboard(_sb_id, _config, entries):
 	print("LEADERBOARD RECEIVED")
-	$VBoxContainer/ScrollContainer/VBoxContainer2/Label.hide()
+	$VBoxContainer/ScrollContainer/VBoxContainer2/HBoxContainer.hide()
 	for i in entries:
 		print("ENTRY: ", i)
 
@@ -119,7 +119,7 @@ func _login_success(_nickname:String = ""):
 		print("Submitting Score")
 
 	$VBoxContainer/VBoxContainer.hide()
-	$VBoxContainer/ScrollContainer/VBoxContainer2/Label.show()
+	$VBoxContainer/ScrollContainer/VBoxContainer2/HBoxContainer.show()
 	print("Waiting on score to submit")
 
 func _score_submitted(scoreboard_id: String, _score: int, _streak: int):

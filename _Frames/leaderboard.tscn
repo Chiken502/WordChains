@@ -11,14 +11,14 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:text")
+tracks/0/path = NodePath("../Label2:text")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": ["LEADERBOARD_LOADING"]
+"values": ["..."]
 }
 
 [sub_resource type="Animation" id="Animation_lv3td"]
@@ -27,14 +27,14 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:text")
+tracks/0/path = NodePath("../Label2:text")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.76666665, 1),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": ["LEADERBOARD_LOADING", "LEADERBOARD_LOADING...", "LEADERBOARD_LOADING..."]
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": ["", ".", "..", "..."]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_x62lq"]
@@ -189,14 +189,25 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 8
 
-[node name="Label" type="Label" parent="VBoxContainer/ScrollContainer/VBoxContainer2" unique_id=2100247924]
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/ScrollContainer/VBoxContainer2" unique_id=1501195093]
 visible = false
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/ScrollContainer/VBoxContainer2/HBoxContainer" unique_id=2100247924]
 layout_mode = 2
 text = "LEADERBOARD_LOADING"
 label_settings = ExtResource("4_uw418")
 horizontal_alignment = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer/ScrollContainer/VBoxContainer2/Label" unique_id=488537165]
+[node name="Label2" type="Label" parent="VBoxContainer/ScrollContainer/VBoxContainer2/HBoxContainer" unique_id=1979146332]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "..."
+label_settings = ExtResource("4_uw418")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer/ScrollContainer/VBoxContainer2" unique_id=488537165]
+root_node = NodePath("../HBoxContainer/Label")
 libraries/ = SubResource("AnimationLibrary_x62lq")
 autoplay = &"loading"
 
