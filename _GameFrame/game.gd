@@ -494,6 +494,9 @@ func reset_self():
 
 
 func _on_level_select_button_pressed() -> void:
+	GameManager.daily_mode = false
+	GameManager.timed_mode = false
+
 	FileManager.save_game()
 	GameManager.open_level_select()
 
