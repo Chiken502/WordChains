@@ -19,9 +19,9 @@ func _ready() -> void:
 	MusicManager.scene_loaded()
 	# Set up option buttons options
 	for colors in ColorManager.colors:
-		$VBoxContainer/Color/OptionButton.add_item(tr("COLORS_" + colors[0].to_upper()))
+		$ScrollContainer/VBoxContainer/Color/OptionButton.add_item(tr("COLORS_" + colors[0].to_upper()))
 
-	$VBoxContainer/Color/OptionButton.selected = ColorManager.current_color
+	$ScrollContainer/VBoxContainer/Color/OptionButton.selected = ColorManager.current_color
 
 	# Connect signals for animations
 	for control in [
@@ -41,23 +41,23 @@ func _ready() -> void:
 
 	for button in [
 		%Home,
-		$VBoxContainer/ScreenShake/CheckBox,
+		$ScrollContainer/VBoxContainer/ScreenShake/CheckBox,
 		%TutorialButton,
 		%ResetButton,
-		$VBoxContainer/HintFlash/CheckBox,
+		$ScrollContainer/VBoxContainer/HintFlash/CheckBox,
 	]:
 		button.button_up.connect(_on_button_up.bind(button))
 		button.button_down.connect(_on_button_down.bind(button))
 
-	$VBoxContainer/ScreenShake/CheckBox.button_pressed = GameManager.screen_shake_on
-	$VBoxContainer/HintFlash/CheckBox.button_pressed = GameManager.hint_flashing
+	$ScrollContainer/VBoxContainer/ScreenShake/CheckBox.button_pressed = GameManager.screen_shake_on
+	$ScrollContainer/VBoxContainer/HintFlash/CheckBox.button_pressed = GameManager.hint_flashing
 
 	last_sound_feedback = Time.get_ticks_msec() / 1000.0 + 0.5
 
-	$VBoxContainer/Music/HSlider.value = db_to_linear(AudioServer.get_bus_volume_db(music_bus_idx))
-	$VBoxContainer/Sound/HSlider.value = db_to_linear(AudioServer.get_bus_volume_db(sound_bus_idx))
+	$ScrollContainer/VBoxContainer/Music/HSlider.value = db_to_linear(AudioServer.get_bus_volume_db(music_bus_idx))
+	$ScrollContainer/VBoxContainer/Sound/HSlider.value = db_to_linear(AudioServer.get_bus_volume_db(sound_bus_idx))
 
-	$VBoxContainer/Nickname/LineEdit.text = GameManager.nickname
+	$ScrollContainer/VBoxContainer/Nickname/LineEdit.text = GameManager.nickname
 
 
 func _process(_delta: float) -> void:
@@ -77,7 +77,7 @@ func save_settings():
 			CheddaBoards.login_anonymous()
 			await CheddaBoards.login_success
 
-		GameManager.nickname = $VBoxContainer/Nickname/LineEdit.text
+		GameManager.nickname = $ScrollContainer/VBoxContainer/Nickname/LineEdit.text
 		print(GameManager.nickname)
 		CheddaBoards.change_nickname(GameManager.nickname)
 		FileManager.save_game()
@@ -120,12 +120,12 @@ func _on_option_button_item_selected(index: int) -> void:
 
 func _on_check_box_pressed() -> void:
 	settings_changed = true
-	GameManager.screen_shake_on = $VBoxContainer/ScreenShake/CheckBox.button_pressed
+	GameManager.screen_shake_on = $ScrollContainer/VBoxContainer/ScreenShake/CheckBox.button_pressed
 
 
 func _on_hint_flash_pressed() -> void:
 	settings_changed = true
-	GameManager.hint_flashing = $VBoxContainer/HintFlash/CheckBox.button_pressed
+	GameManager.hint_flashing = $ScrollContainer/VBoxContainer/HintFlash/CheckBox.button_pressed
 
 
 func _on_music_slider_value_changed(value: float) -> void:
@@ -143,7 +143,7 @@ func _on_sound_slider_value_changed(value: float) -> void:
 
 
 func _on_line_edit_text_changed(new_text: String) -> void:
-	var lineedit = $VBoxContainer/Nickname/LineEdit
+	var lineedit = $ScrollContainer/VBoxContainer/Nickname/LineEdit
 	var filtered := ""
 
 	for character in new_text:

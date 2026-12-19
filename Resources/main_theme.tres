@@ -280,6 +280,42 @@ shadow_color = Color(0, 0, 0, 0.19607843)
 shadow_size = 5
 shadow_offset = Vector2(5, 5)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bxlu1"]
+bg_color = Color(0.22745098, 0.5254902, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tcd8h"]
+bg_color = Color(0.44705883, 0.6901961, 0.99215686, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4fnhv"]
+bg_color = Color(0.22745098, 0.5254902, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i252k"]
+content_margin_left = 10.0
+bg_color = Color(0.5882353, 0.84705883, 0.99607843, 1)
+draw_center = false
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.22745098, 0.5254902, 1, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [resource]
 BigSlider/base_type = &"HSlider"
 BigSlider/icons/grabber = null
@@ -362,10 +398,16 @@ RichTextLabel/font_sizes/bold_font_size = 24
 RichTextLabel/font_sizes/normal_font_size = 24
 RichTextLabel/fonts/bold_font = ExtResource("1_jgrfi")
 RichTextLabel/fonts/normal_font = ExtResource("9_4x8ju")
-ScrollContainer/constants/scrollbar_h_separation = 8
+ScrollContainer/constants/scrollbar_h_separation = 30
+ScrollContainer/constants/scrollbar_margin_left = 3
 SharpPanel/base_type = &"Panel"
 SharpPanel/styles/panel = SubResource("StyleBoxFlat_1n0ar")
 TooltipLabel/colors/font_color = Color(0.588235, 0.847059, 0.996078, 1)
 TooltipLabel/font_sizes/font_size = 26
 TooltipLabel/fonts/font = ExtResource("6_vocpi")
 TooltipPanel/styles/panel = SubResource("StyleBoxFlat_56ccj")
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_bxlu1")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_tcd8h")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_4fnhv")
+VScrollBar/styles/scroll = SubResource("StyleBoxFlat_i252k")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxFlat_i252k")
