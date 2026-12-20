@@ -32,6 +32,7 @@ var deffiniton_showing = false:
 		deffiniton_showing = value
 		$DictonaryPanel.visible = deffiniton_showing
 var translation_requested := ""
+var plural_requested := ""
 
 var timed_mode_seconds = 30
 var timed_mode_minutes = 1
@@ -665,7 +666,7 @@ func _on_dictonary_pressed() -> void:
 
 		if error != OK:
 			$DictonaryPanel.loading = false
-			$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+			$DictonaryPanel.word = "GD/P"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
 			$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
 			$DictonaryPanel.pronunciation = ""
@@ -674,12 +675,12 @@ func _on_dictonary_pressed() -> void:
 		await http_request.request_completed
 		
 		if GameManager.master_language == "n/a" or GameManager.master_language == DictionaryManager.current_dict:
-			url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
+			url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions?lang=%s" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower(), DictionaryManager.current_dict.to_lower()]
 			error = http_request.request(url)
 
 			if error != OK:
 				$DictonaryPanel.loading = false
-				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+				$DictonaryPanel.word = "GD/D"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
 				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
 				$DictonaryPanel.pronunciation = ""
@@ -690,7 +691,7 @@ func _on_dictonary_pressed() -> void:
 
 			if error != OK:
 				$DictonaryPanel.loading = false
-				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+				$DictonaryPanel.word = "GD/T"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
 				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
 				$DictonaryPanel.pronunciation = ""
@@ -709,7 +710,7 @@ func _on_dictonary_request_completed(
 		
 		if data != null and data.has("translations") and data["translations"] != []:
 			var trans_word := get_translated_word(data)
-			var url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions" % [TranslationServer.get_locale().to_lower().substr(0, 2), trans_word.to_lower()]
+			var url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions?lang=%s" % [TranslationServer.get_locale().to_lower().substr(0, 2), trans_word.to_lower(), TranslationServer.get_locale().to_lower().substr(0, 2)]
 
 			translation_requested = data["word"]
 			print("Translation Requested")
@@ -720,7 +721,7 @@ func _on_dictonary_request_completed(
 				print("Failed on Translation")
 				$DictonaryPanel.loading = false
 				translation_requested = ""
-				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+				$DictonaryPanel.word = "GD/T"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
 				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
 		elif data != null and data.has("definitions") and data["definitions"] != []:
@@ -730,9 +731,32 @@ func _on_dictonary_request_completed(
 			else:
 				$DictonaryPanel.word = str(data["word"]).capitalize()
 
-			$DictonaryPanel.definition = data["definitions"][0]["senses"][0]["glosses"][0]
-			$DictonaryPanel.part_of_speech = str(data["definitions"][0]["pos"]).capitalize()
-			$DictonaryPanel.loading = false
+			if data["definitions"][0]["senses"][0]["glosses"][0].contains("plural of "):
+				var word = data["definitions"][0]["senses"][0]["glosses"][0].replace("plural of ", "")
+				
+				var url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions?lang=%s" % [TranslationServer.get_locale().to_lower().substr(0, 2), word, TranslationServer.get_locale().to_lower().substr(0, 2)]
+				plural_requested = data["definitions"][0]["senses"][0]["glosses"][0]
+				translation_requested = data["word"]
+				print("Translation Requested")
+
+				var error = http_request.request(url)
+
+				if error != OK:
+					print("Failed on Translation")
+					$DictonaryPanel.loading = false
+					translation_requested = ""
+					$DictonaryPanel.word = "GD/T"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+					$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
+					$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+			else:
+				if plural_requested:
+					$DictonaryPanel.definition = plural_requested + "; " + data["definitions"][0]["senses"][0]["glosses"][0]
+					plural_requested = ""
+				else:
+					$DictonaryPanel.definition = data["definitions"][0]["senses"][0]["glosses"][0]
+				$DictonaryPanel.part_of_speech = str(data["definitions"][0]["pos"]).capitalize()
+				$DictonaryPanel.loading = false
+	
 		elif data != null and data.has("pronunciations") and data["pronunciations"] != []:
 			$DictonaryPanel.pronunciation = data["pronunciations"][0]["sounds"][0]["ipa"]
 		else:
