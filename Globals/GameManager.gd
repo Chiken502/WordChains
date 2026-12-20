@@ -220,7 +220,7 @@ func back_to_menu():
 
 ## Loads the daily puzzle and changes the scene to the game frame
 func load_daily_puzzle(status: Label):
-	if GameManager.day_of_year != -1: # If day of the year isn't loaded yet
+	if GameManager.day_of_year == -1: # If day of the year isn't loaded yet
 		# Set up Signal Resolver to tell when one of two signals is received.
 
 		# This needs to be a dictionary to be accessed by a lambda
@@ -256,8 +256,10 @@ func load_daily_puzzle(status: Label):
 			daily_mode = true
 			LevelDatabase.load_daily_level()
 			get_tree().change_scene_to_file("res://_GameFrame/game.tscn")
-		elif error.response_code == -1:
+		elif error.response_code == -1: # Exited the loading screen
 			daily_mode = false
+		elif error.response_code == 0: # No internet
+			get_tree().current_scene.no_wifi()
 		else: # Error
 			status.text = "Error loading daily puzzle. \n Error code: " + str(error.response_code)
 	else:
@@ -285,6 +287,22 @@ func reset_autoload():
 	var current_script = get_script()
 	set_script(null)
 	set_script(current_script)
+
+
+## If connected, will return true
+func check_connection() -> bool:
+	var http = HTTPRequest.new()
+	add_child(http)
+	http.timeout = 5.0
+	
+	var url = "http://www.google.com"
+	var error = http.request(url)
+	if error != OK:
+		http.queue_free()
+		return false
+	else:
+		http.queue_free()
+		return true
 
 
 # Progress Helper Methods

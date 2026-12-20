@@ -7,6 +7,23 @@ var mode = "daily"
 func _ready() -> void:
 	MusicManager.scene_loaded()
 	
+	if !GameManager.check_connection():
+		GameManager.daily_mode = false
+		GameManager.timed_mode = false
+		
+		$VBoxContainer/ScrollContainer/VBoxContainer2/HBoxContainer.show()
+		
+		# Connect Control Animations
+		$VBoxContainer/Title.mouse_entered.connect(_on_control_mouse_entered.bind($VBoxContainer/Title))
+		$VBoxContainer/Title.mouse_exited.connect(_on_control_mouse_exited.bind($VBoxContainer/Title))
+		
+		%Home.mouse_entered.connect(_on_control_mouse_entered.bind(%Home))
+		%Home.mouse_exited.connect(_on_control_mouse_exited.bind($%Home))
+		%Home.button_up.connect(_on_button_up.bind(%Home))
+		%Home.button_down.connect(_on_button_down.bind($%Home))
+		
+		return
+	
 	# Connect Chedda Boards if not logged in already
 	if !CheddaBoards.is_logged_in():
 		CheddaBoards.login_anonymous()

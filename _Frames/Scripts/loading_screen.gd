@@ -14,6 +14,19 @@ func _process(delta: float) -> void:
 	pass
 
 
+func change_status(value : String) -> void:
+	status_label.text = value
+	status_label.show()
+	$Control/HBoxContainer.hide()
+
+
+func no_wifi():
+	status_label.text = tr("GAME_DEFFINITON_ERROR_0")
+	status_label.show()
+	$Control/Wifi.show()
+	$Control/HBoxContainer.hide()
+
+
 func _on_cancel_pressed() -> void:
 	canceled.emit()
 	GameManager.open_level_select()

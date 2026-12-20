@@ -70,7 +70,7 @@ func fetch_date():
 		HTTPClient.METHOD_GET,
 	)
 
-	if error != OK:
+	if error != OK: # TODO: does this trigger at no internet (code:0)
 		push_error("An error occurred while initiating the Time HTTP request.")
 	else:
 		print("Requested Time")
