@@ -80,8 +80,7 @@ func _on_daily_button_pressed() -> void:
 	if GameManager.get_daily_completed():
 		GameManager.open_leaderboard()
 	else:
-		$Panel.show()
-		GameManager.load_daily_puzzle($Panel)
+		get_tree().change_scene_to_file("res://_Frames/loading_screen.tscn")
 
 
 func _on_timed_mode_pressed() -> void:

@@ -219,13 +219,20 @@ func back_to_menu():
 
 
 ## Loads the daily puzzle and changes the scene to the game frame
-func load_daily_puzzle(panel: Panel):
+func load_daily_puzzle(status: Label):
 	if GameManager.day_of_year != -1: # If day of the year isn't loaded yet
 		# Set up Signal Resolver to tell when one of two signals is received.
 
 		# This needs to be a dictionary to be accessed by a lambda
 		var error = { "response_code": 0 }
 		var resolver = SignalResolver.new()
+		
+		get_tree().current_scene.canceled.connect(
+			func():
+				error.response_code = -1
+				resolver.done.emit(),
+			CONNECT_ONE_SHOT,
+		)
 
 		LevelDatabase.daily_failed.connect(
 			func(response):
@@ -249,9 +256,10 @@ func load_daily_puzzle(panel: Panel):
 			daily_mode = true
 			LevelDatabase.load_daily_level()
 			get_tree().change_scene_to_file("res://_GameFrame/game.tscn")
+		elif error.response_code == -1:
+			daily_mode = false
 		else: # Error
-			var label: Label = panel.get_child(0)
-			label.text = "Error loading daily puzzle. \n Error code: " + str(error.response_code)
+			status.text = "Error loading daily puzzle. \n Error code: " + str(error.response_code)
 	else:
 		daily_mode = true
 		LevelDatabase.load_daily_level()
