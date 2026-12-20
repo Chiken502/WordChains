@@ -28,6 +28,11 @@ var loading : bool = false:
 			stop_loading()
 			$VBoxContainer.show()
 
+var pronunciation : String = "":
+	set(value):
+		pronunciation = value
+		$VBoxContainer/HBoxContainer/Ipa.text = value
+
 var _tween : Tween = null
 
 func start_loading():

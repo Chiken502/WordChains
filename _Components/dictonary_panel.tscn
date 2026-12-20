@@ -70,6 +70,17 @@ layout_mode = 2
 text = "Noun"
 label_settings = ExtResource("3_4cwcn")
 
+[node name="Divider2" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1214691895]
+layout_mode = 2
+text = "   "
+label_settings = ExtResource("4_v5lsc")
+autowrap_trim_flags = 0
+
+[node name="Ipa" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=302747433]
+layout_mode = 2
+text = "/ˈləʊ.dɪŋ/"
+label_settings = ExtResource("3_4cwcn")
+
 [node name="Deffinition" type="Label" parent="VBoxContainer" unique_id=1507514094]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2

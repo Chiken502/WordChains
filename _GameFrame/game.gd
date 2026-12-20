@@ -662,26 +662,42 @@ func _on_dictonary_pressed() -> void:
 	$DictonaryPanel.visible = deffiniton_showing
 
 	if deffiniton_showing:
+		var url = "https://api.wiktapi.dev/v1/%s/word/%s/pronunciations" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
+		var error = http_request.request(url)
+		$DictonaryPanel.loading = true
+
+		if error != OK:
+			$DictonaryPanel.loading = false
+			$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+			$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
+			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+			$DictonaryPanel.pronunciation = ""
+			return
+		
+		await http_request.request_completed
+		
 		if GameManager.master_language == "n/a" or GameManager.master_language == DictionaryManager.current_dict:
-			var url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
-			var error = http_request.request(url)
-			$DictonaryPanel.loading = true
+			url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
+			error = http_request.request(url)
 
 			if error != OK:
 				$DictonaryPanel.loading = false
 				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
 				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+				$DictonaryPanel.pronunciation = ""
+				return
 		else:
-			var url = "https://api.wiktapi.dev/v1/%s/word/%s/translations" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
-			var error = http_request.request(url)
-			$DictonaryPanel.loading = true
+			url = "https://api.wiktapi.dev/v1/%s/word/%s/translations" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
+			error = http_request.request(url)
 
 			if error != OK:
 				$DictonaryPanel.loading = false
 				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
 				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+				$DictonaryPanel.pronunciation = ""
+				return
 
 
 func _on_dictonary_request_completed(
@@ -710,7 +726,6 @@ func _on_dictonary_request_completed(
 				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
 				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
-
 		elif data != null and data.has("definitions") and data["definitions"] != []:
 			if translation_requested != "":
 				$DictonaryPanel.word = translation_requested.capitalize()
@@ -721,6 +736,8 @@ func _on_dictonary_request_completed(
 			$DictonaryPanel.definition = data["definitions"][0]["senses"][0]["glosses"][0]
 			$DictonaryPanel.part_of_speech = str(data["definitions"][0]["pos"]).capitalize()
 			$DictonaryPanel.loading = false
+		elif data != null and data.has("pronunciations") and data["pronunciations"] != []:
+			$DictonaryPanel.pronunciation = data["pronunciations"][0]["sounds"][0]["ipa"]
 		else:
 			print("Failed to parse JSON (or data was invalid/empty). CODE: 200")
 			translation_requested = ""
@@ -728,12 +745,14 @@ func _on_dictonary_request_completed(
 			$DictonaryPanel.definition = tr("GAME_DEFINITION_FOR") + " " + str(data["word"]).capitalize() + " " + tr("GAME_DEFINTION_NOT_FOUND")
 			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
 			$DictonaryPanel.loading = false
+			$DictonaryPanel.pronunciation = ""
 	
 	elif response_code == 429:
 		$DictonaryPanel.loading = false
 		$DictonaryPanel.word = "429"
 		$DictonaryPanel.definition = tr("GAME_DEFFINITON_ERROR_429")
 		$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+		$DictonaryPanel.pronunciation = ""
 	else:
 		print("Dictonary_Request response code : %s" % response_code)
 		$DictonaryPanel.loading = false
