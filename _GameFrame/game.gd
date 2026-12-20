@@ -28,6 +28,7 @@ var hint_word_letter: Label ## Current Word Letter that is highlighted due to a 
 var completed = false ## True if the level has been completed
 
 var deffiniton_showing = false
+var translation_requested := ""
 
 var timed_mode_seconds = 30
 var timed_mode_minutes = 1
@@ -661,15 +662,26 @@ func _on_dictonary_pressed() -> void:
 	$DictonaryPanel.visible = deffiniton_showing
 
 	if deffiniton_showing:
-		var url = "https://freedictionaryapi.com/api/v1/entries/%s/%s" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
-		var error = http_request.request(url)
-		$DictonaryPanel.loading = true
+		if GameManager.master_language == "n/a" or GameManager.master_language == DictionaryManager.current_dict:
+			var url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
+			var error = http_request.request(url)
+			$DictonaryPanel.loading = true
 
-		if error != OK:
-			$DictonaryPanel.loading = false
-			$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
-			$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
-			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+			if error != OK:
+				$DictonaryPanel.loading = false
+				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
+				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+		else:
+			var url = "https://api.wiktapi.dev/v1/%s/word/%s/translations" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
+			var error = http_request.request(url)
+			$DictonaryPanel.loading = true
+
+			if error != OK:
+				$DictonaryPanel.loading = false
+				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
+				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
 
 
 func _on_dictonary_request_completed(
@@ -680,18 +692,43 @@ func _on_dictonary_request_completed(
 ) -> void:
 	if response_code == 200:
 		var raw_text: String = body.get_string_from_utf8()
-		var data = JSON.parse_string(raw_text)
-		if data != null and data["entries"] != []:
+		var data : Dictionary = JSON.parse_string(raw_text)
+		
+		if data != null and data.has("translations") and data["translations"] != []:
+			var trans_word := get_translated_word(data)
+			var url = "https://api.wiktapi.dev/v1/%s/word/%s/definitions" % [TranslationServer.get_locale().to_lower().substr(0, 2), trans_word.to_lower()]
+
+			translation_requested = data["word"]
+			print("Translation Requested")
+
+			var error = http_request.request(url)
+
+			if error != OK:
+				print("Failed on Translation")
+				$DictonaryPanel.loading = false
+				translation_requested = ""
+				$DictonaryPanel.word = "GD"+ tr("GAME_ERROR").to_upper() + " : " + str(error)
+				$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
+				$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+
+		elif data != null and data.has("definitions") and data["definitions"] != []:
+			if translation_requested != "":
+				$DictonaryPanel.word = translation_requested.capitalize()
+				translation_requested = ""
+			else:
+				$DictonaryPanel.word = str(data["word"]).capitalize()
+
+			$DictonaryPanel.definition = data["definitions"][0]["senses"][0]["glosses"][0]
+			$DictonaryPanel.part_of_speech = str(data["definitions"][0]["pos"]).capitalize()
 			$DictonaryPanel.loading = false
-			$DictonaryPanel.word = str(data["word"]).capitalize()
-			$DictonaryPanel.definition = data["entries"][0]["senses"][0]["definition"]
-			$DictonaryPanel.part_of_speech = str(data["entries"][0]["partOfSpeech"]).capitalize()
 		else:
 			print("Failed to parse JSON (or data was invalid/empty). CODE: 200")
-			$DictonaryPanel.loading = false
+			translation_requested = ""
 			$DictonaryPanel.word = str(data["word"]).capitalize()
 			$DictonaryPanel.definition = tr("GAME_DEFINITION_FOR") + " " + str(data["word"]).capitalize() + " " + tr("GAME_DEFINTION_NOT_FOUND")
 			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+			$DictonaryPanel.loading = false
+	
 	elif response_code == 429:
 		$DictonaryPanel.loading = false
 		$DictonaryPanel.word = "429"
@@ -703,3 +740,12 @@ func _on_dictonary_request_completed(
 		$DictonaryPanel.word = str(response_code)
 		$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
 		$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+
+
+func get_translated_word(data) -> String:
+	for trans in data["translations"]:
+		for lang in trans["translations"]:
+			if lang["lang_code"] == TranslationServer.get_locale().substr(0, 2):
+				return lang["word"]
+	
+	return data["word"]
