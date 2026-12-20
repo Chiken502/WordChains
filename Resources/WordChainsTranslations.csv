@@ -38,6 +38,7 @@ GAME_ERROR,,Error,Erreur,Error,Fehler
 GAME_DEFINITION_FOR,,Definition for,Définition de,Definición de,Definition für
 GAME_DEFINTION_NOT_FOUND,,was not found,n’a pas été trouvé,no se encontró,wurde nicht gefunden
 GAME_DEFFINITON_ERROR_429,,"You have been requesting to many definitions, in the allotted time. Wait for ~1Hr and try again.","Vous avez demandé un trop grand nombre de définitions dans le temps imparti. Patientez environ une heure, puis réessayez.",Has solicitado demasiadas definiciones en el tiempo permitido. Espera aproximadamente una hora y vuelve a intentarlo.,Du hast innerhalb des vorgegebenen Zeitraums zu viele Definitionen angefordert. Warte etwa eine Stunde und versuche es dann erneut.
+GAME_DEFFINITON_ERROR_0,,Please check your internet connection and try again,Veuillez vérifier votre connexion Internet et réessayer.,"Por favor, comprueba tu conexión a internet y vuelve a intentarlo.",Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.
 LEVEL_SELECT_VEIW_DAILY_LEADERBOARD,,View Daily Leaderboard,Voir le classement quotidien,Ver clasificación diaria,Tägliche Rangliste ansehen
 LEVEL_SELECT,,Level Select,Sélection de niveau,Selección de nivel,Levelauswahl
 LEVEL_SELECT_TIMED_MODE,,Timed Mode,Mode chronométré,Modo con límite de tiempo,Zeitmodus

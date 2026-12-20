@@ -755,10 +755,18 @@ func _on_dictonary_request_completed(
 		$DictonaryPanel.pronunciation = ""
 	else:
 		print("Dictonary_Request response code : %s" % response_code)
-		$DictonaryPanel.loading = false
-		$DictonaryPanel.word = str(response_code)
-		$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
-		$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+		if response_code == 0:
+			$DictonaryPanel.loading = false
+			$DictonaryPanel.word = current_word.capitalize()
+			$DictonaryPanel.definition = tr("GAME_DEFFINITON_ERROR_0")
+			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+			$DictonaryPanel.pronunciation = ""
+		else:
+			$DictonaryPanel.loading = false
+			$DictonaryPanel.word = str(response_code)
+			$DictonaryPanel.definition = tr("GAME_DEFINITION_ERROR")
+			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
+			$DictonaryPanel.pronunciation = ""
 
 
 func get_translated_word(data) -> String:
