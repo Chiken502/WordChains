@@ -1,5 +1,7 @@
 extends Control
 
+signal closed
+
 var word : String = "Loading":
 	set(value):
 		word = value
@@ -46,3 +48,10 @@ func stop_loading():
 	if _tween:
 		_tween.stop()
 		_tween.kill()
+
+func _input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			if !loading and visible:
+				if !get_global_rect().has_point(get_global_mouse_position()):
+					closed.emit()

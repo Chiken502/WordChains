@@ -27,7 +27,10 @@ var hint_word_letter: Label ## Current Word Letter that is highlighted due to a 
 
 var completed = false ## True if the level has been completed
 
-var deffiniton_showing = false
+var deffiniton_showing = false:
+	set(value):
+		deffiniton_showing = value
+		$DictonaryPanel.visible = deffiniton_showing
 var translation_requested := ""
 
 var timed_mode_seconds = 30
@@ -329,7 +332,6 @@ func _process(_delta: float) -> void:
 
 	if $LetterControler.letter_being_dragged and deffiniton_showing:
 		deffiniton_showing = false
-		$DictonaryPanel.visible = deffiniton_showing
 
 	if (
 		not completed and (Time.get_ticks_msec() - $LetterControler.last_time_dragging) > 5000
@@ -450,7 +452,6 @@ func _process(_delta: float) -> void:
 func _on_undo_button_pressed() -> void:
 	if undo_history: #TODO: ADD UNDO SOUND?
 		deffiniton_showing = false
-		$DictonaryPanel.visible = deffiniton_showing
 		$LetterControler.last_time_dragging = Time.get_ticks_msec()
 
 		GameManager.total_undos_used += 1
@@ -504,7 +505,6 @@ func _on_level_select_button_pressed() -> void:
 
 func _on_hint_button_pressed() -> void:
 	deffiniton_showing = false
-	$DictonaryPanel.visible = deffiniton_showing
 	if GameManager.tutorial_mode: # run tutorial if in tutorial mode
 		if (completed == true or current_word == target_word):
 			return
@@ -606,7 +606,6 @@ func letter_off_screen(letter):
 
 func _on_reset_pressed() -> void:
 	deffiniton_showing = false
-	$DictonaryPanel.visible = deffiniton_showing
 	$LetterControler.last_time_dragging = Time.get_ticks_msec()
 	print(undo_history)
 	undo_history.reverse()
@@ -639,7 +638,6 @@ func _on_timed_mode_timer_timeout() -> void:
 
 	if timed_mode_minutes < 0:
 		deffiniton_showing = false
-		$DictonaryPanel.visible = deffiniton_showing
 		timed_timer.stop()
 		GameManager.timed_mode_levels_completed = timed_mode_levels_completed
 		GameManager.total_timed_mode_puzzles_completed += timed_mode_levels_completed
@@ -659,7 +657,6 @@ func _on_timed_mode_timer_timeout() -> void:
 
 func _on_dictonary_pressed() -> void:
 	deffiniton_showing = !deffiniton_showing
-	$DictonaryPanel.visible = deffiniton_showing
 
 	if deffiniton_showing:
 		var url = "https://api.wiktapi.dev/v1/%s/word/%s/pronunciations" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
@@ -776,3 +773,7 @@ func get_translated_word(data) -> String:
 				return lang["word"]
 	
 	return data["word"]
+
+
+func _on_dictonary_panel_closed() -> void:
+	deffiniton_showing = false

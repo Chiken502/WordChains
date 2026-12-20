@@ -417,4 +417,5 @@ offset_transform_enabled = true
 [connection signal="pressed" from="Control/Control2/Actions/Reset" to="TweenController" method="_on_reset_pressed"]
 [connection signal="pressed" from="Control/Control2/Actions/Dictonary" to="." method="_on_dictonary_pressed"]
 [connection signal="timeout" from="TimedModeTimer" to="." method="_on_timed_mode_timer_timeout"]
+[connection signal="closed" from="DictonaryPanel" to="." method="_on_dictonary_panel_closed"]
 [connection signal="request_completed" from="HTTPRequest" to="." method="_on_dictonary_request_completed"]
