@@ -1,0 +1,8 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://ccs8woo4t2u66"]
+
+[ext_resource type="FontFile" uid="uid://nulw7r7rt4db" path="res://Fonts/NotoSans-Bold.ttf" id="1_qw0i3"]
+
+[resource]
+font = ExtResource("1_qw0i3")
+font_size = 23
+font_color = Color(0.227451, 0.52549, 1, 1)
