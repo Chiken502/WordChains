@@ -801,7 +801,21 @@ func _on_dictonary_request_completed(
 			_reset_lookup_flags()
 			$DictonaryPanel.loading = false
 			$DictonaryPanel.word = resolved_word.capitalize()
-			$DictonaryPanel.definition = tr("GAME_DEFINITION_FOR") + " " + resolved_word.capitalize() + " " + tr("GAME_DEFINTION_NOT_FOUND")
+			
+			var lang = ""
+			match _get_target_lang_code():
+				"en":
+					lang = tr("LANGUAGE_NAME_ENGLISH")
+				"de":
+					lang = tr("LANGUAGE_NAME_GERMAN")
+				"es":
+					lang = tr("LANGUAGE_NAME_SPANISH")
+				"fr":
+					lang = tr("LANGUAGE_NAME_FRENCH")
+			
+			var definition = lang + " " + tr("GAME_DEFINITION_FOR").to_lower() + " " + resolved_word.capitalize() + " " + tr("GAME_DEFINTION_NOT_FOUND")
+			
+			$DictonaryPanel.definition = definition
 			$DictonaryPanel.part_of_speech = tr("GAME_ERROR")
 			$DictonaryPanel.pronunciation = ""
 
