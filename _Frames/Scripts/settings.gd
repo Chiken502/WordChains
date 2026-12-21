@@ -133,6 +133,7 @@ func _on_language_item_selected(index: int) -> void:
 		TranslationServer.set_locale(new_lang.to_lower())
 	else:
 		GameManager.master_language = "n/a"
+		TranslationServer.set_locale(DictionaryManager.current_dict.to_lower())
 
 
 func _on_check_box_pressed() -> void:

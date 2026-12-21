@@ -76,6 +76,7 @@ func load_game():
 	GameManager.hint_flashing = settings_data.get("hintFlash", true)
 	
 	GameManager.master_language = settings_data.get("masterLanguage", "n/a")
+	
 	print("Settings Loaded")
 
 	var save_data = {}
@@ -100,6 +101,11 @@ func load_game():
 	GameManager.total_hints_used = save_data.get("totalHintsUsed", 0)
 	GameManager.total_undos_used = save_data.get("totalUndosUsed", 0)
 	GameManager.total_letters_dragged = save_data.get("totalLetterDragged", 0)
+	
+	if GameManager.master_language != "n/a":
+		TranslationServer.set_locale(GameManager.master_language.to_lower())
+	else:
+		TranslationServer.set_locale(DictionaryManager.current_dict.to_lower())
 	print("Game Loaded")
 
 
