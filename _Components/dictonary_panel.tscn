@@ -6,6 +6,43 @@
 [ext_resource type="LabelSettings" uid="uid://b5xga74j7h5dh" path="res://Resources/dictonary_word.tres" id="3_f07js"]
 [ext_resource type="LabelSettings" uid="uid://bsp6c6y4nxdwg" path="res://Resources/header_label.tres" id="4_v5lsc"]
 
+[sub_resource type="Animation" id="Animation_v5lsc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label2:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["..."]
+}
+
+[sub_resource type="Animation" id="Animation_dxibl"]
+resource_name = "loading"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label2:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": ["", ".", "..", "..."]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_l8oyq"]
+_data = {
+&"RESET": SubResource("Animation_v5lsc"),
+&"loading": SubResource("Animation_dxibl")
+}
+
 [node name="DictonaryPanel" type="Control" unique_id=76161317]
 layout_mode = 3
 anchors_preset = 0
@@ -105,18 +142,31 @@ theme = ExtResource("1_4yvfi")
 value = 50.0
 show_percentage = false
 
-[node name="Label" type="Label" parent="ProgressBar" unique_id=1644936561]
+[node name="HBoxContainer" type="HBoxContainer" parent="ProgressBar" unique_id=2016749781]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -63.0
-offset_top = -72.0
-offset_right = 63.0
-offset_bottom = -24.0
+offset_left = -20.0
+offset_top = -87.0
+offset_right = 20.0
+offset_bottom = -16.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Loading"
+
+[node name="Label" type="Label" parent="ProgressBar/HBoxContainer" unique_id=1644936561]
+layout_mode = 2
+text = "LEADERBOARD_LOADING"
 label_settings = ExtResource("3_f07js")
+
+[node name="Label2" type="Label" parent="ProgressBar/HBoxContainer" unique_id=1574491210]
+custom_minimum_size = Vector2(27, 0)
+layout_mode = 2
+text = "..."
+label_settings = ExtResource("3_f07js")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ProgressBar/HBoxContainer" unique_id=853024742]
+libraries/ = SubResource("AnimationLibrary_l8oyq")
+autoplay = &"loading"
