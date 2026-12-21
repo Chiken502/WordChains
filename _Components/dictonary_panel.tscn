@@ -124,9 +124,12 @@ vertical_alignment = 1
 [node name="Deffinition" type="Label" parent="VBoxContainer" unique_id=1507514094]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
+size_flags_vertical = 3
 text = "(countable, uncountable) The process by which something is loaded."
 label_settings = ExtResource("3_4cwcn")
 autowrap_mode = 3
+resize_font_to_fit = true
+maximum_font_size = 30
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=1171764996]
 layout_mode = 1
