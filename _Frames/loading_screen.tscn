@@ -161,6 +161,7 @@ text = "..."
 label_settings = ExtResource("2_18ius")
 
 [node name="Status" type="Label" parent="Control" unique_id=50319296]
+visible = false
 custom_minimum_size = Vector2(478, 0)
 layout_mode = 1
 anchors_preset = 8
@@ -181,6 +182,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="Wifi" type="Label" parent="Control" unique_id=34743318]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
