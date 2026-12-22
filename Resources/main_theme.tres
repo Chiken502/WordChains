@@ -2,8 +2,12 @@
 
 [ext_resource type="FontFile" uid="uid://b7yw8isv2eixq" path="res://Fonts/Font Awesome 7 Free-Solid-900.otf" id="1_gp45f"]
 [ext_resource type="FontFile" uid="uid://ca8dx2diwqldv" path="res://Fonts/Zain-Black.ttf" id="1_jgrfi"]
+[ext_resource type="AudioStream" uid="uid://ckcro00mj45h4" path="res://Audio/Sfx/button_hover.tres" id="2_gp45f"]
 [ext_resource type="Texture2D" uid="uid://cnbcw6glyrqp3" path="res://Resources/caret-down.png" id="2_vocpi"]
+[ext_resource type="AudioStream" uid="uid://dbp4k6jcgf6ws" path="res://Audio/Sfx/button_press.tres" id="3_4x8ju"]
 [ext_resource type="FontFile" uid="uid://cc1ov6crrsoo8" path="res://Fonts/Zain-Bold.ttf" id="3_6kckp"]
+[ext_resource type="AudioStream" uid="uid://dphjieuyvlcb3" path="res://Audio/Sfx/typing.tres" id="5_4x8ju"]
+[ext_resource type="AudioStream" uid="uid://bxfa0ji836cfm" path="res://Audio/Sfx/Completion.wav" id="6_42u4b"]
 [ext_resource type="FontFile" uid="uid://bjy5iambxwpes" path="res://Fonts/Zain-ExtraBold.ttf" id="6_vocpi"]
 [ext_resource type="FontFile" uid="uid://bo7ym3u2d3iej" path="res://Fonts/Zain-Regular.ttf" id="9_4x8ju"]
 
@@ -330,6 +334,8 @@ Button/colors/font_pressed_color = Color(0.447059, 0.690196, 0.992157, 1)
 Button/constants/outline_size = 0
 Button/font_sizes/font_size = 50
 Button/fonts/font = ExtResource("1_gp45f")
+Button/sounds/hover_sound = ExtResource("2_gp45f")
+Button/sounds/pressed_sound = ExtResource("3_4x8ju")
 Button/styles/disabled = SubResource("StyleBoxFlat_gp45f")
 Button/styles/focus = SubResource("StyleBoxFlat_m0p4l")
 Button/styles/hover = SubResource("StyleBoxFlat_rorxa")
@@ -363,6 +369,8 @@ LineEdit/colors/font_placeholder_color = Color(0.447059, 0.690196, 0.992157, 1)
 LineEdit/constants/caret_width = 2
 LineEdit/font_sizes/font_size = 32
 LineEdit/fonts/font = ExtResource("3_6kckp")
+LineEdit/sounds/text_changed_sound = ExtResource("5_4x8ju")
+LineEdit/sounds/text_submitted_sound = ExtResource("6_42u4b")
 LineEdit/styles/focus = SubResource("StyleBoxFlat_6kckp")
 LineEdit/styles/normal = SubResource("StyleBoxFlat_mvqqf")
 OptionButton/colors/font_color = Color(0.588235, 0.847059, 0.996078, 1)
@@ -406,6 +414,7 @@ TooltipLabel/colors/font_color = Color(0.588235, 0.847059, 0.996078, 1)
 TooltipLabel/font_sizes/font_size = 26
 TooltipLabel/fonts/font = ExtResource("6_vocpi")
 TooltipPanel/styles/panel = SubResource("StyleBoxFlat_56ccj")
+VScrollBar/sounds/drag_started_sound = ExtResource("2_gp45f")
 VScrollBar/styles/grabber = SubResource("StyleBoxFlat_bxlu1")
 VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_tcd8h")
 VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_4fnhv")

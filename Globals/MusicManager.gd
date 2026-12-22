@@ -16,7 +16,8 @@ func stop_music():
 	$MusicPlayer.stop()
 
 func button_pressed():
-	$ButtonPress.play()
+	pass
+	#$ButtonPress.play()
 
 
 func error_sound():

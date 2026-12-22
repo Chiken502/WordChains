@@ -175,4 +175,3 @@ label_settings = ExtResource("3_f07js")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ProgressBar/HBoxContainer" unique_id=853024742]
 libraries/ = SubResource("AnimationLibrary_l8oyq")
-autoplay = &"loading"

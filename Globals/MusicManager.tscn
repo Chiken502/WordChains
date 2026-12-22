@@ -5,10 +5,21 @@
 [ext_resource type="AudioStream" uid="uid://d0yagxd1h4w5w" path="res://Audio/Music/MusicLoop.mp3" id="3_58ywj"]
 [ext_resource type="AudioStream" uid="uid://dbp4k6jcgf6ws" path="res://Audio/Sfx/button_press.tres" id="3_wpqth"]
 [ext_resource type="AudioStream" uid="uid://bf62ptypehplv" path="res://Audio/Sfx/connect.tres" id="5_ikyyu"]
-[ext_resource type="AudioStream" uid="uid://b22gagtightox" path="res://Audio/Sfx/complete.mp3" id="6_58ywj"]
+[ext_resource type="AudioStream" uid="uid://bxfa0ji836cfm" path="res://Audio/Sfx/Completion.wav" id="6_58ywj"]
 [ext_resource type="AudioStream" uid="uid://3xdi5itq57ei" path="res://Audio/Sfx/error.wav" id="7_4qjg3"]
 [ext_resource type="AudioStream" uid="uid://bokxkaurj4tbf" path="res://Audio/Sfx/soundFeedback1.wav" id="8_58ywj"]
 [ext_resource type="AudioStream" uid="uid://cb6t56ih5ggad" path="res://Audio/Sfx/slide.tres" id="8_ikyyu"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_58ywj"]
+random_pitch = 1.2599211
+streams_count = 1
+stream_0/stream = ExtResource("6_58ywj")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_4qjg3"]
+random_pitch = 1.0116194
+random_volume_offset_db = 1.0
+streams_count = 1
+stream_0/stream = ExtResource("7_4qjg3")
 
 [node name="MusicManager" type="Node" unique_id=638930847]
 script = ExtResource("1_721ig")
@@ -33,11 +44,15 @@ stream = ExtResource("5_ikyyu")
 bus = &"SFX Bus"
 
 [node name="Complete" type="AudioStreamPlayer" parent="." unique_id=773588708]
-stream = ExtResource("6_58ywj")
+stream = SubResource("AudioStreamRandomizer_58ywj")
+volume_db = 15.0
 bus = &"SFX Bus"
 
 [node name="Error" type="AudioStreamPlayer" parent="." unique_id=498004953]
-stream = ExtResource("7_4qjg3")
+stream = SubResource("AudioStreamRandomizer_4qjg3")
+volume_db = -4.0
+pitch_scale = 0.7
+max_polyphony = 10
 bus = &"SFX Bus"
 
 [node name="Slide" type="AudioStreamPlayer" parent="." unique_id=628352024]

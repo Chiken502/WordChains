@@ -24,6 +24,7 @@ tracks/0/keys = {
 [sub_resource type="Animation" id="Animation_lv3td"]
 resource_name = "loading"
 loop_mode = 1
+step = 0.05
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -127,6 +128,7 @@ autoplay = &"loading"
 
 [node name="Control" type="Control" parent="." unique_id=1411546832]
 layout_mode = 1
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_bottom = -188.0

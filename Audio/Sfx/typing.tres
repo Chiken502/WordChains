@@ -1,0 +1,21 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://dphjieuyvlcb3"]
+
+[ext_resource type="AudioStream" uid="uid://bmkc2t7d7o7cm" path="res://Audio/Sfx/typing-01.wav" id="1_rtpls"]
+[ext_resource type="AudioStream" uid="uid://bg7m55jywo112" path="res://Audio/Sfx/typing-02.wav" id="2_adv74"]
+[ext_resource type="AudioStream" uid="uid://ct5agrc6gu0oa" path="res://Audio/Sfx/typing-03.wav" id="3_uluff"]
+[ext_resource type="AudioStream" uid="uid://coo3bp8q8g5co" path="res://Audio/Sfx/typing-04.wav" id="4_e3tw1"]
+[ext_resource type="AudioStream" uid="uid://blxlqntfvrfcq" path="res://Audio/Sfx/typing-05.wav" id="5_82f7l"]
+[ext_resource type="AudioStream" uid="uid://dt8wgtvketril" path="res://Audio/Sfx/typing-06.wav" id="6_6n5rw"]
+[ext_resource type="AudioStream" uid="uid://2ane0fej3j2q" path="res://Audio/Sfx/typing-07.wav" id="7_6yghg"]
+
+[resource]
+random_pitch = 1.005793
+random_volume_offset_db = 0.2
+streams_count = 7
+stream_0/stream = ExtResource("1_rtpls")
+stream_1/stream = ExtResource("2_adv74")
+stream_2/stream = ExtResource("3_uluff")
+stream_3/stream = ExtResource("4_e3tw1")
+stream_4/stream = ExtResource("5_82f7l")
+stream_5/stream = ExtResource("6_6n5rw")
+stream_6/stream = ExtResource("7_6yghg")

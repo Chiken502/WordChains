@@ -6,12 +6,25 @@
 [ext_resource type="Theme" uid="uid://2g72kvtstj68" path="res://Resources/main_theme.tres" id="4_3g1ng"]
 [ext_resource type="FontFile" uid="uid://cd4ejwmk1cv4w" path="res://Fonts/Zain-Light.ttf" id="4_6wqon"]
 [ext_resource type="FontFile" uid="uid://bo7ym3u2d3iej" path="res://Fonts/Zain-Regular.ttf" id="5_xb2by"]
+[ext_resource type="AudioStream" uid="uid://xf46myklewry" path="res://Audio/Sfx/undo.wav" id="6_03m4y"]
 [ext_resource type="FontFile" uid="uid://ca8dx2diwqldv" path="res://Fonts/Zain-Black.ttf" id="6_xb2by"]
+[ext_resource type="AudioStream" uid="uid://gtrgnw1ystxg" path="res://Audio/Sfx/hint.wav" id="7_f2eoe"]
 [ext_resource type="Script" uid="uid://d2toi3smadpcb" path="res://Classes/color_agent.gd" id="7_p1fqw"]
 [ext_resource type="Script" uid="uid://bsyq6eq20ibx" path="res://_GameFrame/ShakingCamera.gd" id="8_6wqon"]
+[ext_resource type="AudioStream" uid="uid://dn8gom6k6hvja" path="res://Audio/Sfx/reset.wav" id="9_pbrdr"]
 [ext_resource type="FontFile" uid="uid://bjy5iambxwpes" path="res://Fonts/Zain-ExtraBold.ttf" id="9_v6k16"]
 [ext_resource type="Script" uid="uid://cfqtlp2b80r4n" path="res://_GameFrame/tutorial_manager.gd" id="10_56ccj"]
 [ext_resource type="PackedScene" uid="uid://bhdbqn4chevmy" path="res://_Components/dictonary_panel.tscn" id="12_arg6f"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_b2fto"]
+random_pitch = 1.0174797
+streams_count = 1
+stream_0/stream = ExtResource("6_03m4y")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_03m4y"]
+random_pitch = 1.0174797
+streams_count = 1
+stream_0/stream = ExtResource("7_f2eoe")
 
 [sub_resource type="LabelSettings" id="LabelSettings_6wqon"]
 line_spacing = 0.0
@@ -33,6 +46,11 @@ font_size = 80
 font_color = Color(0.227451, 0.52549, 1, 1)
 outline_size = 5
 outline_color = Color(0.227451, 0.52549, 1, 1)
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_arg6f"]
+random_pitch = 1.0174797
+streams_count = 1
+stream_0/stream = ExtResource("9_pbrdr")
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_80nbo"]
 normal = Vector2(1, 0)
@@ -153,6 +171,7 @@ custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 offset_transform_enabled = true
 theme = ExtResource("4_3g1ng")
+theme_override_sounds/pressed_sound = SubResource("AudioStreamRandomizer_b2fto")
 disabled = true
 text = "arrow-rotate-right"
 
@@ -170,6 +189,7 @@ custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 offset_transform_enabled = true
 theme = ExtResource("4_3g1ng")
+theme_override_sounds/pressed_sound = SubResource("AudioStreamRandomizer_03m4y")
 disabled = true
 text = "LightBulb"
 
@@ -313,6 +333,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 offset_transform_enabled = true
 theme = ExtResource("4_3g1ng")
+theme_override_sounds/pressed_sound = SubResource("AudioStreamRandomizer_arg6f")
 theme_override_colors/font_disabled_color = Color(0.44705883, 0.6901961, 0.99215686, 0)
 theme_override_font_sizes/font_size = 26
 text = "arrows-spin"

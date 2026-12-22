@@ -25,6 +25,7 @@ config/icon="res://icon.svg"
 [audio]
 
 buses/default_bus_layout="uid://v2w37dpwha52"
+buses/gui_theme_bus=&"SFX Bus"
 
 [autoload]
 
