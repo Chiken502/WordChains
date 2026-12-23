@@ -660,9 +660,10 @@ func _on_dictonary_pressed() -> void:
 	deffiniton_showing = !deffiniton_showing
 
 	if deffiniton_showing:
-		var url = "https://api.wiktapi.dev/v1/%s/word/%s/pronunciations" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower()]
+		var url = "https://api.wiktapi.dev/v1/%s/word/%s/pronunciations?lang=%s" % [DictionaryManager.current_dict.to_lower(), current_word.to_lower(), DictionaryManager.current_dict.to_lower()]
 		var error = http_request.request(url)
 		$DictonaryPanel.loading = true
+		$DictonaryPanel.pronunciation = ""
 
 		if error != OK:
 			$DictonaryPanel.loading = false
