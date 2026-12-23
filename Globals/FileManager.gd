@@ -99,6 +99,7 @@ func load_game():
 	GameManager.progress = save_data.get("progress", GameManager.defult_progress.duplicate(true))
 	DictionaryManager.change_dictionary(save_data.get("lastLanguage", "EN"))
 	
+	GameManager.daily_puzzles_completed = save_data.get("dailyPuzzlesCompleted", 0)
 	GameManager.total_timed_mode_puzzles_completed = save_data.get("totalTimedLevelsCompleted", 0)
 	GameManager.best_timed_mode = save_data.get("bestTimedMode", 0)
 	GameManager.total_hints_used = save_data.get("totalHintsUsed", 0)
