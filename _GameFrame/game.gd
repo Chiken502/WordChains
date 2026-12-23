@@ -654,6 +654,9 @@ func _on_timed_mode_timer_timeout() -> void:
 
 	if timed_mode_minutes == 0 and timed_mode_seconds <= 3:
 		$Control/levelInfo/levelNum.label_settings.font_size += 10
+		if timed_mode_seconds == 0:
+			$timedModeStatus.stream = preload("res://Audio/Sfx/TMdone.wav")
+		$timedModeStatus.play()
 
 
 func _on_dictonary_pressed() -> void:
