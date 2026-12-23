@@ -115,6 +115,14 @@ func _tween_button_scale(button: Button, target_scale: Vector2) -> void:
 	tween.tween_property(button, "offset_transform_scale", target_scale, 0.1)
 
 
+func _input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			if state == OPEN:
+				if !$VBoxContainer.get_global_rect().has_point(get_global_mouse_position()):
+					contract()
+
+
 func _on_control_mouse_entered(button: Button) -> void:
 	_tween_button_scale(button, Vector2(1.1, 1.1))
 
