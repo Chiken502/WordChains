@@ -1,1530 +1,527 @@
 {
   "word_length": "mixed",
-  "total_puzzles": 356,
+  "total_puzzles": 366,
   "puzzles": [
     {
-      "start": "HEISER",
-      "target": "REIBEN",
+      "start": "HESSE",
+      "target": "MARKE",
       "solution": [
-        "HEISER",
-        "LEISER",
-        "LEISEN",
-        "REISEN",
-        "REIBEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LAUF",
-      "target": "ZAUN",
-      "solution": [
-        "LAUF",
-        "KAUF",
-        "KAUM",
-        "ZAUM",
-        "ZAUN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "NORDEN",
-      "target": "WAISEN",
-      "solution": [
-        "NORDEN",
-        "WORDEN",
-        "WERDEN",
-        "WEIDEN",
-        "WEISEN",
-        "WAISEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DORA",
-      "target": "MALE",
-      "solution": [
-        "DORA",
-        "DORF",
-        "DARF",
-        "WARF",
-        "WARE",
-        "WALE",
-        "MALE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MERKEL",
-      "target": "PILZEN",
-      "solution": [
-        "MERKEL",
-        "MERKEN",
-        "WERKEN",
-        "WERTEN",
-        "WELTEN",
-        "WELLEN",
-        "WILLEN",
-        "PILLEN",
-        "PILZEN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "MAUS",
-      "target": "RIET",
-      "solution": [
-        "MAUS",
-        "BAUS",
-        "BASS",
-        "BISS",
-        "RISS",
-        "RIES",
-        "RIET"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MWST",
-      "target": "TEXT",
-      "solution": [
-        "MWST",
-        "MAST",
-        "FAST",
-        "FEST",
-        "TEST",
-        "TEXT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HAGEN",
-      "target": "WEBER",
-      "solution": [
-        "HAGEN",
-        "WAGEN",
-        "WEGEN",
-        "WEBEN",
-        "WEBER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HAND",
-      "target": "MAUT",
-      "solution": [
-        "HAND",
-        "HANS",
-        "HAUS",
-        "MAUS",
-        "MAUT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DAVID",
-      "target": "DEVON",
-      "solution": [
-        "DAVID",
-        "DAVIS",
-        "DAVOS",
-        "DAVON",
-        "DEVON"
-      ],
-      "steps": 4,
-      "difficulty": 3
-    },
-    {
-      "start": "HERB",
-      "target": "LARS",
-      "solution": [
-        "HERB",
-        "HERZ",
-        "HARZ",
-        "HART",
-        "BART",
-        "BARS",
-        "LARS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "KURVE",
-      "target": "RINDE",
-      "solution": [
-        "KURVE",
-        "KURZE",
-        "KERZE",
-        "KERNE",
-        "KENNE",
-        "RENNE",
-        "RINNE",
-        "RINDE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "BOXEN",
-      "target": "JENER",
-      "solution": [
-        "BOXEN",
-        "BODEN",
-        "RODEN",
-        "REDEN",
-        "JEDEN",
-        "JENEN",
-        "JENER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "JAHN",
-      "target": "RATE",
-      "solution": [
-        "JAHN",
-        "WAHN",
-        "WARN",
-        "WARE",
-        "RARE",
-        "RATE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HAUS",
-      "target": "SIND",
-      "solution": [
-        "HAUS",
-        "HANS",
-        "HAND",
-        "SAND",
-        "SIND"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "JUDE",
-      "target": "NEUE",
-      "solution": [
-        "JUDE",
-        "JEDE",
-        "REDE",
-        "REUE",
-        "NEUE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BIETE",
-      "target": "GELBE",
-      "solution": [
-        "BIETE",
-        "BEETE",
-        "BESTE",
-        "GESTE",
-        "GELTE",
-        "GELBE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GESTEN",
-      "target": "WILDER",
-      "solution": [
-        "GESTEN",
-        "WESTEN",
-        "WELTEN",
-        "WELLEN",
-        "WILLEN",
-        "WILDEN",
-        "WILDER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PAPST",
-      "target": "REIHE",
-      "solution": [
-        "PAPST",
-        "PASST",
-        "PASSE",
-        "RASSE",
-        "RASTE",
-        "RESTE",
-        "REITE",
-        "REIHE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "MARX",
-      "target": "MILZ",
-      "solution": [
-        "MARX",
-        "MARS",
-        "MAUS",
-        "MAUT",
-        "MALT",
-        "MALZ",
-        "MILZ"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MACHO",
-      "target": "ZUCKT",
-      "solution": [
-        "MACHO",
-        "MACHT",
-        "WACHT",
-        "WUCHT",
-        "ZUCHT",
-        "ZUCKT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LAST",
-      "target": "WERK",
-      "solution": [
-        "LAST",
-        "LEST",
-        "WEST",
-        "WERT",
-        "WERK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FALTER",
-      "target": "WETTEN",
-      "solution": [
-        "FALTER",
-        "WALTER",
-        "WALTEN",
-        "WELTEN",
-        "WETTEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BANKER",
-      "target": "BIETER",
-      "solution": [
-        "BANKER",
-        "BUNKER",
-        "BUNTER",
-        "BUTTER",
-        "BITTER",
-        "BIETER"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DEREN",
-      "target": "TIGER",
-      "solution": [
-        "DEREN",
-        "DEGEN",
-        "REGEN",
-        "REGER",
-        "NEGER",
-        "NIGER",
-        "TIGER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GASSEN",
-      "target": "MORDEN",
-      "solution": [
-        "GASSEN",
-        "KASSEN",
-        "KASTEN",
-        "KARTEN",
-        "HARTEN",
-        "HORTEN",
-        "HORDEN",
-        "MORDEN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "POSTEN",
-      "target": "WORTES",
-      "solution": [
-        "POSTEN",
-        "KOSTEN",
-        "KASTEN",
-        "KARTEN",
-        "WARTEN",
-        "WORTEN",
-        "WORTES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MERKT",
-      "target": "TASSE",
-      "solution": [
-        "MERKT",
-        "MARKT",
-        "MARKE",
-        "MASKE",
+        "HESSE",
+        "MESSE",
         "MASSE",
-        "TASSE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "SEINES",
-      "target": "WERTEN",
-      "solution": [
-        "SEINES",
-        "SEINEN",
-        "WEINEN",
-        "WEITEN",
-        "WERTEN"
+        "MASKE",
+        "MARKE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "FAST",
-      "target": "REIM",
+      "start": "BONN",
+      "target": "WARE",
       "solution": [
-        "FAST",
-        "RAST",
-        "REST",
-        "REIT",
-        "REIM"
+        "BONN",
+        "BANN",
+        "WANN",
+        "WARN",
+        "WARE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BEUGEN",
-      "target": "FEINEM",
+      "start": "KAUFEN",
+      "target": "SPATEN",
       "solution": [
-        "BEUGEN",
-        "ZEUGEN",
-        "ZEIGEN",
-        "FEIGEN",
-        "FEINEN",
-        "FEINEM"
+        "KAUFEN",
+        "SAUFEN",
+        "SAUREN",
+        "SPUREN",
+        "SPAREN",
+        "SPATEN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "GANZES",
-      "target": "GESTEN",
+      "start": "DORN",
+      "target": "SPAN",
       "solution": [
-        "GANZES",
-        "GANZEN",
-        "TANZEN",
-        "TANTEN",
-        "TASTEN",
-        "TESTEN",
-        "GESTEN"
+        "DORN",
+        "KORN",
+        "KERN",
+        "KEIN",
+        "SEIN",
+        "SPIN",
+        "SPAN"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "BANNEN",
-      "target": "HEIMEN",
+      "start": "SIEGES",
+      "target": "WELPEN",
       "solution": [
-        "BANNEN",
-        "BINNEN",
-        "BINDEN",
-        "WINDEN",
-        "WENDEN",
-        "WEIDEN",
-        "HEIDEN",
-        "HEIMEN"
+        "SIEGES",
+        "SIEGEN",
+        "WIEGEN",
+        "WIESEN",
+        "WISSEN",
+        "WESSEN",
+        "WESPEN",
+        "WELPEN"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "KILLER",
-      "target": "NIEDER",
+      "start": "HEIZEN",
+      "target": "REALER",
       "solution": [
-        "KILLER",
-        "KILLEN",
-        "WILLEN",
-        "WILDEN",
-        "WILDER",
-        "WIEDER",
-        "NIEDER"
+        "HEIZEN",
+        "HEILEN",
+        "SEILEN",
+        "SEILER",
+        "SEGLER",
+        "REGLER",
+        "REALER"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FUGEN",
-      "target": "JEDEM",
+      "start": "FANDEN",
+      "target": "ZIEGEN",
       "solution": [
-        "FUGEN",
-        "FEGEN",
-        "REGEN",
-        "REDEN",
-        "JEDEN",
-        "JEDEM"
+        "FANDEN",
+        "BANDEN",
+        "BINDEN",
+        "BINGEN",
+        "BIEGEN",
+        "ZIEGEN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "HANG",
-      "target": "MAUT",
-      "solution": [
-        "HANG",
-        "HANS",
-        "HAUS",
-        "MAUS",
-        "MAUT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HUHN",
-      "target": "RUIN",
-      "solution": [
-        "HUHN",
-        "HAHN",
-        "HAIN",
-        "RAIN",
-        "RUIN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SINN",
+      "start": "DECK",
       "target": "WEIN",
       "solution": [
-        "SINN",
-        "KINN",
-        "KANN",
-        "WANN",
-        "WENN",
-        "WEIN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HIER",
-      "target": "WEGE",
-      "solution": [
-        "HIER",
-        "HEER",
-        "MEER",
-        "MEHR",
-        "WEHR",
-        "WEHE",
-        "WEGE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "ROCH",
-      "target": "SEID",
-      "solution": [
-        "ROCH",
-        "DOCH",
-        "DOCK",
         "DECK",
         "DENK",
         "DENN",
-        "DEIN",
-        "SEIN",
-        "SEID"
+        "WENN",
+        "WEIN"
       ],
-      "steps": 8,
-      "difficulty": 5
+      "steps": 4,
+      "difficulty": 2
     },
     {
-      "start": "HELD",
-      "target": "SEHE",
+      "start": "MAGER",
+      "target": "ROTEN",
       "solution": [
-        "HELD",
-        "HOLD",
-        "HOLE",
-        "HOHE",
-        "ROHE",
-        "REHE",
-        "SEHE"
+        "MAGER",
+        "MAGEN",
+        "RAGEN",
+        "RATEN",
+        "ROTEN"
       ],
-      "steps": 6,
-      "difficulty": 4
+      "steps": 4,
+      "difficulty": 2
     },
     {
-      "start": "KASTEN",
-      "target": "KEIMEN",
+      "start": "FAND",
+      "target": "HAKT",
       "solution": [
-        "KASTEN",
-        "RASTEN",
-        "RESTEN",
-        "REITEN",
-        "REIMEN",
-        "KEIMEN"
+        "FAND",
+        "HAND",
+        "HANF",
+        "HALF",
+        "HALT",
+        "HAKT"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "RINGER",
-      "target": "WINDET",
+      "start": "STUFEN",
+      "target": "ZUNGEN",
       "solution": [
-        "RINGER",
-        "FINGER",
-        "FINDER",
-        "FINDET",
-        "WINDET"
+        "STUFEN",
+        "SAUFEN",
+        "SAUGEN",
+        "SANGEN",
+        "LANGEN",
+        "LUNGEN",
+        "ZUNGEN"
       ],
-      "steps": 4,
-      "difficulty": 2
+      "steps": 6,
+      "difficulty": 4
     },
     {
-      "start": "TAPPEN",
-      "target": "TAUBEN",
+      "start": "LAMA",
+      "target": "TALK",
       "solution": [
-        "TAPPEN",
-        "RAPPEN",
-        "RAUPEN",
-        "RAUBEN",
-        "TAUBEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MAMA",
-      "target": "WAHR",
-      "solution": [
-        "MAMA",
         "LAMA",
         "LAMM",
-        "LAHM",
-        "LAHR",
-        "WAHR"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DANN",
-      "target": "TICK",
-      "solution": [
-        "DANN",
-        "DENN",
-        "DENK",
-        "DECK",
-        "KECK",
-        "KICK",
-        "TICK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FEIGE",
-      "target": "KAUFT",
-      "solution": [
-        "FEIGE",
-        "FEINE",
-        "LEINE",
-        "LEITE",
-        "LEUTE",
-        "LAUTE",
-        "LAUFE",
-        "KAUFE",
-        "KAUFT"
+        "DAMM",
+        "DARM",
+        "WARM",
+        "WARD",
+        "WALD",
+        "WALK",
+        "TALK"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "REUE",
-      "target": "TITO",
+      "start": "LAOS",
+      "target": "SAGA",
       "solution": [
-        "REUE",
-        "RAUE",
-        "RATE",
-        "ROTE",
-        "TOTE",
-        "TOTO",
-        "TITO"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BOSS",
-      "target": "MONT",
-      "solution": [
-        "BOSS",
-        "BISS",
-        "MISS",
-        "MIST",
-        "MOST",
-        "MONT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "NETZEN",
-      "target": "WEIDEN",
-      "solution": [
-        "NETZEN",
-        "HETZEN",
-        "HEIZEN",
-        "WEIZEN",
-        "WEIDEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "NESS",
-      "target": "RISS",
-      "solution": [
-        "NESS",
-        "NASS",
-        "BASS",
-        "BISS",
-        "RISS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MOST",
-      "target": "RARE",
-      "solution": [
-        "MOST",
-        "ROST",
+        "LAOS",
+        "LASS",
+        "LAST",
         "RAST",
         "RAGT",
-        "RAGE",
-        "RARE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LANGE",
-      "target": "SINUS",
-      "solution": [
-        "LANGE",
-        "LANDE",
-        "LINDE",
-        "LINKE",
-        "LINKS",
-        "LINUS",
-        "SINUS"
+        "SAGT",
+        "SAGA"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DOCK",
-      "target": "KALI",
+      "start": "LEITEN",
+      "target": "WINKEN",
       "solution": [
-        "DOCK",
-        "BOCK",
-        "BACK",
-        "BANK",
-        "TANK",
-        "TALK",
-        "KALK",
-        "KALI"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "HEIDI",
-      "target": "NETZE",
-      "solution": [
-        "HEIDI",
-        "HEIDE",
-        "WEIDE",
-        "WEITE",
-        "WETTE",
-        "NETTE",
-        "NETZE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HARZ",
-      "target": "HEXE",
-      "solution": [
-        "HARZ",
-        "HART",
-        "HAFT",
-        "HEFT",
-        "HEFE",
-        "HEXE"
+        "LEITEN",
+        "WEITEN",
+        "WERTEN",
+        "WERKEN",
+        "WIRKEN",
+        "WINKEN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "FAST",
-      "target": "RODE",
+      "start": "HARFE",
+      "target": "TAUBE",
       "solution": [
-        "FAST",
-        "RAST",
-        "ROST",
-        "ROSE",
-        "RODE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "STEH",
-      "target": "TIEF",
-      "solution": [
-        "STEH",
-        "SIEH",
-        "LIEH",
-        "LIEF",
-        "TIEF"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SIND",
-      "target": "WEIN",
-      "solution": [
-        "SIND",
-        "WIND",
-        "WAND",
-        "WANN",
-        "WENN",
-        "WEIN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GOLDEN",
-      "target": "SERBEN",
-      "solution": [
-        "GOLDEN",
-        "HOLDEN",
-        "HELDEN",
-        "HERDEN",
-        "WERDEN",
-        "WERBEN",
-        "SERBEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BIETER",
-      "target": "TEXTER",
-      "solution": [
-        "BIETER",
-        "BITTER",
-        "RITTER",
-        "RETTER",
-        "FETTER",
-        "FESTER",
-        "TESTER",
-        "TEXTER"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DELL",
-      "target": "WARF",
-      "solution": [
-        "DELL",
-        "FELL",
-        "FALL",
-        "WALL",
-        "WALD",
-        "WARD",
-        "WARF"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BIEGT",
-      "target": "VIELE",
-      "solution": [
-        "BIEGT",
-        "LIEGT",
-        "LIEGE",
-        "ZIEGE",
-        "ZIELE",
-        "VIELE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HALTE",
-      "target": "SORTE",
-      "solution": [
-        "HALTE",
+        "HARFE",
         "HARTE",
-        "WARTE",
-        "WORTE",
-        "SORTE"
+        "HAUTE",
+        "HAUBE",
+        "TAUBE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "REGTE",
-      "target": "TEILE",
+      "start": "BALLEN",
+      "target": "ZECKEN",
       "solution": [
-        "REGTE",
-        "REITE",
-        "SEITE",
-        "SEILE",
-        "TEILE"
+        "BALLEN",
+        "BALKEN",
+        "BACKEN",
+        "BECKEN",
+        "ZECKEN"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BACH",
-      "target": "BALI",
+      "start": "BATEN",
+      "target": "NEUEM",
       "solution": [
-        "BACH",
-        "BACK",
-        "BANK",
-        "BAND",
-        "BALD",
-        "BALI"
+        "BATEN",
+        "BETEN",
+        "BEBEN",
+        "NEBEN",
+        "NEUEN",
+        "NEUEM"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "DASS",
-      "target": "ZORN",
+      "start": "BAUT",
+      "target": "DIES",
       "solution": [
-        "DASS",
-        "HASS",
-        "HAST",
-        "HART",
-        "HORT",
-        "HORN",
-        "ZORN"
+        "BAUT",
+        "MAUT",
+        "MAST",
+        "MIST",
+        "MISS",
+        "MIES",
+        "DIES"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "RANGES",
-      "target": "ZOCKEN",
+      "start": "BEHR",
+      "target": "BOOT",
       "solution": [
-        "RANGES",
-        "LANGES",
-        "LANGEN",
-        "BANGEN",
-        "BANKEN",
-        "BACKEN",
-        "HACKEN",
-        "HOCKEN",
-        "ZOCKEN"
+        "BEHR",
+        "MEHR",
+        "MOHR",
+        "MOOR",
+        "MOOS",
+        "ZOOS",
+        "ZOOM",
+        "BOOM",
+        "BOOT"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "LEHRER",
-      "target": "WEITET",
+      "start": "WETTEN",
+      "target": "ZIEREN",
       "solution": [
-        "LEHRER",
+        "WETTEN",
+        "BETTEN",
+        "BITTEN",
+        "BIETEN",
+        "NIETEN",
+        "NIEREN",
+        "ZIEREN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "KEINEN",
+      "target": "WALZEN",
+      "solution": [
+        "KEINEN",
+        "WEINEN",
+        "WEITEN",
+        "WELTEN",
+        "WALTEN",
+        "WALZEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LINDEN",
+      "target": "WANDER",
+      "solution": [
+        "LINDEN",
+        "WINDEN",
+        "WUNDEN",
+        "WUNDER",
+        "WANDER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HOCKEN",
+      "target": "WERFEN",
+      "solution": [
+        "HOCKEN",
+        "HECKEN",
+        "WECKEN",
+        "WERKEN",
+        "WERFEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FORM",
+      "target": "ZAHN",
+      "solution": [
+        "FORM",
+        "FARM",
+        "WARM",
+        "WARN",
+        "WAHN",
+        "ZAHN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MORDEN",
+      "target": "SALZEN",
+      "solution": [
+        "MORDEN",
+        "WORDEN",
+        "WORTEN",
+        "WARTEN",
+        "WALTEN",
+        "WALZEN",
+        "SALZEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FIEL",
+      "target": "KOCH",
+      "solution": [
+        "FIEL",
+        "VIEL",
+        "VIEH",
+        "SIEH",
+        "SICH",
+        "DICH",
+        "DOCH",
+        "KOCH"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "LEEREN",
+      "target": "WENDEN",
+      "solution": [
+        "LEEREN",
         "LEHREN",
         "LEHNEN",
         "LEINEN",
         "WEINEN",
-        "WEITEN",
-        "WEITET"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LAND",
-      "target": "MAUT",
-      "solution": [
-        "LAND",
-        "HAND",
-        "HANS",
-        "HAUS",
-        "MAUS",
-        "MAUT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DASS",
-      "target": "WALL",
-      "solution": [
-        "DASS",
-        "HASS",
-        "HALS",
-        "HALL",
-        "WALL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BALI",
-      "target": "HANS",
-      "solution": [
-        "BALI",
-        "BALD",
-        "BAND",
-        "HAND",
-        "HANS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LEBE",
-      "target": "NEWS",
-      "solution": [
-        "LEBE",
-        "LESE",
-        "LEST",
-        "NEST",
-        "NESS",
-        "NEWS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DECKT",
-      "target": "REIZE",
-      "solution": [
-        "DECKT",
-        "DECKE",
-        "HECKE",
-        "HEIKE",
-        "HEIME",
-        "REIME",
-        "REIZE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DESSEN",
-      "target": "HANDEL",
-      "solution": [
-        "DESSEN",
-        "WESSEN",
-        "WEISEN",
         "WEIDEN",
-        "WENDEN",
-        "WINDEN",
-        "WINDEL",
-        "WANDEL",
-        "HANDEL"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "HEILEN",
-      "target": "MARKEN",
-      "solution": [
-        "HEILEN",
-        "MEILEN",
-        "MEIDEN",
-        "MELDEN",
-        "MELKEN",
-        "MERKEN",
-        "MARKEN"
+        "WENDEN"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "BITTE",
-      "target": "HAUBE",
+      "start": "BANKEN",
+      "target": "WERTEN",
       "solution": [
-        "BITTE",
-        "MITTE",
-        "MATTE",
-        "HATTE",
-        "HAUTE",
-        "HAUBE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FELDE",
-      "target": "LEIHE",
-      "solution": [
-        "FELDE",
-        "MELDE",
-        "MEIDE",
-        "LEIDE",
-        "LEIHE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BASS",
-      "target": "SAFT",
-      "solution": [
-        "BASS",
-        "HASS",
-        "HAST",
-        "HAFT",
-        "SAFT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BUDE",
-      "target": "WILL",
-      "solution": [
-        "BUDE",
-        "BADE",
-        "WADE",
-        "WALE",
-        "WALL",
-        "WILL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HEIDI",
-      "target": "LAUBE",
-      "solution": [
-        "HEIDI",
-        "HEIDE",
-        "LEIDE",
-        "LEITE",
-        "LEUTE",
-        "LAUTE",
-        "LAUBE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LITT",
-      "target": "SENF",
-      "solution": [
-        "LITT",
-        "LIFT",
-        "GIFT",
-        "GIBT",
-        "GEBT",
-        "GEBE",
-        "GENE",
-        "GENF",
-        "SENF"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "MALI",
-      "target": "ROMA",
-      "solution": [
-        "MALI",
-        "MALT",
-        "MAST",
-        "RAST",
-        "ROST",
-        "ROSA",
-        "ROMA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BURGEN",
-      "target": "FEINER",
-      "solution": [
-        "BURGEN",
-        "BERGEN",
-        "BERGER",
-        "BERNER",
-        "FERNER",
-        "FEINER"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BARREN",
-      "target": "HARTEM",
-      "solution": [
-        "BARREN",
-        "KARREN",
-        "KARTEN",
-        "HARTEN",
-        "HARTEM"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HATTE",
-      "target": "TINTE",
-      "solution": [
-        "HATTE",
-        "HASTE",
-        "TASTE",
-        "TANTE",
-        "TINTE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "ROBE",
-      "target": "SAUL",
-      "solution": [
-        "ROBE",
-        "RABE",
-        "RAUE",
-        "RAUM",
-        "SAUM",
-        "SAUL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BEIGE",
-      "target": "LOTTE",
-      "solution": [
-        "BEIGE",
-        "BEIDE",
-        "LEIDE",
-        "LEITE",
-        "LEBTE",
-        "LOBTE",
-        "LOTTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FUHR",
-      "target": "TORF",
-      "solution": [
-        "FUHR",
-        "RUHR",
-        "ROHR",
-        "ROHE",
-        "RODE",
-        "TODE",
-        "TORE",
-        "TORF"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "BEIDES",
-      "target": "KURSEN",
-      "solution": [
-        "BEIDES",
-        "BEIDEN",
-        "WEIDEN",
-        "WERDEN",
-        "WURDEN",
-        "KURDEN",
-        "KURSEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GALGEN",
-      "target": "ROUTEN",
-      "solution": [
-        "GALGEN",
-        "GALTEN",
-        "GATTEN",
-        "RATTEN",
-        "ROTTEN",
-        "ROUTEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LANDE",
-      "target": "WEIDE",
-      "solution": [
-        "LANDE",
-        "SANDE",
-        "SENDE",
-        "WENDE",
-        "WEIDE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KOMA",
-      "target": "ROTE",
-      "solution": [
-        "KOMA",
-        "ROMA",
-        "ROSA",
-        "ROSE",
-        "ROTE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LIEF",
-      "target": "MWST",
-      "solution": [
-        "LIEF",
-        "LIES",
-        "MIES",
-        "MISS",
-        "MIST",
-        "MWST"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DANKEN",
-      "target": "DIENER",
-      "solution": [
-        "DANKEN",
         "BANKEN",
-        "BANNEN",
-        "BINNEN",
-        "BIENEN",
-        "DIENEN",
-        "DIENER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BERN",
-      "target": "GRAL",
-      "solution": [
-        "BERN",
-        "BEIN",
-        "DEIN",
-        "DRIN",
-        "URIN",
-        "URAN",
-        "URAL",
-        "GRAL"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "LANGEM",
-      "target": "NIETEN",
-      "solution": [
-        "LANGEM",
-        "LANGEN",
-        "BANGEN",
-        "BINGEN",
-        "BIEGEN",
-        "BIETEN",
-        "NIETEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BILDEN",
-      "target": "MEINEM",
-      "solution": [
-        "BILDEN",
-        "MILDEN",
-        "MELDEN",
-        "MEIDEN",
-        "MEINEN",
-        "MEINEM"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "KERLE",
-      "target": "MEINT",
-      "solution": [
-        "KERLE",
-        "KERNE",
-        "KEINE",
-        "MEINE",
-        "MEINT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DAUM",
-      "target": "VASE",
-      "solution": [
-        "DAUM",
-        "BAUM",
-        "BAUE",
-        "BASE",
-        "VASE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BALL",
-      "target": "GERD",
-      "solution": [
-        "BALL",
-        "FALL",
-        "FELL",
-        "FELD",
-        "GELD",
-        "GERD"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BIRKEN",
-      "target": "FESTER",
-      "solution": [
-        "BIRKEN",
+        "WANKEN",
+        "WINKEN",
         "WIRKEN",
         "WERKEN",
-        "WERTEN",
-        "WESTEN",
-        "FESTEN",
-        "FESTER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GELBES",
-      "target": "SENDEN",
-      "solution": [
-        "GELBES",
-        "GELBEN",
-        "SELBEN",
-        "SERBEN",
-        "WERBEN",
-        "WERDEN",
-        "WENDEN",
-        "SENDEN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "KANTOR",
-      "target": "MAHNEN",
-      "solution": [
-        "KANTOR",
-        "KANTON",
-        "KANTEN",
-        "TANTEN",
-        "TANNEN",
-        "MANNEN",
-        "MAHNEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "KAUFE",
-      "target": "WATTS",
-      "solution": [
-        "KAUFE",
-        "LAUFE",
-        "LAUTE",
-        "LATTE",
-        "WATTE",
-        "WATTS"
+        "WERTEN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "MALT",
-      "target": "MOND",
+      "start": "LAIE",
+      "target": "LEST",
       "solution": [
-        "MALT",
-        "MAST",
-        "MOST",
-        "MONT",
-        "MOND"
+        "LAIE",
+        "LAGE",
+        "LEGE",
+        "LESE",
+        "LEST"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "KANTEN",
+      "start": "KASTEN",
+      "target": "WIESEN",
+      "solution": [
+        "KASTEN",
+        "KISTEN",
+        "KISSEN",
+        "WISSEN",
+        "WIESEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "TAUB",
+      "target": "WEHE",
+      "solution": [
+        "TAUB",
+        "RAUB",
+        "RAUE",
+        "REUE",
+        "REHE",
+        "WEHE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BEFINDET",
+      "target": "LESUNGEN",
+      "solution": [
+        "BEFINDET",
+        "BEFINDEN",
+        "BEFUNDEN",
+        "GEFUNDEN",
+        "GESUNDEN",
+        "GESUNGEN",
+        "LESUNGEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "NETZ",
+      "target": "PACK",
+      "solution": [
+        "NETZ",
+        "NETT",
+        "BETT",
+        "BERT",
+        "BART",
+        "PART",
+        "PARK",
+        "PACK"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "KEIMEN",
+      "target": "SILBEN",
+      "solution": [
+        "KEIMEN",
+        "REIMEN",
+        "REITEN",
+        "SEITEN",
+        "SELTEN",
+        "SELBEN",
+        "SILBEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MILZ",
+      "target": "WURF",
+      "solution": [
+        "MILZ",
+        "MILD",
+        "WILD",
+        "WIRD",
+        "WIRF",
+        "WURF"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HANNE",
+      "target": "RISSE",
+      "solution": [
+        "HANNE",
+        "HANSE",
+        "HASSE",
+        "RASSE",
+        "RISSE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "TANNEN",
       "target": "WESTEN",
       "solution": [
-        "KANTEN",
+        "TANNEN",
         "TANTEN",
         "TASTEN",
         "TESTEN",
@@ -1534,1780 +531,1178 @@
       "difficulty": 2
     },
     {
-      "start": "KEINE",
-      "target": "ZARTE",
+      "start": "FEIGE",
+      "target": "KEHRE",
       "solution": [
-        "KEINE",
-        "WEINE",
-        "WEITE",
-        "WERTE",
-        "WARTE",
-        "ZARTE"
+        "FEIGE",
+        "FEINE",
+        "LEINE",
+        "LEHNE",
+        "LEHRE",
+        "KEHRE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CENT",
-      "target": "HAND",
+      "start": "DORA",
+      "target": "LAHM",
       "solution": [
-        "CENT",
-        "KENT",
-        "KANT",
-        "KANN",
-        "BANN",
-        "BAND",
-        "HAND"
+        "DORA",
+        "DORF",
+        "DARF",
+        "DARM",
+        "DAMM",
+        "LAMM",
+        "LAHM"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "ARMEN",
-      "target": "BUSEN",
+      "start": "FETTER",
+      "target": "WOCHEN",
       "solution": [
-        "ARMEN",
-        "ARGEN",
-        "AUGEN",
-        "FUGEN",
-        "FEGEN",
-        "LEGEN",
-        "LESEN",
-        "BESEN",
-        "BUSEN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "BETEN",
-      "target": "EUREN",
-      "solution": [
-        "BETEN",
-        "BOTEN",
-        "TOTEN",
-        "TOREN",
-        "POREN",
-        "PUREN",
-        "EUREN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HOLZ",
-      "target": "RUHR",
-      "solution": [
-        "HOLZ",
-        "HOLE",
-        "HOHE",
-        "ROHE",
-        "RUHE",
-        "RUHR"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BEIL",
-      "target": "KARG",
-      "solution": [
-        "BEIL",
-        "KEIL",
-        "KERL",
-        "KARL",
-        "KARG"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BEIDES",
-      "target": "WETTEN",
-      "solution": [
-        "BEIDES",
-        "BEIDEN",
-        "WEIDEN",
-        "WEITEN",
-        "WETTEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GANGES",
-      "target": "SAUSEN",
-      "solution": [
-        "GANGES",
-        "LANGES",
-        "LANGEN",
-        "SANGEN",
-        "SAUGEN",
-        "SAUSEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BIENEN",
-      "target": "WEITES",
-      "solution": [
-        "BIENEN",
-        "BIETEN",
-        "BITTEN",
-        "BETTEN",
-        "WETTEN",
-        "WEITEN",
-        "WEITES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HANS",
-      "target": "MAGD",
-      "solution": [
-        "HANS",
-        "GANS",
-        "GAGS",
-        "TAGS",
-        "TAGT",
-        "JAGT",
-        "JAGD",
-        "MAGD"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "GEIER",
-      "target": "MADEN",
-      "solution": [
-        "GEIER",
-        "LEIER",
-        "LEDER",
-        "LUDER",
-        "LUDEN",
-        "LADEN",
-        "MADEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BESTEM",
-      "target": "LASTET",
-      "solution": [
-        "BESTEM",
-        "FESTEM",
-        "FESTEN",
-        "FASTEN",
-        "LASTEN",
-        "LASTET"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FRAUEN",
-      "target": "PROBEN",
-      "solution": [
-        "FRAUEN",
-        "GRAUEN",
-        "GRABEN",
-        "GROBEN",
-        "PROBEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BEFINDEN",
-      "target": "GESUNDES",
-      "solution": [
-        "BEFINDEN",
-        "BEFUNDEN",
-        "GEFUNDEN",
-        "GESUNDEN",
-        "GESUNDES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SEIST",
-      "target": "WELPE",
-      "solution": [
-        "SEIST",
-        "WEIST",
-        "WEILT",
-        "WEILE",
-        "WELLE",
-        "WELPE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MASTEN",
-      "target": "WURDEN",
-      "solution": [
-        "MASTEN",
-        "FASTEN",
-        "FESTEN",
-        "WESTEN",
-        "WERTEN",
-        "WERDEN",
-        "WURDEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DANK",
-      "target": "REGE",
-      "solution": [
-        "DANK",
-        "TANK",
-        "TALK",
-        "WALK",
-        "WALE",
-        "WAGE",
-        "RAGE",
-        "REGE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "BAUTEN",
-      "target": "REINES",
-      "solution": [
-        "BAUTEN",
-        "LAUTEN",
-        "LEUTEN",
-        "LEITEN",
+        "FETTER",
+        "RETTER",
+        "REITER",
         "REITEN",
-        "REINEN",
-        "REINES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "KISSEN",
-      "target": "WAGTEN",
-      "solution": [
-        "KISSEN",
-        "KASSEN",
-        "KASTEN",
-        "KALTEN",
-        "WALTEN",
-        "WAGTEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FESTEN",
-      "target": "WARMEN",
-      "solution": [
-        "FESTEN",
-        "WESTEN",
-        "WERTEN",
-        "WARTEN",
-        "WARMEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KERNE",
-      "target": "WOHLE",
-      "solution": [
-        "KERNE",
-        "KERLE",
-        "KEHLE",
-        "KOHLE",
-        "WOHLE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DINGE",
-      "target": "REIHE",
-      "solution": [
-        "DINGE",
-        "RINGE",
-        "RINNE",
-        "RENNE",
-        "REINE",
-        "REIHE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "RASTEN",
-      "target": "TIEFEM",
-      "solution": [
-        "RASTEN",
-        "RASSEN",
-        "RISSEN",
-        "RIESEN",
-        "RIEFEN",
-        "TIEFEN",
-        "TIEFEM"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "KOLLEG",
-      "target": "WERDEN",
-      "solution": [
-        "KOLLEG",
-        "KOLLER",
-        "KELLER",
-        "HELLER",
-        "HELLEN",
-        "HELDEN",
-        "HERDEN",
-        "WERDEN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "GEHEN",
-      "target": "SCHUF",
-      "solution": [
-        "GEHEN",
-        "SEHEN",
-        "SEHER",
-        "SCHER",
-        "SCHAR",
-        "SCHAF",
-        "SCHUF"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "RAUER",
-      "target": "REGAL",
-      "solution": [
-        "RAUER",
-        "RAUEN",
-        "RAGEN",
-        "REGEN",
-        "REGEL",
-        "REGAL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "NASA",
-      "target": "RAST",
-      "solution": [
-        "NASA",
-        "NASE",
-        "GASE",
-        "GAST",
-        "RAST"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BUNTEN",
-      "target": "RINDER",
-      "solution": [
-        "BUNTEN",
-        "BUNTER",
-        "RUNTER",
-        "RUNDER",
-        "RINDER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BALL",
-      "target": "LAGO",
-      "solution": [
-        "BALL",
-        "WALL",
-        "WALE",
-        "WAGE",
-        "LAGE",
-        "LAGO"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FANDEN",
-      "target": "ZOLLEN",
-      "solution": [
-        "FANDEN",
-        "FINDEN",
-        "WINDEN",
-        "WILDEN",
-        "WILLEN",
-        "WOLLEN",
-        "ZOLLEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GEIGEN",
-      "target": "SAUREN",
-      "solution": [
-        "GEIGEN",
-        "REIGEN",
-        "REITEN",
-        "LEITEN",
-        "LEUTEN",
-        "LAUTEN",
-        "LAUFEN",
-        "SAUFEN",
-        "SAUREN"
+        "REIHEN",
+        "RECHEN",
+        "RACHEN",
+        "WACHEN",
+        "WOCHEN"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "BEIDEN",
-      "target": "NUTZER",
+      "start": "GENF",
+      "target": "WARE",
       "solution": [
-        "BEIDEN",
-        "HEIDEN",
-        "HEIZEN",
-        "HETZEN",
-        "NETZEN",
-        "NUTZEN",
-        "NUTZER"
+        "GENF",
+        "GENE",
+        "GEBE",
+        "GABE",
+        "RABE",
+        "RARE",
+        "WARE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "LASTET",
-      "target": "WARNEN",
+      "start": "HEGT",
+      "target": "WAHR",
       "solution": [
-        "LASTET",
-        "LASTEN",
-        "KASTEN",
-        "KARTEN",
-        "WARTEN",
-        "WARNEN"
+        "HEGT",
+        "HEGE",
+        "WEGE",
+        "WEHE",
+        "WEHR",
+        "WAHR"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "KARREN",
-      "target": "TASSEN",
+      "start": "MORDEN",
+      "target": "WERFER",
       "solution": [
-        "KARREN",
-        "KARTEN",
-        "KASTEN",
-        "TASTEN",
-        "TASSEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FINDER",
-      "target": "SENDEN",
-      "solution": [
-        "FINDER",
-        "FINDEN",
-        "WINDEN",
-        "WENDEN",
-        "SENDEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KANTS",
-      "target": "RAUTE",
-      "solution": [
-        "KANTS",
-        "KANTE",
-        "TANTE",
-        "TASTE",
-        "RASTE",
-        "RAUTE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LINKES",
-      "target": "ZIELEN",
-      "solution": [
-        "LINKES",
-        "LINKEN",
-        "SINKEN",
-        "SINGEN",
-        "SIEGEN",
-        "ZIEGEN",
-        "ZIELEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FIEBER",
-      "target": "LOCKER",
-      "solution": [
-        "FIEBER",
-        "LIEBER",
-        "LIEDER",
-        "LINDER",
-        "LINKER",
-        "LENKER",
-        "LECKER",
-        "LOCKER"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DINGER",
-      "target": "SENDER",
-      "solution": [
-        "DINGER",
-        "DINGEN",
-        "SINGEN",
-        "SINKEN",
-        "SENKEN",
-        "SENDEN",
-        "SENDER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "ROLLEN",
-      "target": "WINDES",
-      "solution": [
-        "ROLLEN",
-        "WOLLEN",
-        "WILLEN",
-        "WILDEN",
-        "WINDEN",
-        "WINDES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GEIER",
-      "target": "LOBEN",
-      "solution": [
-        "GEIER",
-        "LEIER",
-        "LEBER",
-        "LEBEN",
-        "LOBEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BINDEN",
-      "target": "DIEBEN",
-      "solution": [
-        "BINDEN",
-        "BINNEN",
-        "BIENEN",
-        "DIENEN",
-        "DIEBEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FUNKE",
-      "target": "MOTTE",
-      "solution": [
-        "FUNKE",
-        "FUNDE",
-        "MUNDE",
-        "MONDE",
-        "MONTE",
-        "MOTTE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "TOLL",
-      "target": "WOHN",
-      "solution": [
-        "TOLL",
-        "SOLL",
-        "SOLE",
-        "HOLE",
-        "HOHE",
-        "HOHN",
-        "WOHN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FASST",
-      "target": "MEIDE",
-      "solution": [
-        "FASST",
-        "HASST",
-        "HASSE",
-        "HANSE",
-        "HANNE",
-        "HENNE",
-        "HEINE",
-        "MEINE",
-        "MEIDE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "BUSH",
-      "target": "PART",
-      "solution": [
-        "BUSH",
-        "BUCH",
-        "BACH",
-        "BACK",
-        "PACK",
-        "PARK",
-        "PART"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HORDEN",
-      "target": "KURSES",
-      "solution": [
-        "HORDEN",
+        "MORDEN",
         "WORDEN",
-        "WURDEN",
-        "KURDEN",
-        "KURSEN",
-        "KURSES"
+        "WERDEN",
+        "WERFEN",
+        "WERFER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "WAHR",
+      "target": "WURM",
+      "solution": [
+        "WAHR",
+        "WAHN",
+        "WARN",
+        "WARM",
+        "WURM"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BETTE",
+      "target": "NONNE",
+      "solution": [
+        "BETTE",
+        "RETTE",
+        "RENTE",
+        "RENNE",
+        "NENNE",
+        "NONNE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "GINGE",
+      "start": "PIZZEN",
+      "target": "POSTER",
+      "solution": [
+        "PIZZEN",
+        "PILZEN",
+        "PILSEN",
+        "PISSEN",
+        "PISTEN",
+        "POSTEN",
+        "POSTER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FARBEN",
+      "target": "LECKER",
+      "solution": [
+        "FARBEN",
+        "FARMEN",
+        "WARMEN",
+        "WARFEN",
+        "WERFEN",
+        "WERKEN",
+        "WECKEN",
+        "LECKEN",
+        "LECKER"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "SIEGES",
+      "target": "WALZEN",
+      "solution": [
+        "SIEGES",
+        "SIEGEN",
+        "SINGEN",
+        "SANGEN",
+        "WANGEN",
+        "WANZEN",
+        "WALZEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DILL",
+      "target": "SINN",
+      "solution": [
+        "DILL",
+        "WILL",
+        "WILD",
+        "WIND",
+        "SIND",
+        "SINN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HAGEL",
+      "target": "WEHEN",
+      "solution": [
+        "HAGEL",
+        "HEGEL",
+        "HEGEN",
+        "WEGEN",
+        "WEHEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DECKE",
       "target": "SANKT",
       "solution": [
-        "GINGE",
-        "SINGE",
-        "SINGT",
-        "SINKT",
+        "DECKE",
+        "DENKE",
+        "SENKE",
+        "SENKT",
         "SANKT"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "GUSS",
-      "target": "LEST",
+      "start": "BLUME",
+      "target": "HANSE",
       "solution": [
-        "GUSS",
-        "NUSS",
-        "NESS",
-        "NEST",
-        "LEST"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HERD",
-      "target": "ROHE",
-      "solution": [
-        "HERD",
-        "HELD",
-        "HOLD",
-        "HOLE",
-        "HOHE",
-        "ROHE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BAHNEN",
-      "target": "LOCKEN",
-      "solution": [
-        "BAHNEN",
-        "BANNEN",
-        "BANKEN",
-        "BACKEN",
-        "HACKEN",
-        "HOCKEN",
-        "LOCKEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "KUNZ",
-      "target": "TURN",
-      "solution": [
-        "KUNZ",
-        "KUND",
-        "WUND",
-        "WAND",
-        "WARD",
-        "WARM",
-        "WURM",
-        "TURM",
-        "TURN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FESTEN",
-      "target": "LOHNEN",
-      "solution": [
-        "FESTEN",
-        "RESTEN",
-        "REITEN",
-        "LEITEN",
-        "LEINEN",
-        "LEHNEN",
-        "LOHNEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GILDE",
-      "target": "SINKT",
-      "solution": [
-        "GILDE",
-        "WILDE",
-        "WINDE",
-        "WINKE",
-        "WINKT",
-        "SINKT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DEREN",
-      "target": "WAREN",
-      "solution": [
-        "DEREN",
-        "DEGEN",
-        "WEGEN",
-        "WAGEN",
-        "WAREN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HUND",
-      "target": "SONG",
-      "solution": [
-        "HUND",
-        "HAND",
-        "SAND",
-        "SANG",
-        "SONG"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "WUCHT",
-      "target": "ZIEHE",
-      "solution": [
-        "WUCHT",
-        "SUCHT",
-        "SICHT",
-        "SIEHT",
-        "ZIEHT",
-        "ZIEHE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DRIN",
-      "target": "PAUL",
-      "solution": [
-        "DRIN",
-        "DEIN",
-        "MEIN",
-        "MAIN",
-        "MAIL",
-        "MAUL",
-        "PAUL"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BERGEN",
-      "target": "BIRKEN",
-      "solution": [
-        "BERGEN",
-        "BERGER",
-        "BERNER",
-        "WERNER",
-        "WERBER",
-        "WERBEN",
-        "WERKEN",
-        "WIRKEN",
-        "BIRKEN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "DINGER",
-      "target": "WARTEN",
-      "solution": [
-        "DINGER",
-        "DINGEN",
-        "HINGEN",
-        "HINTEN",
-        "HIRTEN",
-        "HARTEN",
-        "WARTEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HECKEN",
-      "target": "WANZEN",
-      "solution": [
-        "HECKEN",
-        "BECKEN",
-        "BACKEN",
-        "BANKEN",
-        "WANKEN",
-        "WANZEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FALL",
-      "target": "REAL",
-      "solution": [
-        "FALL",
-        "FELL",
-        "DELL",
-        "DEAL",
-        "REAL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "NETZEN",
-      "target": "WESSEN",
-      "solution": [
-        "NETZEN",
-        "NETTEN",
-        "WETTEN",
-        "WESTEN",
-        "WESSEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RUND",
-      "target": "WURM",
-      "solution": [
-        "RUND",
-        "WUND",
-        "WAND",
-        "WARD",
-        "WARM",
-        "WURM"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BERG",
-      "target": "ROHE",
-      "solution": [
-        "BERG",
-        "BERT",
-        "WERT",
-        "WEHT",
-        "WEHE",
-        "REHE",
-        "ROHE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FUHREN",
-      "target": "MACHEN",
-      "solution": [
-        "FUHREN",
-        "FAHREN",
-        "FAHNEN",
-        "BAHNEN",
-        "BANNEN",
-        "BANKEN",
-        "BACKEN",
-        "MACKEN",
-        "MACHEN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "MINDEN",
-      "target": "RUINEN",
-      "solution": [
-        "MINDEN",
-        "WINDEN",
-        "WENDEN",
-        "WEIDEN",
-        "WEINEN",
-        "REINEN",
-        "RUINEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FUHREN",
-      "target": "WOHNEN",
-      "solution": [
-        "FUHREN",
-        "FAHREN",
-        "FAHNEN",
-        "BAHNEN",
-        "BOHNEN",
-        "WOHNEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "POREN",
-      "target": "RUFEN",
-      "solution": [
-        "POREN",
-        "PUREN",
-        "HUREN",
-        "HUFEN",
-        "RUFEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DEUTEN",
-      "target": "FASTEN",
-      "solution": [
-        "DEUTEN",
-        "LEUTEN",
-        "LAUTEN",
-        "LASTEN",
-        "FASTEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KETTEN",
-      "target": "LISTET",
-      "solution": [
-        "KETTEN",
-        "BETTEN",
-        "BITTEN",
-        "LITTEN",
-        "LISTEN",
-        "LISTET"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DAHER",
-      "target": "KARIN",
-      "solution": [
-        "DAHER",
-        "NAHER",
-        "NAHEN",
-        "NAMEN",
-        "KAMEN",
-        "KAMIN",
-        "KARIN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "EUROS",
-      "target": "HAUER",
-      "solution": [
-        "EUROS",
-        "EURES",
-        "EUREN",
-        "HUREN",
-        "HUFEN",
-        "HAFEN",
-        "HAUEN",
-        "HAUER"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "GILT",
-      "target": "ROMA",
-      "solution": [
-        "GILT",
-        "GALT",
-        "GAST",
-        "RAST",
-        "ROST",
-        "ROSA",
-        "ROMA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LANGER",
-      "target": "STUFEN",
-      "solution": [
-        "LANGER",
-        "LANGEN",
-        "SANGEN",
-        "SAUGEN",
-        "SAUFEN",
-        "STUFEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BESTEN",
-      "target": "NENNEN",
-      "solution": [
-        "BESTEN",
-        "RESTEN",
-        "RENTEN",
-        "RENNEN",
-        "NENNEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HAVEL",
-      "target": "SAUER",
-      "solution": [
-        "HAVEL",
-        "HAGEL",
-        "HAGER",
-        "HAUER",
-        "SAUER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GEIGE",
-      "target": "WORTE",
-      "solution": [
-        "GEIGE",
-        "GEILE",
-        "WEILE",
-        "WEITE",
-        "WERTE",
-        "WORTE"
+        "BLUME",
+        "BLUTE",
+        "BAUTE",
+        "HAUTE",
+        "HAUSE",
+        "HANSE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
       "start": "FANG",
-      "target": "REGE",
+      "target": "HEFT",
       "solution": [
         "FANG",
-        "GANG",
-        "GANS",
-        "GAGS",
-        "GAGE",
-        "RAGE",
-        "REGE"
+        "HANG",
+        "HANF",
+        "HALF",
+        "HALT",
+        "HAFT",
+        "HEFT"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DONNER",
-      "target": "FETTER",
+      "start": "DATO",
+      "target": "LEBE",
       "solution": [
-        "DONNER",
-        "BONNER",
-        "BANNER",
-        "BANKER",
-        "BUNKER",
-        "BUNTER",
-        "BUTTER",
-        "FUTTER",
-        "FETTER"
+        "DATO",
+        "DITO",
+        "TITO",
+        "TOTO",
+        "TOTE",
+        "ROTE",
+        "ROBE",
+        "LOBE",
+        "LEBE"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "GATTIN",
-      "target": "SEGNEN",
+      "start": "BALD",
+      "target": "FERN",
       "solution": [
-        "GATTIN",
-        "GATTEN",
-        "SATTEN",
+        "BALD",
+        "WALD",
+        "WARD",
+        "WERD",
+        "GERD",
+        "GERN",
+        "FERN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DICKEM",
+      "target": "RANKEN",
+      "solution": [
+        "DICKEM",
+        "DICKEN",
+        "DECKEN",
+        "DENKEN",
+        "DANKEN",
+        "RANKEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "TESTEN",
+      "target": "WURDEN",
+      "solution": [
+        "TESTEN",
+        "WESTEN",
+        "WERTEN",
+        "WERDEN",
+        "WURDEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SAITEN",
+      "target": "WORTEN",
+      "solution": [
         "SAITEN",
         "SEITEN",
-        "SEINEN",
-        "SEGNEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BEINE",
-      "target": "HACKT",
-      "solution": [
-        "BEINE",
-        "HEINE",
-        "HEIKE",
-        "HECKE",
-        "HACKE",
-        "HACKT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "AALEN",
-      "target": "ARSEN",
-      "solution": [
-        "AALEN",
-        "ALLEN",
-        "ALGEN",
-        "ARGEN",
-        "ARSEN"
+        "WEITEN",
+        "WERTEN",
+        "WORTEN"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MELDEN",
-      "target": "REINEM",
+      "start": "LADY",
+      "target": "REDE",
       "solution": [
-        "MELDEN",
-        "MEIDEN",
-        "MEINEN",
-        "REINEN",
-        "REINEM"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "POST",
-      "target": "RUFE",
-      "solution": [
-        "POST",
-        "ROST",
-        "ROSE",
-        "ROHE",
-        "RUHE",
-        "RUFE"
+        "LADY",
+        "LADE",
+        "MADE",
+        "MODE",
+        "RODE",
+        "REDE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "KASSEN",
-      "target": "TIEFEM",
+      "start": "NEWS",
+      "target": "SEID",
       "solution": [
-        "KASSEN",
-        "RASSEN",
-        "RISSEN",
-        "RIESEN",
-        "RIEFEN",
-        "TIEFEN",
-        "TIEFEM"
+        "NEWS",
+        "NESS",
+        "NEST",
+        "REST",
+        "REIT",
+        "SEIT",
+        "SEID"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "LIMO",
-      "target": "WOHL",
+      "start": "FANDEN",
+      "target": "LAUTEM",
       "solution": [
-        "LIMO",
-        "LIMA",
-        "LAMA",
+        "FANDEN",
+        "FANGEN",
+        "SANGEN",
+        "SAUGEN",
+        "SAUFEN",
+        "LAUFEN",
+        "LAUTEN",
+        "LAUTEM"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BOHLEN",
+      "target": "TASTEN",
+      "solution": [
+        "BOHLEN",
+        "BOHNEN",
+        "BAHNEN",
+        "BANNEN",
+        "TANNEN",
+        "TANTEN",
+        "TASTEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DAME",
+      "target": "FAHR",
+      "solution": [
+        "DAME",
+        "DAMM",
         "LAMM",
         "LAHM",
-        "LAHN",
-        "WAHN",
-        "WOHN",
+        "LAHR",
+        "FAHR"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "REDET",
+      "target": "SEIEN",
+      "solution": [
+        "REDET",
+        "REDEN",
+        "REGEN",
+        "SEGEN",
+        "SEIEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GILT",
+      "target": "HOLD",
+      "solution": [
+        "GILT",
+        "GALT",
+        "HALT",
+        "HOLT",
+        "HOLD"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "TOTE",
+      "target": "WOHL",
+      "solution": [
+        "TOTE",
+        "ROTE",
+        "ROHE",
+        "HOHE",
+        "HOHL",
         "WOHL"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HOLM",
+      "target": "MANN",
+      "solution": [
+        "HOLM",
+        "HOLT",
+        "HALT",
+        "KALT",
+        "KANT",
+        "KANN",
+        "MANN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "INDES",
+      "target": "RASEN",
+      "solution": [
+        "INDES",
+        "ENDES",
+        "ENGES",
+        "ENGEN",
+        "EIGEN",
+        "LIGEN",
+        "LAGEN",
+        "RAGEN",
+        "RASEN"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "SINGE",
-      "target": "WOLLE",
+      "start": "GAGE",
+      "target": "POET",
       "solution": [
-        "SINGE",
-        "RINGE",
-        "RINDE",
-        "WINDE",
-        "WILDE",
-        "WILLE",
-        "WOLLE"
+        "GAGE",
+        "RAGE",
+        "RAGT",
+        "RAST",
+        "ROST",
+        "POST",
+        "POET"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "MOTTEN",
-      "target": "WEISEN",
+      "start": "HORN",
+      "target": "PASS",
       "solution": [
-        "MOTTEN",
-        "ROTTEN",
+        "HORN",
+        "HORT",
+        "HART",
+        "HAST",
+        "HASS",
+        "PASS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HAAG",
+      "target": "TASK",
+      "solution": [
+        "HAAG",
+        "HANG",
+        "TANG",
+        "TANK",
+        "TASK"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "RATTEN",
+      "target": "WEIHEN",
+      "solution": [
+        "RATTEN",
         "RETTEN",
         "WETTEN",
         "WEITEN",
-        "WEISEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BALKAN",
-      "target": "KALTEN",
-      "solution": [
-        "BALKAN",
-        "BALKEN",
-        "FALKEN",
-        "FALTEN",
-        "KALTEN"
+        "WEIHEN"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "HELDEN",
-      "target": "LEISER",
+      "start": "GATTEN",
+      "target": "LAUFEN",
       "solution": [
-        "HELDEN",
-        "HEIDEN",
-        "LEIDEN",
-        "LEISEN",
-        "LEISER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KURVEN",
-      "target": "WEINEN",
-      "solution": [
-        "KURVEN",
-        "KURDEN",
-        "WURDEN",
-        "WERDEN",
-        "WEIDEN",
-        "WEINEN"
+        "GATTEN",
+        "HATTEN",
+        "HALTEN",
+        "HALFEN",
+        "HAUFEN",
+        "LAUFEN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "PILZEN",
-      "target": "WEINEN",
+      "start": "HEULEN",
+      "target": "SELBER",
       "solution": [
-        "PILZEN",
-        "PILLEN",
+        "HEULEN",
+        "HEILEN",
+        "SEILEN",
+        "SEITEN",
+        "SELTEN",
+        "SELBEN",
+        "SELBER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SALBE",
+      "target": "SANKT",
+      "solution": [
+        "SALBE",
+        "HALBE",
+        "HALTE",
+        "KALTE",
+        "KANTE",
+        "DANTE",
+        "DANKE",
+        "DANKT",
+        "SANKT"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "BALI",
+      "target": "JOHN",
+      "solution": [
+        "BALI",
+        "BALD",
+        "BAND",
+        "BANN",
+        "BAHN",
+        "JAHN",
+        "JOHN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GEILES",
+      "target": "KOLLER",
+      "solution": [
+        "GEILES",
+        "GEILER",
+        "HEILER",
+        "HELLER",
+        "KELLER",
+        "KOLLER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MARIE",
+      "target": "RASSE",
+      "solution": [
+        "MARIE",
+        "MARKE",
+        "MASKE",
+        "MASSE",
+        "RASSE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HAND",
+      "target": "MALE",
+      "solution": [
+        "HAND",
+        "WAND",
+        "WALD",
+        "WALE",
+        "MALE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "ALLEN",
+      "target": "HAIEN",
+      "solution": [
+        "ALLEN",
+        "AALEN",
+        "MALEN",
+        "MAGEN",
+        "HAGEN",
+        "HAIEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BUDE",
+      "target": "LUKE",
+      "solution": [
+        "BUDE",
+        "JUDE",
+        "JURE",
+        "HURE",
+        "HUPE",
+        "LUPE",
+        "LUKE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LAGO",
+      "target": "ROMA",
+      "solution": [
+        "LAGO",
+        "LAGE",
+        "RAGE",
+        "RABE",
+        "ROBE",
+        "ROSE",
+        "ROSA",
+        "ROMA"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "NEBEL",
+      "target": "NOMEN",
+      "solution": [
+        "NEBEL",
+        "NABEL",
+        "KABEL",
+        "KAMEL",
+        "KAMEN",
+        "NAMEN",
+        "NOMEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MILDE",
+      "target": "REIZE",
+      "solution": [
+        "MILDE",
+        "MELDE",
+        "MEIDE",
+        "MEINE",
+        "REINE",
+        "REIZE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FINNE",
+      "target": "HANNE",
+      "solution": [
+        "FINNE",
+        "RINNE",
+        "RENNE",
+        "HENNE",
+        "HANNE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "KARTEN",
+      "target": "WAFFEL",
+      "solution": [
+        "KARTEN",
+        "WARTEN",
+        "WARFEN",
+        "WAFFEN",
+        "WAFFEL"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LIEH",
+      "target": "WORD",
+      "solution": [
+        "LIEH",
+        "LIED",
+        "LIND",
+        "WIND",
+        "WIRD",
+        "WORD"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "STIEG",
+      "target": "WEIHE",
+      "solution": [
+        "STIEG",
+        "STIEL",
+        "STILL",
+        "STILE",
+        "SEILE",
+        "WEILE",
+        "WEIHE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PANNEN",
+      "target": "SATTEL",
+      "solution": [
+        "PANNEN",
+        "TANNEN",
+        "TANTEN",
+        "TASTEN",
+        "MASTEN",
+        "MATTEN",
+        "SATTEN",
+        "SATTEL"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "REIZ",
+      "target": "TOBT",
+      "solution": [
+        "REIZ",
+        "REIT",
+        "REGT",
+        "LEGT",
+        "LEBT",
+        "LOBT",
+        "TOBT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "KEHRE",
+      "target": "MEIDE",
+      "solution": [
+        "KEHRE",
+        "LEHRE",
+        "LEHNE",
+        "LEINE",
+        "MEINE",
+        "MEIDE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "KILLEN",
+      "target": "WETTEN",
+      "solution": [
+        "KILLEN",
         "WILLEN",
         "WELLEN",
         "WELTEN",
-        "WEITEN",
-        "WEINEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "IRAN",
-      "target": "ROST",
-      "solution": [
-        "IRAN",
-        "DRAN",
-        "DRIN",
-        "DEIN",
-        "REIN",
-        "REIT",
-        "REST",
-        "ROST"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "ARMER",
-      "target": "MALEN",
-      "solution": [
-        "ARMER",
-        "ARMEN",
-        "ARGEN",
-        "ALGEN",
-        "ALLEN",
-        "AALEN",
-        "MALEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SAHNE",
-      "target": "WELLE",
-      "solution": [
-        "SAHNE",
-        "SEHNE",
-        "SEINE",
-        "WEINE",
-        "WEILE",
-        "WELLE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BECKER",
-      "target": "KICKEN",
-      "solution": [
-        "BECKER",
-        "BECKEN",
-        "DECKEN",
-        "DICKEN",
-        "KICKEN"
+        "WETTEN"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "GEBT",
-      "target": "RAUE",
+      "start": "HAFTEN",
+      "target": "KASSEN",
       "solution": [
-        "GEBT",
-        "GEBE",
-        "GABE",
-        "RABE",
-        "RAUE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DARF",
-      "target": "HALF",
-      "solution": [
-        "DARF",
-        "WARF",
-        "WART",
-        "HART",
-        "HALT",
-        "HALF"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HARLEM",
-      "target": "POSTEN",
-      "solution": [
-        "HARLEM",
-        "HARTEM",
-        "HARTEN",
-        "KARTEN",
+        "HAFTEN",
+        "HALTEN",
+        "KALTEN",
         "KASTEN",
-        "KOSTEN",
-        "POSTEN"
+        "KASSEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "KIESEL",
+      "target": "ZIEGEN",
+      "solution": [
+        "KIESEL",
+        "DIESEL",
+        "DIESEN",
+        "WIESEN",
+        "WIEGEN",
+        "ZIEGEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BAHN",
+      "target": "LOBE",
+      "solution": [
+        "BAHN",
+        "HAHN",
+        "HOHN",
+        "HOHE",
+        "ROHE",
+        "ROBE",
+        "LOBE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DUAL",
-      "target": "GOLF",
+      "start": "KORN",
+      "target": "LOGO",
       "solution": [
-        "DUAL",
-        "DEAL",
-        "DELL",
-        "FELL",
-        "FELD",
-        "GELD",
-        "GOLD",
-        "GOLF"
+        "KORN",
+        "DORN",
+        "DORF",
+        "TORF",
+        "TORE",
+        "TOTE",
+        "TOTO",
+        "TOGO",
+        "LOGO"
       ],
-      "steps": 7,
+      "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "HEMDEN",
-      "target": "WEHREN",
+      "start": "WERTER",
+      "target": "WIEGEN",
       "solution": [
-        "HEMDEN",
-        "HEIDEN",
-        "LEIDEN",
-        "LEINEN",
-        "LEHNEN",
-        "LEHREN",
-        "WEHREN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FUNK",
-      "target": "VORM",
-      "solution": [
-        "FUNK",
-        "FUND",
-        "FOND",
-        "FORD",
-        "FORM",
-        "VORM"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HACKEN",
-      "target": "TANKER",
-      "solution": [
-        "HACKEN",
-        "BACKEN",
-        "BANKEN",
-        "TANKEN",
-        "TANKER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HAGEN",
-      "target": "NEUER",
-      "solution": [
-        "HAGEN",
-        "HAUEN",
-        "HAUER",
-        "HEUER",
-        "NEUER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "REIBEN",
-      "target": "WERKES",
-      "solution": [
-        "REIBEN",
-        "REITEN",
-        "WEITEN",
+        "WERTER",
         "WERTEN",
-        "WERKEN",
-        "WERKES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BOSSE",
-      "target": "HARFE",
-      "solution": [
-        "BOSSE",
-        "POSSE",
-        "PASSE",
-        "HASSE",
-        "HASTE",
-        "HARTE",
-        "HARFE"
+        "WESTEN",
+        "WESSEN",
+        "WISSEN",
+        "WIESEN",
+        "WIEGEN"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DARM",
-      "target": "LOBT",
+      "start": "BIRKE",
+      "target": "WARNT",
       "solution": [
-        "DARM",
-        "FARM",
-        "FORM",
+        "BIRKE",
+        "WIRKE",
+        "WIRTE",
+        "WARTE",
+        "WARNE",
+        "WARNT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MIESEN",
+      "target": "STEGEN",
+      "solution": [
+        "MIESEN",
+        "WIESEN",
+        "WIEGEN",
+        "SIEGEN",
+        "STEGEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "REINEM",
+      "target": "SEGLER",
+      "solution": [
+        "REINEM",
+        "SEINEM",
+        "SEINER",
+        "SEILER",
+        "SEGLER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GALT",
+      "target": "HEIM",
+      "solution": [
+        "GALT",
+        "HALT",
+        "HOLT",
+        "HOLM",
+        "HELM",
+        "HEIM"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "ALGEN",
+      "target": "WEBER",
+      "solution": [
+        "ALGEN",
+        "AUGEN",
+        "FUGEN",
+        "FEGEN",
+        "WEGEN",
+        "WEBEN",
+        "WEBER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FOND",
+      "target": "HUPE",
+      "solution": [
+        "FOND",
         "FORD",
         "LORD",
         "LORE",
-        "LOBE",
-        "LOBT"
+        "LOSE",
+        "HOSE",
+        "HOFE",
+        "HUFE",
+        "HUPE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "POLLEN",
+      "target": "TIEFER",
+      "solution": [
+        "POLLEN",
+        "PILLEN",
+        "KILLEN",
+        "KILLER",
+        "KIELER",
+        "KIEFER",
+        "TIEFER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BUCH",
+      "target": "TICK",
+      "solution": [
+        "BUCH",
+        "EUCH",
+        "EICH",
+        "MICH",
+        "MICK",
+        "TICK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BIETET",
+      "target": "BINDEN",
+      "solution": [
+        "BIETET",
+        "BIETEN",
+        "BIEGEN",
+        "BINGEN",
+        "BINDEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FAKTEN",
+      "target": "HALBEM",
+      "solution": [
+        "FAKTEN",
+        "FALTEN",
+        "HALTEN",
+        "HALBEN",
+        "HALBEM"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FAUL",
+      "target": "GALA",
+      "solution": [
+        "FAUL",
+        "MAUL",
+        "MAUT",
+        "MALT",
+        "GALT",
+        "GALA"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BAUTEN",
+      "target": "BESTEM",
+      "solution": [
+        "BAUTEN",
+        "LAUTEN",
+        "LASTEN",
+        "FASTEN",
+        "FESTEN",
+        "BESTEN",
+        "BESTEM"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DEINES",
+      "target": "KURIER",
+      "solution": [
+        "DEINES",
+        "KEINES",
+        "KEINEN",
+        "KERNEN",
+        "KERZEN",
+        "KURZEN",
+        "KURZER",
+        "KURIER"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "GALLEN",
-      "target": "KITTEL",
+      "start": "BETT",
+      "target": "WOHN",
       "solution": [
-        "GALLEN",
-        "GALTEN",
-        "GATTEN",
-        "MATTEN",
-        "MITTEN",
-        "MITTEL",
-        "KITTEL"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "KAUM",
-      "target": "TAGS",
-      "solution": [
-        "KAUM",
-        "RAUM",
-        "RAUE",
-        "RAGE",
-        "TAGE",
-        "TAGS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HALBE",
-      "target": "WILLE",
-      "solution": [
-        "HALBE",
-        "HALLE",
-        "HELLE",
-        "WELLE",
-        "WILLE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HEIL",
-      "target": "HERD",
-      "solution": [
-        "HEIL",
-        "HEIM",
-        "HELM",
-        "HELD",
-        "HERD"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "PART",
-      "target": "SAMS",
-      "solution": [
-        "PART",
-        "HART",
-        "HAFT",
-        "SAFT",
-        "SAMT",
-        "SAMS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LADE",
-      "target": "SEHT",
-      "solution": [
-        "LADE",
-        "WADE",
-        "WAGE",
-        "WEGE",
-        "WEHE",
-        "SEHE",
-        "SEHT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "RINGS",
-      "target": "WUCHS",
-      "solution": [
-        "RINGS",
-        "RINGT",
-        "SINGT",
-        "SIEGT",
-        "SIEHT",
-        "SICHT",
-        "SUCHT",
-        "WUCHT",
-        "WUCHS"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "HARTE",
-      "target": "HEINZ",
-      "solution": [
-        "HARTE",
-        "WARTE",
-        "WERTE",
-        "WEITE",
-        "WEINE",
-        "HEINE",
-        "HEINZ"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FERNE",
-      "target": "KANTS",
-      "solution": [
-        "FERNE",
-        "KERNE",
-        "KENNE",
-        "KANNE",
-        "KANTE",
-        "KANTS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HOLE",
-      "target": "KOST",
-      "solution": [
-        "HOLE",
-        "POLE",
-        "POSE",
-        "POST",
-        "KOST"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LEITEN",
-      "target": "VERBEN",
-      "solution": [
-        "LEITEN",
-        "WEITEN",
-        "WERTEN",
-        "WERBEN",
-        "VERBEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BERN",
-      "target": "WADE",
-      "solution": [
-        "BERN",
-        "GERN",
-        "GARN",
+        "BETT",
+        "WETT",
+        "WATT",
+        "WART",
         "WARN",
-        "WARE",
-        "WADE"
+        "WAHN",
+        "WOHN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BAUT",
+      "target": "ZELT",
+      "solution": [
+        "BAUT",
+        "BART",
+        "WART",
+        "WERT",
+        "WELT",
+        "ZELT"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "JACKEN",
-      "target": "MELDET",
+      "start": "RABE",
+      "target": "SATT",
       "solution": [
-        "JACKEN",
-        "MACKEN",
-        "MARKEN",
-        "MERKEN",
-        "MELKEN",
-        "MELDEN",
-        "MELDET"
+        "RABE",
+        "RAGE",
+        "SAGE",
+        "SAGT",
+        "SATT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HERREN",
+      "target": "HIRTEN",
+      "solution": [
+        "HERREN",
+        "HERDEN",
+        "HORDEN",
+        "HORTEN",
+        "HIRTEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "NENNT",
+      "target": "SEIFE",
+      "solution": [
+        "NENNT",
+        "KENNT",
+        "KENNE",
+        "KEINE",
+        "SEINE",
+        "SEIFE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LATTE",
+      "target": "LERNT",
+      "solution": [
+        "LATTE",
+        "LAUTE",
+        "LEUTE",
+        "LEITE",
+        "LEINE",
+        "LERNE",
+        "LERNT"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "REIMS",
-      "target": "SOLLT",
+      "start": "HERREN",
+      "target": "LACHER",
       "solution": [
-        "REIMS",
-        "REIME",
-        "HEIME",
-        "HELME",
-        "HELLE",
-        "WELLE",
-        "WOLLE",
-        "SOLLE",
-        "SOLLT"
+        "HERREN",
+        "HERZEN",
+        "HEIZEN",
+        "REIZEN",
+        "REIHEN",
+        "RECHEN",
+        "RACHEN",
+        "LACHEN",
+        "LACHER"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "BEIDES",
-      "target": "KARTEN",
+      "start": "FUHR",
+      "target": "LEBE",
       "solution": [
-        "BEIDES",
-        "BEIDEN",
-        "WEIDEN",
-        "WERDEN",
-        "WERTEN",
-        "WARTEN",
-        "KARTEN"
+        "FUHR",
+        "RUHR",
+        "ROHR",
+        "ROHE",
+        "ROBE",
+        "LOBE",
+        "LEBE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DIES",
+      "start": "RIES",
       "target": "WILD",
       "solution": [
-        "DIES",
+        "RIES",
         "LIES",
         "LIED",
         "LIND",
@@ -3318,427 +1713,1029 @@
       "difficulty": 3
     },
     {
-      "start": "MACHEN",
-      "target": "TASSEN",
+      "start": "NENNE",
+      "target": "WETTE",
       "solution": [
-        "MACHEN",
-        "MACKEN",
-        "MASKEN",
-        "MASSEN",
-        "TASSEN"
+        "NENNE",
+        "RENNE",
+        "RENTE",
+        "RETTE",
+        "WETTE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "KURZ",
-      "target": "RIND",
+      "start": "HEINZ",
+      "target": "REIST",
       "solution": [
-        "KURZ",
-        "KUNZ",
-        "KUND",
-        "RUND",
-        "RIND"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LENKER",
-      "target": "MERKEN",
-      "solution": [
-        "LENKER",
-        "LECKER",
-        "WECKER",
-        "WECKEN",
-        "WERKEN",
-        "MERKEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FRUST",
-      "target": "RESTE",
-      "solution": [
-        "FRUST",
-        "FAUST",
-        "FASST",
-        "FASSE",
-        "RASSE",
-        "RASTE",
-        "RESTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HILFT",
-      "target": "LATTE",
-      "solution": [
-        "HILFT",
-        "HELFT",
-        "HELFE",
-        "HELLE",
-        "HALLE",
-        "HALTE",
-        "HATTE",
-        "LATTE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "TOGO",
-      "target": "WEHE",
-      "solution": [
-        "TOGO",
-        "LOGO",
-        "LAGO",
-        "LAGE",
-        "WAGE",
-        "WEGE",
-        "WEHE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FEDER",
-      "target": "GEGEN",
-      "solution": [
-        "FEDER",
-        "JEDER",
-        "JENER",
-        "JENEN",
-        "GENEN",
-        "GEGEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LEBEN",
-      "target": "PATEN",
-      "solution": [
-        "LEBEN",
-        "BEBEN",
-        "BETEN",
-        "BATEN",
-        "PATEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HENNE",
-      "target": "TEINT",
-      "solution": [
-        "HENNE",
+        "HEINZ",
         "HEINE",
-        "MEINE",
-        "MEINT",
-        "TEINT"
+        "REINE",
+        "REISE",
+        "REIST"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "SAGE",
-      "target": "TANG",
+      "start": "MEER",
+      "target": "ODER",
       "solution": [
-        "SAGE",
-        "GAGE",
-        "GAGS",
-        "GANS",
-        "GANG",
-        "TANG"
+        "MEER",
+        "HEER",
+        "HIER",
+        "EIER",
+        "EDER",
+        "ODER"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "LANDEN",
-      "target": "ZUCKEN",
+      "start": "SILBEN",
+      "target": "WEISER",
       "solution": [
-        "LANDEN",
-        "BANDEN",
-        "BANKEN",
-        "BACKEN",
-        "JACKEN",
-        "JUCKEN",
-        "ZUCKEN"
+        "SILBEN",
+        "SELBEN",
+        "SERBEN",
+        "WERBEN",
+        "WERBER",
+        "WEIBER",
+        "WEISER"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "GINGE",
-      "target": "HOCKT",
+      "start": "COCA",
+      "target": "TEST",
       "solution": [
-        "GINGE",
-        "SINGE",
-        "SINGT",
-        "SINKT",
-        "SENKT",
-        "LENKT",
-        "LECKT",
-        "LOCKT",
-        "HOCKT"
+        "COCA",
+        "COLA",
+        "COLT",
+        "HOLT",
+        "HALT",
+        "HAST",
+        "FAST",
+        "FEST",
+        "TEST"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "FEILEN",
-      "target": "WARNEN",
+      "start": "ENDEN",
+      "target": "HABEN",
       "solution": [
-        "FEILEN",
-        "SEILEN",
-        "SEITEN",
-        "WEITEN",
-        "WERTEN",
-        "WARTEN",
-        "WARNEN"
+        "ENDEN",
+        "ENGEN",
+        "EIGEN",
+        "LIGEN",
+        "LAGEN",
+        "HAGEN",
+        "HABEN"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "MOHN",
-      "target": "POPE",
+      "start": "HAFT",
+      "target": "MAIN",
       "solution": [
-        "MOHN",
-        "HOHN",
-        "HOHE",
-        "HOLE",
-        "POLE",
-        "POPE"
+        "HAFT",
+        "HABT",
+        "HABE",
+        "HAIE",
+        "HAIN",
+        "MAIN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "GELBEN",
-      "target": "WALTER",
+      "start": "LAHR",
+      "target": "WEIT",
       "solution": [
-        "GELBEN",
-        "GELTEN",
-        "WELTEN",
-        "WALTEN",
-        "WALTER"
+        "LAHR",
+        "WAHR",
+        "WEHR",
+        "WEHT",
+        "WEIT"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "REGE",
-      "target": "SEID",
+      "start": "PART",
+      "target": "WALZ",
       "solution": [
-        "REGE",
-        "REGT",
-        "REIT",
-        "SEIT",
-        "SEID"
+        "PART",
+        "WART",
+        "WARD",
+        "WALD",
+        "WALZ"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "HOLTE",
-      "target": "RISSE",
+      "start": "HEIKO",
+      "target": "RINNE",
       "solution": [
-        "HOLTE",
-        "HALTE",
+        "HEIKO",
+        "HEINO",
+        "HEINE",
+        "REINE",
+        "RENNE",
+        "RINNE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BETT",
+      "target": "MAGD",
+      "solution": [
+        "BETT",
+        "WETT",
+        "WATT",
+        "WAGT",
+        "JAGT",
+        "JAGD",
+        "MAGD"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "EUCH",
+      "target": "RODE",
+      "solution": [
+        "EUCH",
+        "EICH",
+        "DICH",
+        "DOCH",
+        "ROCH",
+        "ROTH",
+        "ROTE",
+        "RODE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "FINNE",
+      "target": "SEIST",
+      "solution": [
+        "FINNE",
+        "RINNE",
+        "RENNE",
+        "REINE",
+        "REISE",
+        "REIST",
+        "SEIST"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GENEN",
+      "target": "RATET",
+      "solution": [
+        "GENEN",
+        "GEBEN",
+        "REBEN",
+        "RABEN",
+        "RATEN",
+        "RATET"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HAUER",
+      "target": "HOHEN",
+      "solution": [
+        "HAUER",
+        "HAUEN",
+        "HABEN",
+        "HOBEN",
+        "HOHEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MAAS",
+      "target": "MALI",
+      "solution": [
+        "MAAS",
+        "MAUS",
+        "MAUT",
+        "MALT",
+        "MALI"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "JEDEM",
+      "target": "LASEN",
+      "solution": [
+        "JEDEM",
+        "JEDEN",
+        "JUDEN",
+        "LUDEN",
+        "LADEN",
+        "LASEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FETTES",
+      "target": "TANKEN",
+      "solution": [
+        "FETTES",
+        "FESTES",
+        "FESTEN",
+        "TESTEN",
+        "TASTEN",
+        "TANTEN",
+        "TANKEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "AACHEN",
+      "target": "DIESEN",
+      "solution": [
+        "AACHEN",
+        "MACHEN",
+        "MACKEN",
+        "MASKEN",
+        "MASSEN",
+        "MISSEN",
+        "MIESEN",
+        "DIESEN"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "LECK",
+      "target": "NEID",
+      "solution": [
+        "LECK",
+        "DECK",
+        "DENK",
+        "DENN",
+        "NENN",
+        "NEIN",
+        "NEID"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HORDEN",
+      "target": "LEBTEN",
+      "solution": [
+        "HORDEN",
+        "HERDEN",
+        "HEIDEN",
+        "LEIDEN",
+        "LEITEN",
+        "LEBTEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FEINEN",
+      "target": "SYRIEN",
+      "solution": [
+        "FEINEN",
+        "FERNEN",
+        "FERIEN",
+        "SERIEN",
+        "SYRIEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DEUTE",
+      "target": "LEHNE",
+      "solution": [
+        "DEUTE",
+        "LEUTE",
+        "LEITE",
+        "LEINE",
+        "LEHNE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FADEN",
+      "target": "HEXEN",
+      "solution": [
+        "FADEN",
+        "LADEN",
+        "LAGEN",
+        "HAGEN",
+        "HEGEN",
+        "HEXEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HASTE",
+      "target": "SEELE",
+      "solution": [
         "HASTE",
         "RASTE",
+        "RESTE",
+        "REITE",
+        "SEITE",
+        "SEILE",
+        "SEELE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LIEF",
+      "target": "WEHT",
+      "solution": [
+        "LIEF",
+        "TIEF",
+        "TIER",
+        "TEER",
+        "MEER",
+        "MEHR",
+        "WEHR",
+        "WEHT"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BIEGEN",
+      "target": "WECKEN",
+      "solution": [
+        "BIEGEN",
+        "BINGEN",
+        "BANGEN",
+        "BANKEN",
+        "BACKEN",
+        "BECKEN",
+        "WECKEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HOLE",
+      "target": "KORB",
+      "solution": [
+        "HOLE",
+        "HOHE",
+        "HOHN",
+        "HORN",
+        "KORN",
+        "KORB"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HOLE",
+      "target": "LORD",
+      "solution": [
+        "HOLE",
+        "HOSE",
+        "LOSE",
+        "LORE",
+        "LORD"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BLASEN",
+      "target": "TRAFEN",
+      "solution": [
+        "BLASEN",
+        "BLAUEN",
+        "BRAUEN",
+        "TRAUEN",
+        "TRAFEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "KALT",
+      "target": "RARE",
+      "solution": [
+        "KALT",
+        "HALT",
+        "HABT",
+        "HABE",
+        "RABE",
+        "RARE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MAGIE",
+      "target": "RASTE",
+      "solution": [
+        "MAGIE",
+        "MARIE",
+        "MARKE",
+        "MASKE",
+        "MASSE",
         "RASSE",
-        "RISSE"
+        "RASTE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LEIER",
+      "target": "MINEN",
+      "solution": [
+        "LEIER",
+        "LEBER",
+        "LEBEN",
+        "LEGEN",
+        "LIGEN",
+        "EIGEN",
+        "EINEN",
+        "MINEN"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BINNEN",
+      "target": "SELBEN",
+      "solution": [
+        "BINNEN",
+        "SINNEN",
+        "SINGEN",
+        "SIEGEN",
+        "SIEBEN",
+        "SILBEN",
+        "SELBEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BUBEN",
+      "target": "PATER",
+      "solution": [
+        "BUBEN",
+        "BEBEN",
+        "BETEN",
+        "BATEN",
+        "PATEN",
+        "PATER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "REIMEN",
+      "target": "WARTEN",
+      "solution": [
+        "REIMEN",
+        "REITEN",
+        "WEITEN",
+        "WERTEN",
+        "WARTEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "NUTTE",
+      "target": "RASTE",
+      "solution": [
+        "NUTTE",
+        "NETTE",
+        "RETTE",
+        "RATTE",
+        "RASTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GANZER",
+      "target": "TESTEN",
+      "solution": [
+        "GANZER",
+        "GANZEN",
+        "TANZEN",
+        "TANTEN",
+        "TASTEN",
+        "TESTEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BINDET",
+      "target": "ROLLEN",
+      "solution": [
+        "BINDET",
+        "WINDET",
+        "WINDEN",
+        "WILDEN",
+        "WILLEN",
+        "WOLLEN",
+        "ROLLEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SEINEM",
+      "target": "ZINSEN",
+      "solution": [
+        "SEINEM",
+        "SEINEN",
+        "WEINEN",
+        "WEIDEN",
+        "WENDEN",
+        "WINDEN",
+        "LINDEN",
+        "LINSEN",
+        "ZINSEN"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "HIRTE",
+      "target": "MIENE",
+      "solution": [
+        "HIRTE",
+        "WIRTE",
+        "WIRKE",
+        "BIRKE",
+        "BIRNE",
+        "BIENE",
+        "MIENE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "TANK",
+      "target": "VAGE",
+      "solution": [
+        "TANK",
+        "TALK",
+        "WALK",
+        "WALE",
+        "WAGE",
+        "VAGE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BESEN",
+      "target": "JEDER",
+      "solution": [
+        "BESEN",
+        "LESEN",
+        "LESER",
+        "LEDER",
+        "JEDER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "JEDER",
+      "target": "ROHEN",
+      "solution": [
+        "JEDER",
+        "JEDEN",
+        "REDEN",
+        "RODEN",
+        "ROHEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "WANKEN",
+      "target": "WETTEN",
+      "solution": [
+        "WANKEN",
+        "WINKEN",
+        "WIRKEN",
+        "WERKEN",
+        "WERTEN",
+        "WETTEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HEXE",
+      "target": "SATZ",
+      "solution": [
+        "HEXE",
+        "HEFE",
+        "HEFT",
+        "HAFT",
+        "SAFT",
+        "SATT",
+        "SATZ"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BESTES",
+      "target": "DICKES",
+      "solution": [
+        "BESTES",
+        "BESTEN",
+        "WESTEN",
+        "WERTEN",
+        "WERKEN",
+        "WECKEN",
+        "DECKEN",
+        "DICKEN",
+        "DICKES"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MIETE",
+      "target": "SEINE",
+      "solution": [
+        "MIETE",
+        "MITTE",
+        "SITTE",
+        "SATTE",
+        "SAITE",
+        "SEITE",
+        "SEINE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "STIRN",
+      "target": "STOCK",
+      "solution": [
+        "STIRN",
+        "STIRB",
+        "STARB",
+        "STARK",
+        "STACK",
+        "STOCK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "COLT",
+      "target": "GILT",
+      "solution": [
+        "COLT",
+        "HOLT",
+        "HALT",
+        "GALT",
+        "GILT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "NOMEN",
+      "target": "ROGER",
+      "solution": [
+        "NOMEN",
+        "NOTEN",
+        "ROTEN",
+        "ROTER",
+        "ROGER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BECK",
+      "target": "KUND",
+      "solution": [
+        "BECK",
+        "BACK",
+        "BANK",
+        "BAND",
+        "BUND",
+        "KUND"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
       "start": "GABE",
-      "target": "HOCH",
+      "target": "GLUT",
       "solution": [
         "GABE",
-        "RABE",
-        "ROBE",
-        "ROTE",
-        "ROTH",
-        "ROCH",
-        "HOCH"
+        "HABE",
+        "HAUE",
+        "BAUE",
+        "BAUT",
+        "BLUT",
+        "GLUT"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "KATZ",
-      "target": "NEIN",
+      "start": "BULLE",
+      "target": "DEHNT",
       "solution": [
-        "KATZ",
-        "SATZ",
-        "SETZ",
-        "SETS",
-        "SEES",
-        "SEEN",
-        "SEIN",
-        "NEIN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "LENKEN",
-      "target": "MORDEN",
-      "solution": [
-        "LENKEN",
-        "SENKEN",
-        "SENDEN",
-        "WENDEN",
-        "WERDEN",
-        "WORDEN",
-        "MORDEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "NAME",
-      "target": "POLE",
-      "solution": [
-        "NAME",
-        "DAME",
-        "DOME",
-        "DOSE",
-        "POSE",
-        "POLE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MACKE",
-      "target": "WERTE",
-      "solution": [
-        "MACKE",
-        "MARKE",
-        "MERKE",
-        "WERKE",
-        "WERTE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MASKEN",
-      "target": "SAITEN",
-      "solution": [
-        "MASKEN",
-        "MASTEN",
-        "MATTEN",
-        "SATTEN",
-        "SAITEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RUHM",
-      "target": "WETT",
-      "solution": [
-        "RUHM",
-        "RUHE",
-        "REHE",
-        "WEHE",
-        "WEHT",
-        "WETT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MEIDEN",
-      "target": "WOLKEN",
-      "solution": [
-        "MEIDEN",
-        "HEIDEN",
-        "HELDEN",
-        "HELLEN",
-        "WELLEN",
-        "WOLLEN",
-        "WOLKEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FOHLEN",
-      "target": "KARTEN",
-      "solution": [
-        "FOHLEN",
-        "BOHLEN",
-        "BOHNEN",
-        "BAHNEN",
-        "BANNEN",
-        "TANNEN",
-        "TANTEN",
-        "KANTEN",
-        "KARTEN"
+        "BULLE",
+        "BELLE",
+        "HELLE",
+        "HEILE",
+        "SEILE",
+        "SEINE",
+        "SEHNE",
+        "SEHNT",
+        "DEHNT"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "POLLEN",
-      "target": "WALZER",
+      "start": "HUHN",
+      "target": "PERL",
       "solution": [
-        "POLLEN",
-        "WOLLEN",
-        "WELLEN",
-        "WELTEN",
-        "WALTEN",
-        "WALZEN",
-        "WALZER"
+        "HUHN",
+        "HAHN",
+        "KAHN",
+        "KAHL",
+        "KARL",
+        "KERL",
+        "PERL"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DAUM",
-      "target": "GAGS",
+      "start": "HOCKER",
+      "target": "WERTEN",
       "solution": [
-        "DAUM",
-        "RAUM",
-        "RAUE",
-        "RAGE",
-        "GAGE",
-        "GAGS"
+        "HOCKER",
+        "HOCKEN",
+        "HECKEN",
+        "WECKEN",
+        "WERKEN",
+        "WERTEN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "DAME",
-      "target": "LAGO",
+      "start": "FASSEN",
+      "target": "WELTEN",
       "solution": [
-        "DAME",
-        "SAME",
-        "SAGE",
-        "LAGE",
-        "LAGO"
+        "FASSEN",
+        "FASTEN",
+        "FESTEN",
+        "WESTEN",
+        "WELTEN"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "HEBT",
+      "start": "HOHLE",
+      "target": "LEHNE",
+      "solution": [
+        "HOHLE",
+        "WOHLE",
+        "WOHNE",
+        "LOHNE",
+        "LEHNE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HILFEN",
+      "target": "LAUTEM",
+      "solution": [
+        "HILFEN",
+        "HALFEN",
+        "HAUFEN",
+        "LAUFEN",
+        "LAUTEN",
+        "LAUTEM"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HEIDE",
+      "target": "SETZE",
+      "solution": [
+        "HEIDE",
+        "WEIDE",
+        "WEITE",
+        "WETTE",
+        "NETTE",
+        "NETZE",
+        "SETZE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BIST",
+      "target": "KARO",
+      "solution": [
+        "BIST",
+        "BEST",
+        "BERT",
+        "BERN",
+        "KERN",
+        "KERL",
+        "KARL",
+        "KARO"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "DUTT",
+      "target": "SEHE",
+      "solution": [
+        "DUTT",
+        "DUFT",
+        "RUFT",
+        "RUHT",
+        "RUHE",
+        "REHE",
+        "SEHE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HAKT",
+      "target": "WOHN",
+      "solution": [
+        "HAKT",
+        "HART",
+        "WART",
+        "WARN",
+        "WAHN",
+        "WOHN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BEULE",
+      "target": "HASTE",
+      "solution": [
+        "BEULE",
+        "BEUTE",
+        "HEUTE",
+        "HAUTE",
+        "HASTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LOTTE",
+      "target": "SORTE",
+      "solution": [
+        "LOTTE",
+        "LOBTE",
+        "TOBTE",
+        "TORTE",
+        "SORTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FUND",
+      "target": "WEIN",
+      "solution": [
+        "FUND",
+        "WUND",
+        "WAND",
+        "WANN",
+        "WENN",
+        "WEIN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "EKEL",
+      "target": "HERR",
+      "solution": [
+        "EKEL",
+        "EDEL",
+        "EDER",
+        "EIER",
+        "HIER",
+        "HEER",
+        "HERR"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BEET",
+      "target": "LEER",
+      "solution": [
+        "BEET",
+        "BERT",
+        "WERT",
+        "WEHT",
+        "WEHR",
+        "MEHR",
+        "MEER",
+        "LEER"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "TORF",
+      "target": "WAHL",
+      "solution": [
+        "TORF",
+        "DORF",
+        "DARF",
+        "WARF",
+        "WARN",
+        "WAHN",
+        "WAHL"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DIAS",
+      "target": "MOST",
+      "solution": [
+        "DIAS",
+        "BIAS",
+        "BISS",
+        "MISS",
+        "MIST",
+        "MOST"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BEINEN",
+      "target": "RETTET",
+      "solution": [
+        "BEINEN",
+        "REINEN",
+        "REITEN",
+        "RETTEN",
+        "RETTET"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "NETZ",
       "target": "TEXT",
       "solution": [
-        "HEBT",
-        "LEBT",
-        "LEST",
+        "NETZ",
+        "NETT",
+        "NEST",
         "TEST",
         "TEXT"
       ],
@@ -3746,1372 +2743,2516 @@
       "difficulty": 2
     },
     {
-      "start": "TANKEN",
-      "target": "WILDES",
+      "start": "MODE",
+      "target": "WILD",
       "solution": [
-        "TANKEN",
-        "WANKEN",
-        "WINKEN",
-        "WINDEN",
-        "WILDEN",
-        "WILDES"
+        "MODE",
+        "MADE",
+        "WADE",
+        "WALE",
+        "WALD",
+        "WILD"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "KEIMEN",
-      "target": "WALTER",
+      "start": "DUMM",
+      "target": "VISA",
       "solution": [
-        "KEIMEN",
-        "REIMEN",
-        "REITEN",
-        "WEITEN",
-        "WELTEN",
-        "WALTEN",
-        "WALTER"
+        "DUMM",
+        "DAMM",
+        "LAMM",
+        "LAMA",
+        "LIMA",
+        "LISA",
+        "VISA"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DEALER",
-      "target": "SEKTEN",
+      "start": "LIMO",
+      "target": "SAFT",
       "solution": [
-        "DEALER",
-        "REALER",
-        "REGLER",
-        "SEGLER",
-        "SEILER",
-        "SEILEN",
-        "SEITEN",
-        "SEKTEN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "WALTEN",
-      "target": "WINTER",
-      "solution": [
-        "WALTEN",
-        "HALTEN",
-        "HARTEN",
-        "HIRTEN",
-        "HINTEN",
-        "HINTER",
-        "WINTER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HAUT",
-      "target": "SIND",
-      "solution": [
-        "HAUT",
-        "HAUS",
-        "HANS",
-        "HAND",
-        "SAND",
-        "SIND"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "PELLE",
-      "target": "WERDE",
-      "solution": [
-        "PELLE",
-        "WELLE",
-        "WEILE",
-        "WEIDE",
-        "WERDE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KARTON",
-      "target": "TESTEN",
-      "solution": [
-        "KARTON",
-        "KARTEN",
-        "KASTEN",
-        "TASTEN",
-        "TESTEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BARREN",
-      "target": "SATTEN",
-      "solution": [
-        "BARREN",
-        "KARREN",
-        "KARTEN",
-        "GARTEN",
-        "GATTEN",
-        "SATTEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "REINE",
-      "target": "WIESE",
-      "solution": [
-        "REINE",
-        "RENNE",
-        "RINNE",
-        "RINGE",
-        "RIEGE",
-        "WIEGE",
-        "WIESE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DIAS",
-      "target": "HEFT",
-      "solution": [
-        "DIAS",
-        "BIAS",
-        "BISS",
-        "BASS",
-        "HASS",
+        "LIMO",
+        "LIMA",
+        "LISA",
+        "LIST",
+        "LAST",
         "HAST",
         "HAFT",
-        "HEFT"
+        "SAFT"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "GIBT",
-      "target": "HUPE",
+      "start": "LESE",
+      "target": "TEIG",
       "solution": [
-        "GIBT",
-        "GEBT",
-        "HEBT",
-        "HEFT",
-        "HEFE",
-        "HUFE",
-        "HUPE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BEATE",
-      "target": "SETZT",
-      "solution": [
-        "BEATE",
-        "BETTE",
-        "NETTE",
-        "NETZE",
-        "SETZE",
-        "SETZT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HELME",
-      "target": "RENNE",
-      "solution": [
-        "HELME",
-        "HEIME",
-        "REIME",
-        "REINE",
-        "RENNE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MITTE",
-      "target": "TIERE",
-      "solution": [
-        "MITTE",
-        "BITTE",
-        "BIETE",
-        "BIERE",
-        "TIERE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DENK",
-      "target": "KALT",
-      "solution": [
-        "DENK",
-        "DANK",
-        "TANK",
-        "TALK",
-        "KALK",
-        "KALT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FACHEN",
-      "target": "FANDEN",
-      "solution": [
-        "FACHEN",
-        "MACHEN",
-        "MACKEN",
-        "BACKEN",
-        "BANKEN",
-        "BANDEN",
-        "FANDEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DECKEL",
-      "target": "FARMER",
-      "solution": [
-        "DECKEL",
-        "DECKEN",
-        "WECKEN",
-        "WERKEN",
-        "WERFEN",
-        "WARFEN",
-        "WARMEN",
-        "FARMEN",
-        "FARMER"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FALTER",
-      "target": "PAUKEN",
-      "solution": [
-        "FALTER",
-        "FALTEN",
-        "FASTEN",
-        "FASSEN",
-        "PASSEN",
-        "PAUSEN",
-        "PAUKEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HAUE",
-      "target": "MISS",
-      "solution": [
-        "HAUE",
-        "BAUE",
-        "BASE",
-        "BASS",
-        "BISS",
-        "MISS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "RAND",
-      "target": "WERT",
-      "solution": [
-        "RAND",
-        "WAND",
-        "WARD",
-        "WERD",
-        "WERT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GABE",
-      "target": "NESS",
-      "solution": [
-        "GABE",
-        "GASE",
-        "NASE",
-        "NASS",
-        "NESS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RAID",
-      "target": "WADE",
-      "solution": [
-        "RAID",
-        "RAND",
-        "WAND",
-        "WALD",
-        "WALE",
-        "WADE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HELDEN",
-      "target": "RANKEN",
-      "solution": [
-        "HELDEN",
-        "HELLEN",
-        "BELLEN",
-        "BALLEN",
-        "BALKEN",
-        "BANKEN",
-        "RANKEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DECKE",
-      "target": "GURKE",
-      "solution": [
-        "DECKE",
-        "HECKE",
-        "HOCKE",
-        "HOCKT",
-        "ZOCKT",
-        "ZUCKT",
-        "GUCKT",
-        "GUCKE",
-        "GURKE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "SIEHE",
-      "target": "WACHS",
-      "solution": [
-        "SIEHE",
-        "SIEHT",
-        "SICHT",
-        "LICHT",
-        "LACHT",
-        "WACHT",
-        "WACHS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DEHNEN",
-      "target": "FELSEN",
-      "solution": [
-        "DEHNEN",
-        "LEHNEN",
-        "LERNEN",
-        "FERNEN",
-        "FERSEN",
-        "FELSEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "WALZEN",
-      "target": "ZARTES",
-      "solution": [
-        "WALZEN",
-        "WALTEN",
-        "WARTEN",
-        "ZARTEN",
-        "ZARTES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HAIE",
-      "target": "HALB",
-      "solution": [
-        "HAIE",
-        "HABE",
-        "HABT",
-        "HALT",
-        "HALB"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DINGEN",
-      "target": "MIESEN",
-      "solution": [
-        "DINGEN",
-        "BINGEN",
-        "BIEGEN",
-        "WIEGEN",
-        "WIESEN",
-        "MIESEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FETT",
-      "target": "MODE",
-      "solution": [
-        "FETT",
-        "BETT",
-        "BETE",
-        "BOTE",
-        "ROTE",
-        "RODE",
-        "MODE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PATE",
-      "target": "TERM",
-      "solution": [
-        "PATE",
-        "RATE",
-        "RARE",
-        "WARE",
-        "WARM",
-        "WURM",
-        "TURM",
-        "TERM"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DOCK",
-      "target": "SEEN",
-      "solution": [
-        "DOCK",
-        "DECK",
-        "DENK",
-        "DENN",
-        "DEIN",
-        "SEIN",
-        "SEEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FILM",
-      "target": "WALL",
-      "solution": [
-        "FILM",
-        "FILZ",
-        "MILZ",
-        "MALZ",
-        "WALZ",
-        "WALL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "KELLE",
-      "target": "RENNE",
-      "solution": [
-        "KELLE",
-        "KERLE",
-        "KERNE",
-        "KENNE",
-        "RENNE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HORTEN",
-      "target": "MERKEN",
-      "solution": [
-        "HORTEN",
-        "WORTEN",
-        "WERTEN",
-        "WERKEN",
-        "MERKEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DUFT",
-      "target": "PEST",
-      "solution": [
-        "DUFT",
-        "LUFT",
-        "LIFT",
-        "LIST",
+        "LESE",
         "LEST",
-        "PEST"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "ROMA",
-      "target": "TAGE",
-      "solution": [
-        "ROMA",
-        "ROSA",
-        "ROSE",
-        "ROBE",
-        "RABE",
-        "RAGE",
-        "TAGE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BLAUE",
-      "target": "WARNE",
-      "solution": [
-        "BLAUE",
-        "BLASE",
-        "BLUSE",
-        "BLUTE",
-        "BAUTE",
-        "HAUTE",
-        "HARTE",
-        "WARTE",
-        "WARNE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "DOSE",
-      "target": "WEIL",
-      "solution": [
-        "DOSE",
-        "HOSE",
-        "HOHE",
-        "HOHL",
-        "HEHL",
-        "HEIL",
-        "WEIL"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HANF",
-      "target": "PAUL",
-      "solution": [
-        "HANF",
-        "HALF",
-        "HALL",
-        "FALL",
-        "FAUL",
-        "PAUL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HARTEN",
-      "target": "TESTEN",
-      "solution": [
-        "HARTEN",
-        "KARTEN",
-        "KASTEN",
-        "TASTEN",
-        "TESTEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SONG",
-      "target": "VIEH",
-      "solution": [
-        "SONG",
-        "SING",
-        "SIEG",
-        "SIEH",
-        "VIEH"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GASE",
-      "target": "TALK",
-      "solution": [
-        "GASE",
-        "GAGE",
-        "WAGE",
-        "WALE",
-        "WALK",
-        "TALK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BLUT",
-      "target": "HIRN",
-      "solution": [
-        "BLUT",
-        "BAUT",
-        "HAUT",
-        "HART",
-        "HORT",
-        "HORN",
-        "HIRN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "KINDER",
-      "target": "SEIFEN",
-      "solution": [
-        "KINDER",
-        "BINDER",
-        "BINDEN",
-        "WINDEN",
-        "WENDEN",
-        "WEIDEN",
-        "WEINEN",
-        "SEINEN",
-        "SEIFEN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "NACKEN",
-      "target": "TESTER",
-      "solution": [
-        "NACKEN",
-        "MACKEN",
-        "MASKEN",
-        "MASTEN",
-        "TASTEN",
-        "TESTEN",
-        "TESTER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FIESER",
-      "target": "SIEGES",
-      "solution": [
-        "FIESER",
-        "FIESEN",
-        "WIESEN",
-        "WIEGEN",
-        "SIEGEN",
-        "SIEGES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LAUF",
-      "target": "LEBT",
-      "solution": [
-        "LAUF",
-        "LAUT",
-        "LAST",
-        "LEST",
-        "LEBT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MALEN",
-      "target": "RATET",
-      "solution": [
-        "MALEN",
-        "MAGEN",
-        "RAGEN",
-        "RATEN",
-        "RATET"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LEBER",
-      "target": "TOTES",
-      "solution": [
-        "LEBER",
-        "LEBEN",
-        "LOBEN",
-        "TOBEN",
-        "TOTEN",
-        "TOTES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "ASSEN",
-      "target": "REGEN",
-      "solution": [
-        "ASSEN",
-        "ESSEN",
-        "EISEN",
-        "EIGEN",
-        "LIGEN",
-        "LEGEN",
-        "REGEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "JOCH",
-      "target": "MINE",
-      "solution": [
-        "JOCH",
-        "DOCH",
-        "DICH",
-        "SICH",
-        "SIEH",
-        "SIEG",
-        "SING",
-        "MING",
-        "MINE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "KAUFEN",
-      "target": "RITTEN",
-      "solution": [
-        "KAUFEN",
-        "HAUFEN",
-        "HALFEN",
-        "HALTEN",
-        "HATTEN",
-        "RATTEN",
-        "RITTEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LIRE",
-      "target": "NASE",
-      "solution": [
-        "LIRE",
-        "LORE",
-        "LOSE",
-        "HOSE",
-        "HASE",
-        "NASE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MALZ",
-      "target": "ROLL",
-      "solution": [
-        "MALZ",
-        "MILZ",
-        "MILL",
-        "MOLL",
-        "ROLL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "WALTER",
-      "target": "WESSEN",
-      "solution": [
-        "WALTER",
-        "WALTEN",
-        "WELTEN",
-        "WESTEN",
-        "WESSEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "REIT",
-      "target": "WADE",
-      "solution": [
+        "REST",
         "REIT",
-        "WEIT",
-        "WERT",
-        "WART",
-        "WARE",
-        "WADE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FEST",
-      "target": "FLUT",
-      "solution": [
-        "FEST",
-        "BEST",
-        "BERT",
-        "BART",
-        "BAUT",
-        "BLUT",
-        "FLUT"
+        "ZEIT",
+        "ZEIG",
+        "TEIG"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "LECK",
-      "target": "URAL",
+      "start": "HOCKT",
+      "target": "WEIDE",
       "solution": [
-        "LECK",
-        "DECK",
-        "DENK",
-        "DENN",
-        "DEIN",
-        "DRIN",
-        "URIN",
-        "URAN",
-        "URAL"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "KEHLE",
-      "target": "NUTTE",
-      "solution": [
-        "KEHLE",
-        "KEULE",
-        "BEULE",
-        "BEUTE",
-        "BETTE",
-        "NETTE",
-        "NUTTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MOTTO",
-      "target": "SUITE",
-      "solution": [
-        "MOTTO",
-        "MOTTE",
-        "MATTE",
-        "SATTE",
-        "SAITE",
-        "SUITE"
+        "HOCKT",
+        "HOCKE",
+        "HECKE",
+        "HEIKE",
+        "HEIDE",
+        "WEIDE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "PORT",
-      "target": "WEIB",
+      "start": "GOLDEN",
+      "target": "HELFER",
       "solution": [
-        "PORT",
-        "WORT",
-        "WERT",
-        "WEIT",
-        "WEIB"
+        "GOLDEN",
+        "HOLDEN",
+        "HELDEN",
+        "HELFEN",
+        "HELFER"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BEET",
-      "target": "PARK",
+      "start": "TOLLES",
+      "target": "WILDEN",
       "solution": [
-        "BEET",
-        "BERT",
-        "BART",
-        "PART",
-        "PARK"
+        "TOLLES",
+        "TOLLEN",
+        "WOLLEN",
+        "WILLEN",
+        "WILDEN"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BOHRER",
-      "target": "ZOLLEN",
+      "start": "SELBEN",
+      "target": "WANZEN",
       "solution": [
-        "BOHRER",
-        "BOHREN",
-        "BOHLEN",
-        "SOHLEN",
-        "SOLLEN",
-        "ZOLLEN"
+        "SELBEN",
+        "SELTEN",
+        "WELTEN",
+        "WALTEN",
+        "WALZEN",
+        "WANZEN"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "ALTEN",
-      "target": "BODEN",
+      "start": "SERIEN",
+      "target": "TESTET",
       "solution": [
-        "ALTEN",
-        "ALLEN",
-        "AALEN",
-        "MALEN",
-        "MADEN",
-        "BADEN",
-        "BODEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FEINEM",
-      "target": "MERKEL",
-      "solution": [
-        "FEINEM",
-        "MEINEM",
-        "MEINEN",
-        "MEIDEN",
-        "MELDEN",
-        "MELKEN",
-        "MERKEN",
-        "MERKEL"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "BOOT",
-      "target": "LAGE",
-      "solution": [
-        "BOOT",
-        "BROT",
-        "BRUT",
-        "BAUT",
-        "LAUT",
-        "LAUE",
-        "LAGE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BANG",
-      "target": "ZIEH",
-      "solution": [
-        "BANG",
-        "SANG",
-        "SING",
-        "SIEG",
-        "SIEH",
-        "ZIEH"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GELDES",
-      "target": "WELTEN",
-      "solution": [
-        "GELDES",
-        "GELBES",
-        "GELBEN",
-        "GELTEN",
-        "WELTEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FEILEN",
-      "target": "TOLLEN",
-      "solution": [
-        "FEILEN",
-        "ZEILEN",
-        "ZELLEN",
-        "ZOLLEN",
-        "TOLLEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KARL",
-      "target": "WERT",
-      "solution": [
-        "KARL",
-        "KERL",
-        "KEIL",
-        "WEIL",
-        "WEIT",
-        "WERT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LOBTE",
-      "target": "NENNE",
-      "solution": [
-        "LOBTE",
-        "LEBTE",
-        "LEGTE",
-        "REGTE",
-        "RENTE",
-        "RENNE",
-        "NENNE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BILDER",
-      "target": "WARTEN",
-      "solution": [
-        "BILDER",
-        "WILDER",
-        "WILDEN",
-        "WINDEN",
-        "WENDEN",
-        "WERDEN",
+        "SERIEN",
+        "SERBEN",
+        "WERBEN",
         "WERTEN",
-        "WARTEN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "FALLES",
-      "target": "HOCKEN",
-      "solution": [
-        "FALLES",
-        "FALLEN",
-        "BALLEN",
-        "BALKEN",
-        "BACKEN",
-        "HACKEN",
-        "HOCKEN"
+        "WESTEN",
+        "TESTEN",
+        "TESTET"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DIESEN",
-      "target": "WEIDEN",
+      "start": "HALLO",
+      "target": "WISST",
       "solution": [
-        "DIESEN",
-        "WIESEN",
-        "WISSEN",
-        "WESSEN",
-        "WEISEN",
-        "WEIDEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CELLE",
-      "target": "HASTE",
-      "solution": [
-        "CELLE",
-        "HELLE",
+        "HALLO",
         "HALLE",
         "HALTE",
-        "HASTE"
+        "HASTE",
+        "PASTE",
+        "PISTE",
+        "PISSE",
+        "WISSE",
+        "WISST"
       ],
-      "steps": 4,
-      "difficulty": 2
+      "steps": 8,
+      "difficulty": 5
     },
     {
-      "start": "SEIL",
-      "target": "WOHL",
+      "start": "BISSEN",
+      "target": "SAGTEN",
       "solution": [
-        "SEIL",
-        "HEIL",
-        "HEHL",
-        "HOHL",
-        "WOHL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SCHALE",
-      "target": "SCHONT",
-      "solution": [
-        "SCHALE",
-        "SCHULE",
-        "SCHULT",
-        "SCHUTT",
-        "SCHOTT",
-        "SCHONT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BITTEN",
-      "target": "LANGES",
-      "solution": [
-        "BITTEN",
-        "BIETEN",
-        "BIEGEN",
-        "BINGEN",
-        "BANGEN",
-        "LANGEN",
-        "LANGES"
+        "BISSEN",
+        "MISSEN",
+        "MASSEN",
+        "MASTEN",
+        "MATTEN",
+        "SATTEN",
+        "SAGTEN"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "BANKER",
+      "start": "FADEN",
+      "target": "SEHEN",
+      "solution": [
+        "FADEN",
+        "LADEN",
+        "LAGEN",
+        "SAGEN",
+        "SEGEN",
+        "SEHEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "ALLEM",
+      "target": "ARSEN",
+      "solution": [
+        "ALLEM",
+        "ALTEM",
+        "ALTEN",
+        "ARTEN",
+        "ARSEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DEUTE",
+      "target": "GELTE",
+      "solution": [
+        "DEUTE",
+        "BEUTE",
+        "BESTE",
+        "GESTE",
+        "GELTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DANN",
+      "target": "RATE",
+      "solution": [
+        "DANN",
+        "WANN",
+        "WARN",
+        "WARE",
+        "RARE",
+        "RATE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MOND",
+      "target": "WEGE",
+      "solution": [
+        "MOND",
+        "MORD",
+        "WORD",
+        "WARD",
+        "WARE",
+        "WAGE",
+        "WEGE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BISS",
+      "target": "DENN",
+      "solution": [
+        "BISS",
+        "BIST",
+        "BEST",
+        "REST",
+        "REIT",
+        "REIN",
+        "DEIN",
+        "DENN"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "TOPF",
+      "target": "WADE",
+      "solution": [
+        "TOPF",
+        "TORF",
+        "DORF",
+        "DARF",
+        "WARF",
+        "WARE",
+        "WADE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BARS",
+      "target": "KANN",
+      "solution": [
+        "BARS",
+        "MARS",
+        "MAIS",
+        "MAIN",
+        "MANN",
+        "KANN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BALD",
+      "target": "JAHN",
+      "solution": [
+        "BALD",
+        "BAND",
+        "BANN",
+        "BAHN",
+        "JAHN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HAKEN",
+      "target": "POLEN",
+      "solution": [
+        "HAKEN",
+        "HABEN",
+        "HOBEN",
+        "HOLEN",
+        "POLEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "POLLEN",
+      "target": "WAGTEN",
+      "solution": [
+        "POLLEN",
+        "WOLLEN",
+        "WELLEN",
+        "WELTEN",
+        "WALTEN",
+        "WAGTEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "NEIGEN",
+      "target": "SENDEN",
+      "solution": [
+        "NEIGEN",
+        "FEIGEN",
+        "FEINEN",
+        "WEINEN",
+        "WEIDEN",
+        "WENDEN",
+        "SENDEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LITT",
+      "target": "MIDI",
+      "solution": [
+        "LITT",
+        "LIST",
+        "LOST",
+        "ROST",
+        "ROSE",
+        "RODE",
+        "MODE",
+        "MODI",
+        "MIDI"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "FINDER",
+      "target": "WOLKEN",
+      "solution": [
+        "FINDER",
+        "FINDEN",
+        "WINDEN",
+        "WILDEN",
+        "WILLEN",
+        "WOLLEN",
+        "WOLKEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HASS",
+      "target": "WOHN",
+      "solution": [
+        "HASS",
+        "HASE",
+        "HOSE",
+        "HOHE",
+        "HOHN",
+        "WOHN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HEMDEN",
+      "target": "MINDEN",
+      "solution": [
+        "HEMDEN",
+        "HELDEN",
+        "MELDEN",
+        "MILDEN",
+        "MINDEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FIELEN",
+      "target": "SOLLEN",
+      "solution": [
+        "FIELEN",
+        "VIELEN",
+        "VILLEN",
+        "VOLLEN",
+        "SOLLEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FACHE",
+      "target": "MALTA",
+      "solution": [
+        "FACHE",
+        "MACHE",
+        "MATHE",
+        "MATTE",
+        "MALTE",
+        "MALTA"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "KURVEN",
+      "target": "SENKEN",
+      "solution": [
+        "KURVEN",
+        "KURDEN",
+        "WURDEN",
+        "WERDEN",
+        "WENDEN",
+        "SENDEN",
+        "SENKEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HEIKE",
+      "target": "SITZE",
+      "solution": [
+        "HEIKE",
+        "HEIDE",
+        "SEIDE",
+        "SEITE",
+        "SAITE",
+        "SATTE",
+        "SITTE",
+        "SITZE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "DORT",
+      "target": "GELB",
+      "solution": [
+        "DORT",
+        "HORT",
+        "HOLT",
+        "HOLD",
+        "GOLD",
+        "GELD",
+        "GELB"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BILL",
+      "target": "RUND",
+      "solution": [
+        "BILL",
+        "WILL",
+        "WILD",
+        "WIND",
+        "RIND",
+        "RUND"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "TASTE",
+      "target": "WERTE",
+      "solution": [
+        "TASTE",
+        "HASTE",
+        "HARTE",
+        "WARTE",
+        "WERTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SENDET",
+      "target": "WERTES",
+      "solution": [
+        "SENDET",
+        "WENDET",
+        "WERDET",
+        "WERTET",
+        "WERTES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BETEN",
+      "target": "JEDER",
+      "solution": [
+        "BETEN",
+        "BEBEN",
+        "LEBEN",
+        "LEBER",
+        "LEDER",
+        "JEDER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "KENT",
+      "target": "MISS",
+      "solution": [
+        "KENT",
+        "KANT",
+        "KALT",
+        "MALT",
+        "MAST",
+        "MIST",
+        "MISS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MADE",
+      "target": "PLUS",
+      "solution": [
+        "MADE",
+        "MALE",
+        "MALZ",
+        "MILZ",
+        "PILZ",
+        "PILS",
+        "PIUS",
+        "PLUS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "KERLEN",
       "target": "ZEIGER",
       "solution": [
-        "BANKER",
-        "BANKEN",
-        "BALKEN",
-        "BALLEN",
-        "BELLEN",
-        "ZELLEN",
-        "ZEILEN",
+        "KERLEN",
+        "KERNEN",
+        "FERNEN",
+        "FEINEN",
+        "FEIGEN",
         "ZEIGEN",
         "ZEIGER"
       ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "BEIDES",
-      "target": "LAUTES",
-      "solution": [
-        "BEIDES",
-        "BEIDEN",
-        "LEIDEN",
-        "LEITEN",
-        "LEUTEN",
-        "LAUTEN",
-        "LAUTES"
-      ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "HASSEN",
-      "target": "VILLEN",
+      "start": "MOST",
+      "target": "ZELT",
       "solution": [
-        "HASSEN",
-        "PASSEN",
-        "PISSEN",
-        "PILSEN",
-        "PILLEN",
-        "VILLEN"
+        "MOST",
+        "LOST",
+        "LEST",
+        "WEST",
+        "WELT",
+        "ZELT"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "BITTET",
+      "start": "KUNDEN",
       "target": "MUNTER",
       "solution": [
-        "BITTET",
-        "BITTER",
-        "BUTTER",
-        "MUTTER",
+        "KUNDEN",
+        "RUNDEN",
+        "RUNDER",
+        "RUNTER",
         "MUNTER"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "CODE",
-      "target": "NEUE",
+      "start": "LASEN",
+      "target": "WEDER",
       "solution": [
-        "CODE",
-        "RODE",
-        "REDE",
-        "REUE",
-        "NEUE"
+        "LASEN",
+        "LESEN",
+        "WESEN",
+        "WESER",
+        "WEDER"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "FESTEN",
-      "target": "HELLEM",
+      "start": "JURE",
+      "target": "ROTE",
       "solution": [
-        "FESTEN",
-        "WESTEN",
-        "WELTEN",
-        "WELLEN",
-        "HELLEN",
-        "HELLEM"
+        "JURE",
+        "HURE",
+        "HUFE",
+        "RUFE",
+        "RUTE",
+        "ROTE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "GANZEN",
-      "target": "KISSEN",
+      "start": "LOHNE",
+      "target": "SANDE",
       "solution": [
-        "GANZEN",
-        "TANZEN",
-        "TANTEN",
-        "KANTEN",
-        "KASTEN",
-        "KISTEN",
-        "KISSEN"
+        "LOHNE",
+        "LEHNE",
+        "SEHNE",
+        "SEINE",
+        "SEIDE",
+        "SENDE",
+        "SANDE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "HACKE",
-      "target": "RAMPE",
+      "start": "EINE",
+      "target": "WIRT",
       "solution": [
-        "HACKE",
-        "MACKE",
-        "MASKE",
-        "MASSE",
-        "RASSE",
-        "RASTE",
-        "RAUTE",
-        "RAUPE",
-        "RAMPE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "RECK",
-      "target": "SEKT",
-      "solution": [
-        "RECK",
-        "WECK",
-        "WERK",
-        "WERT",
-        "WEHT",
-        "SEHT",
-        "SEKT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PAUSEN",
-      "target": "RETTEN",
-      "solution": [
-        "PAUSEN",
-        "PASSEN",
-        "RASSEN",
-        "RASTEN",
-        "RESTEN",
-        "RETTEN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "NETZ",
-      "target": "TUST",
-      "solution": [
-        "NETZ",
-        "NETT",
-        "NEST",
-        "TEST",
-        "TUST"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SEINEN",
-      "target": "SERIEN",
-      "solution": [
-        "SEINEN",
-        "FEINEN",
-        "FERNEN",
-        "FERIEN",
-        "SERIEN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "KINO",
-      "target": "PILS",
-      "solution": [
-        "KINO",
-        "KINN",
-        "ZINN",
-        "ZINS",
-        "PINS",
-        "PILS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MASSEN",
-      "target": "WARMEM",
-      "solution": [
-        "MASSEN",
-        "KASSEN",
-        "KASTEN",
-        "KARTEN",
-        "WARTEN",
-        "WARMEN",
-        "WARMEM"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MARKEN",
-      "target": "WALDES",
-      "solution": [
-        "MARKEN",
-        "MERKEN",
-        "MELKEN",
-        "MELDEN",
-        "MILDEN",
-        "WILDEN",
-        "WILDES",
-        "WALDES"
+        "EINE",
+        "MINE",
+        "MING",
+        "RING",
+        "RIND",
+        "WIND",
+        "WIRD",
+        "WIRT"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "MAUER",
-      "target": "TOTES",
+      "start": "HATTE",
+      "target": "KUNDE",
       "solution": [
-        "MAUER",
-        "BAUER",
-        "BAUEN",
-        "BATEN",
-        "TATEN",
-        "TOTEN",
-        "TOTES"
+        "HATTE",
+        "MATTE",
+        "MOTTE",
+        "MONTE",
+        "MONDE",
+        "MUNDE",
+        "KUNDE"
       ],
       "steps": 6,
       "difficulty": 4
+    },
+    {
+      "start": "BRIXEN",
+      "target": "FRAGEN",
+      "solution": [
+        "BRIXEN",
+        "BRITEN",
+        "BRATEN",
+        "TRATEN",
+        "TRAGEN",
+        "FRAGEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BESTER",
+      "target": "BITTET",
+      "solution": [
+        "BESTER",
+        "BESTEN",
+        "BETTEN",
+        "BITTEN",
+        "BITTET"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LERNE",
+      "target": "SUITE",
+      "solution": [
+        "LERNE",
+        "LEINE",
+        "SEINE",
+        "SEITE",
+        "SUITE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "RINNE",
+      "target": "SANKT",
+      "solution": [
+        "RINNE",
+        "SINNE",
+        "SINGE",
+        "SINGT",
+        "SINKT",
+        "SANKT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HEIZT",
+      "target": "MULDE",
+      "solution": [
+        "HEIZT",
+        "HEILT",
+        "HEILE",
+        "MEILE",
+        "MEIDE",
+        "MELDE",
+        "MULDE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "JOCHEN",
+      "target": "WALZEN",
+      "solution": [
+        "JOCHEN",
+        "POCHEN",
+        "POCKEN",
+        "PACKEN",
+        "BACKEN",
+        "BANKEN",
+        "WANKEN",
+        "WANZEN",
+        "WALZEN"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MERK",
+      "target": "NEON",
+      "solution": [
+        "MERK",
+        "WERK",
+        "WERT",
+        "WEIT",
+        "WEIN",
+        "NEIN",
+        "NEON"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "KALI",
+      "target": "POST",
+      "solution": [
+        "KALI",
+        "MALI",
+        "MALT",
+        "MAST",
+        "MOST",
+        "POST"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "REIHEN",
+      "target": "WISSEN",
+      "solution": [
+        "REIHEN",
+        "WEIHEN",
+        "WEISEN",
+        "WESSEN",
+        "WISSEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LENKEN",
+      "target": "SOCKEL",
+      "solution": [
+        "LENKEN",
+        "LECKEN",
+        "LOCKEN",
+        "SOCKEN",
+        "SOCKEL"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "KORN",
+      "target": "TEIG",
+      "solution": [
+        "KORN",
+        "KERN",
+        "KEIN",
+        "KEIL",
+        "TEIL",
+        "TEIG"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "WAHRES",
+      "target": "WOHNEN",
+      "solution": [
+        "WAHRES",
+        "WAHREN",
+        "FAHREN",
+        "FAHNEN",
+        "BAHNEN",
+        "BOHNEN",
+        "WOHNEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MESSEN",
+      "target": "VOLLER",
+      "solution": [
+        "MESSEN",
+        "WESSEN",
+        "WESPEN",
+        "WELPEN",
+        "WELLEN",
+        "WOLLEN",
+        "VOLLEN",
+        "VOLLER"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "FORD",
+      "target": "KARG",
+      "solution": [
+        "FORD",
+        "FOND",
+        "FAND",
+        "SAND",
+        "SANG",
+        "SARG",
+        "KARG"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "KALTES",
+      "target": "SERBEN",
+      "solution": [
+        "KALTES",
+        "KALTEN",
+        "KELTEN",
+        "SELTEN",
+        "SELBEN",
+        "SERBEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CODE",
+      "target": "LORD",
+      "solution": [
+        "CODE",
+        "TODE",
+        "TORE",
+        "LORE",
+        "LORD"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LINKES",
+      "target": "LOCKER",
+      "solution": [
+        "LINKES",
+        "LINKER",
+        "LENKER",
+        "LECKER",
+        "LOCKER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GITTER",
+      "target": "LEISER",
+      "solution": [
+        "GITTER",
+        "RITTER",
+        "RETTER",
+        "LETTER",
+        "LEITER",
+        "LEISER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "EURO",
+      "target": "HEBT",
+      "solution": [
+        "EURO",
+        "EURE",
+        "HURE",
+        "HUFE",
+        "HEFE",
+        "HEFT",
+        "HEBT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PLAGEN",
+      "target": "SINGEN",
+      "solution": [
+        "PLAGEN",
+        "KLAGEN",
+        "KRAGEN",
+        "TRAGEN",
+        "TRUGEN",
+        "TAUGEN",
+        "SAUGEN",
+        "SANGEN",
+        "SINGEN"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "CACHE",
+      "target": "RESTE",
+      "solution": [
+        "CACHE",
+        "MACHE",
+        "MATHE",
+        "MATTE",
+        "RATTE",
+        "RETTE",
+        "RESTE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GRAB",
+      "target": "IRAK",
+      "solution": [
+        "GRAB",
+        "GRAL",
+        "URAL",
+        "URAN",
+        "IRAN",
+        "IRAK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "NEUEN",
+      "target": "TOBEN",
+      "solution": [
+        "NEUEN",
+        "NEBEN",
+        "HEBEN",
+        "HOBEN",
+        "TOBEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SATZ",
+      "target": "VAGE",
+      "solution": [
+        "SATZ",
+        "SATT",
+        "SAGT",
+        "SAGE",
+        "VAGE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DESSEN",
+      "target": "SAITEN",
+      "solution": [
+        "DESSEN",
+        "WESSEN",
+        "WEISEN",
+        "WEITEN",
+        "SEITEN",
+        "SAITEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "RESP",
+      "target": "RUHT",
+      "solution": [
+        "RESP",
+        "REST",
+        "ROST",
+        "ROSE",
+        "ROHE",
+        "RUHE",
+        "RUHT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "AUGES",
+      "target": "NEUEM",
+      "solution": [
+        "AUGES",
+        "AUGEN",
+        "FUGEN",
+        "FEGEN",
+        "GEGEN",
+        "GEBEN",
+        "NEBEN",
+        "NEUEN",
+        "NEUEM"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "CODEX",
+      "target": "HOHES",
+      "solution": [
+        "CODEX",
+        "CODES",
+        "TODES",
+        "TOTES",
+        "ROTES",
+        "ROHES",
+        "HOHES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HIRTEN",
+      "target": "WENDEN",
+      "solution": [
+        "HIRTEN",
+        "HARTEN",
+        "WARTEN",
+        "WERTEN",
+        "WERDEN",
+        "WENDEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "KANU",
+      "target": "MAIL",
+      "solution": [
+        "KANU",
+        "KANN",
+        "MANN",
+        "MAIN",
+        "MAIL"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HERR",
+      "target": "MORD",
+      "solution": [
+        "HERR",
+        "HERD",
+        "WERD",
+        "WORD",
+        "MORD"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "AACHEN",
+      "target": "KEINEN",
+      "solution": [
+        "AACHEN",
+        "RACHEN",
+        "RECHEN",
+        "REIHEN",
+        "REINEN",
+        "KEINEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "EHEN",
+      "target": "HERZ",
+      "solution": [
+        "EHEN",
+        "EHER",
+        "EIER",
+        "HIER",
+        "HEER",
+        "HERR",
+        "HERZ"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "WUND",
+      "target": "ZONE",
+      "solution": [
+        "WUND",
+        "FUND",
+        "FOND",
+        "FORD",
+        "LORD",
+        "LORE",
+        "TORE",
+        "TONE",
+        "ZONE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "FOREN",
+      "target": "ZONEN",
+      "solution": [
+        "FOREN",
+        "POREN",
+        "POSEN",
+        "LOSEN",
+        "LOGEN",
+        "ZOGEN",
+        "ZONEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "TANG",
+      "target": "WORD",
+      "solution": [
+        "TANG",
+        "BANG",
+        "BAND",
+        "WAND",
+        "WARD",
+        "WORD"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BERN",
+      "target": "WARB",
+      "solution": [
+        "BERN",
+        "GERN",
+        "GARN",
+        "WARN",
+        "WARB"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "KILLEN",
+      "target": "ZELTEN",
+      "solution": [
+        "KILLEN",
+        "WILLEN",
+        "WELLEN",
+        "ZELLEN",
+        "ZELTEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BANDE",
+      "target": "TAKTE",
+      "solution": [
+        "BANDE",
+        "LANDE",
+        "LANZE",
+        "TANZE",
+        "TANTE",
+        "TAKTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BLUTEN",
+      "target": "KOSTET",
+      "solution": [
+        "BLUTEN",
+        "BAUTEN",
+        "LAUTEN",
+        "LASTEN",
+        "KASTEN",
+        "KOSTEN",
+        "KOSTET"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DEGEN",
+      "target": "LEAST",
+      "solution": [
+        "DEGEN",
+        "REGEN",
+        "REGEL",
+        "REGAL",
+        "LEGAL",
+        "LEGAT",
+        "LEGST",
+        "LEAST"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "GULDEN",
+      "target": "ZARTEN",
+      "solution": [
+        "GULDEN",
+        "GOLDEN",
+        "HOLDEN",
+        "HORDEN",
+        "HORTEN",
+        "HARTEN",
+        "ZARTEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PROBEN",
+      "target": "TREUEN",
+      "solution": [
+        "PROBEN",
+        "GROBEN",
+        "GRABEN",
+        "GRAUEN",
+        "TRAUEN",
+        "TREUEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DANN",
+      "target": "ZAHL",
+      "solution": [
+        "DANN",
+        "BANN",
+        "BAHN",
+        "ZAHN",
+        "ZAHL"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HEMDEN",
+      "target": "LEGTEN",
+      "solution": [
+        "HEMDEN",
+        "HEIDEN",
+        "LEIDEN",
+        "LEITEN",
+        "LEGTEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FALKEN",
+      "target": "NICKEL",
+      "solution": [
+        "FALKEN",
+        "BALKEN",
+        "BACKEN",
+        "NACKEN",
+        "NICKEN",
+        "NICKEL"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BAUTEN",
+      "target": "PANNEN",
+      "solution": [
+        "BAUTEN",
+        "LAUTEN",
+        "LASTEN",
+        "TASTEN",
+        "TANTEN",
+        "TANNEN",
+        "PANNEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "NENNE",
+      "target": "SELBE",
+      "solution": [
+        "NENNE",
+        "RENNE",
+        "RENTE",
+        "RESTE",
+        "GESTE",
+        "GELTE",
+        "GELBE",
+        "SELBE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BEIDEM",
+      "target": "HAUFEN",
+      "solution": [
+        "BEIDEM",
+        "BEIDEN",
+        "HEIDEN",
+        "HELDEN",
+        "HELFEN",
+        "HALFEN",
+        "HAUFEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "RETTER",
+      "target": "WARNEN",
+      "solution": [
+        "RETTER",
+        "WETTER",
+        "WERTER",
+        "WERTEN",
+        "WARTEN",
+        "WARNEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "JENEN",
+      "target": "LADEN",
+      "solution": [
+        "JENEN",
+        "JEDEN",
+        "JUDEN",
+        "LUDEN",
+        "LADEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MALEN",
+      "target": "RITEN",
+      "solution": [
+        "MALEN",
+        "MAGEN",
+        "RAGEN",
+        "RATEN",
+        "RITEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LANGES",
+      "target": "SALZEN",
+      "solution": [
+        "LANGES",
+        "LANGEN",
+        "WANGEN",
+        "WANZEN",
+        "WALZEN",
+        "SALZEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "TOLL",
+      "target": "WIRF",
+      "solution": [
+        "TOLL",
+        "MOLL",
+        "MILL",
+        "WILL",
+        "WILD",
+        "WIRD",
+        "WIRF"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "RAPS",
+      "target": "WIEN",
+      "solution": [
+        "RAPS",
+        "RAUS",
+        "BAUS",
+        "BASS",
+        "BISS",
+        "MISS",
+        "MIES",
+        "WIES",
+        "WIEN"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MACHER",
+      "target": "MELDEN",
+      "solution": [
+        "MACHER",
+        "MACHEN",
+        "MACKEN",
+        "MARKEN",
+        "MERKEN",
+        "MELKEN",
+        "MELDEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HOHL",
+      "target": "ZAUM",
+      "solution": [
+        "HOHL",
+        "HOHN",
+        "HAHN",
+        "ZAHN",
+        "ZAUN",
+        "ZAUM"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MORD",
+      "target": "WEST",
+      "solution": [
+        "MORD",
+        "WORD",
+        "WERD",
+        "WERT",
+        "WEST"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HALTS",
+      "target": "LAUFE",
+      "solution": [
+        "HALTS",
+        "HALTE",
+        "HAUTE",
+        "LAUTE",
+        "LAUFE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "REISE",
+      "target": "SORTE",
+      "solution": [
+        "REISE",
+        "WEISE",
+        "WEITE",
+        "WERTE",
+        "WORTE",
+        "SORTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BILDER",
+      "target": "WERKEN",
+      "solution": [
+        "BILDER",
+        "MILDER",
+        "MILDEN",
+        "MELDEN",
+        "MELKEN",
+        "MERKEN",
+        "WERKEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LILA",
+      "target": "WAHL",
+      "solution": [
+        "LILA",
+        "LIMA",
+        "LAMA",
+        "LAMM",
+        "LAHM",
+        "LAHN",
+        "WAHN",
+        "WAHL"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "KUSS",
+      "target": "ROBE",
+      "solution": [
+        "KUSS",
+        "GUSS",
+        "GUTS",
+        "GUTE",
+        "RUTE",
+        "ROTE",
+        "ROBE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BEIL",
+      "target": "HORT",
+      "solution": [
+        "BEIL",
+        "WEIL",
+        "WEIT",
+        "WERT",
+        "WORT",
+        "HORT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HEIZEN",
+      "target": "WERBEN",
+      "solution": [
+        "HEIZEN",
+        "WEIZEN",
+        "WEIDEN",
+        "WERDEN",
+        "WERBEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "AXEL",
+      "target": "OPER",
+      "solution": [
+        "AXEL",
+        "ABEL",
+        "ABER",
+        "OBER",
+        "OPER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BILL",
+      "target": "DANK",
+      "solution": [
+        "BILL",
+        "BALL",
+        "BALD",
+        "BAND",
+        "BANK",
+        "DANK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FINNEN",
+      "target": "KERZEN",
+      "solution": [
+        "FINNEN",
+        "FINDEN",
+        "FUNDEN",
+        "KUNDEN",
+        "KURDEN",
+        "KURZEN",
+        "KERZEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DUMM",
+      "target": "HELD",
+      "solution": [
+        "DUMM",
+        "DAMM",
+        "DARM",
+        "WARM",
+        "WARD",
+        "WERD",
+        "HERD",
+        "HELD"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "LAUFEN",
+      "target": "WETTER",
+      "solution": [
+        "LAUFEN",
+        "LAUTEN",
+        "LEUTEN",
+        "LEITEN",
+        "WEITEN",
+        "WETTEN",
+        "WETTER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "RAMPE",
+      "target": "ZARTE",
+      "solution": [
+        "RAMPE",
+        "RAUPE",
+        "RAUTE",
+        "HAUTE",
+        "HARTE",
+        "ZARTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "KEINER",
+      "target": "PERLEN",
+      "solution": [
+        "KEINER",
+        "KEINEN",
+        "KERNEN",
+        "KERLEN",
+        "PERLEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DARM",
+      "target": "LORD",
+      "solution": [
+        "DARM",
+        "FARM",
+        "FORM",
+        "FORD",
+        "LORD"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HOHN",
+      "target": "LEGE",
+      "solution": [
+        "HOHN",
+        "HOHE",
+        "ROHE",
+        "REHE",
+        "REGE",
+        "LEGE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MAHNEN",
+      "target": "WILDEN",
+      "solution": [
+        "MAHNEN",
+        "BAHNEN",
+        "BANNEN",
+        "BINNEN",
+        "BINDEN",
+        "WINDEN",
+        "WILDEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LOCKT",
+      "target": "PISSE",
+      "solution": [
+        "LOCKT",
+        "HOCKT",
+        "HACKT",
+        "HACKE",
+        "MACKE",
+        "MASKE",
+        "MASSE",
+        "PASSE",
+        "PISSE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "BOHLEN",
+      "target": "HELLES",
+      "solution": [
+        "BOHLEN",
+        "FOHLEN",
+        "FEHLEN",
+        "FEILEN",
+        "HEILEN",
+        "HELLEN",
+        "HELLES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FERN",
+      "target": "TEIG",
+      "solution": [
+        "FERN",
+        "BERN",
+        "BEIN",
+        "BEIL",
+        "TEIL",
+        "TEIG"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "KERNE",
+      "target": "WERKS",
+      "solution": [
+        "KERNE",
+        "KERBE",
+        "WERBE",
+        "WERKE",
+        "WERKS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HEILE",
+      "target": "ZEUGS",
+      "solution": [
+        "HEILE",
+        "ZEILE",
+        "ZEIGE",
+        "ZEUGE",
+        "ZEUGS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FERSEN",
+      "target": "WARTEN",
+      "solution": [
+        "FERSEN",
+        "VERSEN",
+        "VERBEN",
+        "WERBEN",
+        "WERTEN",
+        "WARTEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GELTE",
+      "target": "LASST",
+      "solution": [
+        "GELTE",
+        "GESTE",
+        "RESTE",
+        "RASTE",
+        "RASSE",
+        "LASSE",
+        "LASST"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PATE",
+      "target": "SOLO",
+      "solution": [
+        "PATE",
+        "RATE",
+        "ROTE",
+        "ROHE",
+        "HOHE",
+        "HOLE",
+        "SOLE",
+        "SOLO"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "HANNE",
+      "target": "MISST",
+      "solution": [
+        "HANNE",
+        "HANSE",
+        "HASSE",
+        "PASSE",
+        "PISSE",
+        "PISST",
+        "MISST"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FOND",
+      "target": "HINZ",
+      "solution": [
+        "FOND",
+        "FAND",
+        "HAND",
+        "HANG",
+        "HING",
+        "HINZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "NEUN",
+      "target": "ZEIT",
+      "solution": [
+        "NEUN",
+        "NEIN",
+        "REIN",
+        "REIT",
+        "ZEIT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "KEINEN",
+      "target": "WOHNEN",
+      "solution": [
+        "KEINEN",
+        "LEINEN",
+        "LEHNEN",
+        "LOHNEN",
+        "WOHNEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DAME",
+      "target": "WAND",
+      "solution": [
+        "DAME",
+        "DAMM",
+        "DARM",
+        "WARM",
+        "WARD",
+        "WAND"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PISSE",
+      "target": "REIME",
+      "solution": [
+        "PISSE",
+        "RISSE",
+        "RASSE",
+        "RASTE",
+        "RESTE",
+        "REITE",
+        "REIME"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GEBE",
+      "target": "NOAH",
+      "solution": [
+        "GEBE",
+        "LEBE",
+        "LOBE",
+        "ROBE",
+        "ROTE",
+        "ROTH",
+        "ROCH",
+        "NOCH",
+        "NOAH"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "HAFTEN",
+      "target": "NENNEN",
+      "solution": [
+        "HAFTEN",
+        "HATTEN",
+        "RATTEN",
+        "RETTEN",
+        "RENTEN",
+        "RENNEN",
+        "NENNEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FALL",
+      "target": "QUAL",
+      "solution": [
+        "FALL",
+        "FELL",
+        "DELL",
+        "DEAL",
+        "DUAL",
+        "QUAL"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HEIZEN",
+      "target": "KURZES",
+      "solution": [
+        "HEIZEN",
+        "HERZEN",
+        "KERZEN",
+        "KURZEN",
+        "KURZES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BOZEN",
+      "target": "ROGER",
+      "solution": [
+        "BOZEN",
+        "BOTEN",
+        "ROTEN",
+        "ROTER",
+        "ROGER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BETTEN",
+      "target": "DEHNEN",
+      "solution": [
+        "BETTEN",
+        "RETTEN",
+        "REITEN",
+        "REINEN",
+        "DEINEN",
+        "DEHNEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MERKT",
+      "target": "REIHE",
+      "solution": [
+        "MERKT",
+        "MERKE",
+        "WERKE",
+        "WERDE",
+        "WEIDE",
+        "WEIHE",
+        "REIHE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FOHLEN",
+      "target": "SITTEN",
+      "solution": [
+        "FOHLEN",
+        "FEHLEN",
+        "FEILEN",
+        "SEILEN",
+        "SEITEN",
+        "SAITEN",
+        "SATTEN",
+        "SITTEN"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "HEILER",
+      "target": "KASTEN",
+      "solution": [
+        "HEILER",
+        "HELLER",
+        "HELLEN",
+        "HALLEN",
+        "HALTEN",
+        "KALTEN",
+        "KASTEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SALZEN",
+      "target": "WEIDEN",
+      "solution": [
+        "SALZEN",
+        "WALZEN",
+        "WALTEN",
+        "WELTEN",
+        "WEITEN",
+        "WEIDEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SITTEN",
+      "target": "WIESEN",
+      "solution": [
+        "SITTEN",
+        "MITTEN",
+        "MIETEN",
+        "MIESEN",
+        "WIESEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MELKEN",
+      "target": "WEIZEN",
+      "solution": [
+        "MELKEN",
+        "MELDEN",
+        "MEIDEN",
+        "WEIDEN",
+        "WEIZEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LOSE",
+      "target": "SEHR",
+      "solution": [
+        "LOSE",
+        "ROSE",
+        "ROHE",
+        "REHE",
+        "SEHE",
+        "SEHR"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "TAUB",
+      "target": "TOGO",
+      "solution": [
+        "TAUB",
+        "LAUB",
+        "LAUE",
+        "LAGE",
+        "LAGO",
+        "LOGO",
+        "TOGO"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LUNGEN",
+      "target": "ZOLLEN",
+      "solution": [
+        "LUNGEN",
+        "LANGEN",
+        "BANGEN",
+        "BANKEN",
+        "BALKEN",
+        "BALLEN",
+        "BELLEN",
+        "ZELLEN",
+        "ZOLLEN"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "HERR",
+      "target": "MWST",
+      "solution": [
+        "HERR",
+        "HERZ",
+        "HARZ",
+        "HART",
+        "HAST",
+        "MAST",
+        "MWST"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SINGEN",
+      "target": "ZARTEN",
+      "solution": [
+        "SINGEN",
+        "HINGEN",
+        "HINTEN",
+        "HIRTEN",
+        "HARTEN",
+        "ZARTEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HASS",
+      "target": "PORT",
+      "solution": [
+        "HASS",
+        "HAST",
+        "HART",
+        "PART",
+        "PORT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GESTEN",
+      "target": "KALTES",
+      "solution": [
+        "GESTEN",
+        "GELTEN",
+        "KELTEN",
+        "KALTEN",
+        "KALTES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GINA",
+      "target": "LENZ",
+      "solution": [
+        "GINA",
+        "GING",
+        "HING",
+        "HINZ",
+        "LINZ",
+        "LENZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "KORN",
+      "target": "ZONE",
+      "solution": [
+        "KORN",
+        "DORN",
+        "DORF",
+        "TORF",
+        "TORE",
+        "TONE",
+        "ZONE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FALLES",
+      "target": "FELDES",
+      "solution": [
+        "FALLES",
+        "FALLEN",
+        "GALLEN",
+        "GALTEN",
+        "GELTEN",
+        "GELBEN",
+        "GELBES",
+        "GELDES",
+        "FELDES"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "SOLLEN",
+      "target": "WAISEN",
+      "solution": [
+        "SOLLEN",
+        "WOLLEN",
+        "WELLEN",
+        "WELTEN",
+        "WEITEN",
+        "WEISEN",
+        "WAISEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HEIME",
+      "target": "NETTO",
+      "solution": [
+        "HEIME",
+        "REIME",
+        "REITE",
+        "RETTE",
+        "NETTE",
+        "NETTO"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "VERSEN",
+      "target": "WELTEN",
+      "solution": [
+        "VERSEN",
+        "VERBEN",
+        "WERBEN",
+        "WERTEN",
+        "WELTEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SARG",
+      "target": "ZINN",
+      "solution": [
+        "SARG",
+        "SANG",
+        "SING",
+        "SINN",
+        "ZINN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HAUSEN",
+      "target": "ZAUBER",
+      "solution": [
+        "HAUSEN",
+        "HAUFEN",
+        "TAUFEN",
+        "TAUBEN",
+        "TAUBER",
+        "ZAUBER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FESTE",
+      "target": "WISST",
+      "solution": [
+        "FESTE",
+        "RESTE",
+        "RASTE",
+        "RASSE",
+        "RISSE",
+        "WISSE",
+        "WISST"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BAUTE",
+      "target": "LANDE",
+      "solution": [
+        "BAUTE",
+        "HAUTE",
+        "HASTE",
+        "TASTE",
+        "TANTE",
+        "TANZE",
+        "LANZE",
+        "LANDE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "DEREN",
+      "target": "FASER",
+      "solution": [
+        "DEREN",
+        "DEGEN",
+        "LEGEN",
+        "LAGEN",
+        "LASEN",
+        "LASER",
+        "FASER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "KALB",
+      "target": "WAHN",
+      "solution": [
+        "KALB",
+        "HALB",
+        "HALL",
+        "WALL",
+        "WAHL",
+        "WAHN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BESTE",
+      "target": "KERLE",
+      "solution": [
+        "BESTE",
+        "BEUTE",
+        "BEULE",
+        "KEULE",
+        "KERLE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FALKEN",
+      "target": "SENKEN",
+      "solution": [
+        "FALKEN",
+        "BALKEN",
+        "BANKEN",
+        "SANKEN",
+        "SENKEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FINDET",
+      "target": "WERTER",
+      "solution": [
+        "FINDET",
+        "WINDET",
+        "WENDET",
+        "WERDET",
+        "WERTET",
+        "WERTER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GERD",
+      "target": "LACH",
+      "solution": [
+        "GERD",
+        "WERD",
+        "WERK",
+        "WECK",
+        "LECK",
+        "LACK",
+        "LACH"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PASTA",
+      "target": "SINGE",
+      "solution": [
+        "PASTA",
+        "PASTE",
+        "RASTE",
+        "RESTE",
+        "RENTE",
+        "RENNE",
+        "RINNE",
+        "SINNE",
+        "SINGE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "ERBE",
+      "target": "MINI",
+      "solution": [
+        "ERBE",
+        "ELBE",
+        "ELLE",
+        "EILE",
+        "EINE",
+        "MINE",
+        "MINI"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "EINT",
+      "target": "PULT",
+      "solution": [
+        "EINT",
+        "EINS",
+        "PINS",
+        "PILS",
+        "PULS",
+        "PULT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "RUINE",
+      "target": "WEIST",
+      "solution": [
+        "RUINE",
+        "REINE",
+        "WEINE",
+        "WEISE",
+        "WEIST"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HALF",
+      "target": "RATS",
+      "solution": [
+        "HALF",
+        "HALS",
+        "HAUS",
+        "RAUS",
+        "RATS"
+      ],
+      "steps": 4,
+      "difficulty": 2
     }
   ]
 }

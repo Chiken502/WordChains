@@ -1,1955 +1,907 @@
 {
   "word_length": "mixed",
-  "total_puzzles": 356,
+  "total_puzzles": 366,
   "puzzles": [
     {
-      "start": "BAKE",
-      "target": "MAIL",
+      "start": "STAVE",
+      "target": "WHILE",
       "solution": [
-        "BAKE",
-        "MAKE",
-        "MALE",
-        "MALL",
-        "MAIL"
+        "STAVE",
+        "SHAVE",
+        "SHALE",
+        "WHALE",
+        "WHILE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BINS",
-      "target": "GENT",
+      "start": "CORDS",
+      "target": "LURED",
       "solution": [
-        "BINS",
-        "TINS",
-        "TENS",
-        "TENT",
-        "GENT"
+        "CORDS",
+        "CORES",
+        "CURES",
+        "CURED",
+        "LURED"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "KIND",
-      "target": "RACE",
+      "start": "FIBER",
+      "target": "LOSES",
       "solution": [
-        "KIND",
-        "MIND",
-        "MINE",
-        "MANE",
-        "MACE",
-        "RACE"
+        "FIBER",
+        "FINER",
+        "LINER",
+        "LONER",
+        "LOSER",
+        "LOSES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "JOHN",
-      "target": "ROOK",
+      "start": "MINTS",
+      "target": "PESTS",
       "solution": [
-        "JOHN",
-        "JOIN",
-        "COIN",
-        "CORN",
-        "CORK",
-        "COOK",
-        "ROOK"
+        "MINTS",
+        "PINTS",
+        "PANTS",
+        "RANTS",
+        "RENTS",
+        "RESTS",
+        "PESTS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "KEEPS",
-      "target": "SWORD",
+      "start": "MELTS",
+      "target": "PLUMP",
       "solution": [
-        "KEEPS",
-        "PEEPS",
-        "PEERS",
-        "PEARS",
-        "SEARS",
-        "SCARS",
-        "SCARE",
-        "SCORE",
-        "SWORE",
-        "SWORD"
+        "MELTS",
+        "MEATS",
+        "SEATS",
+        "SEAMS",
+        "SLAMS",
+        "SLUMS",
+        "SLUMP",
+        "PLUMP"
       ],
-      "steps": 9,
+      "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "LINEN",
-      "target": "POOLS",
+      "start": "DOSES",
+      "target": "SINKS",
       "solution": [
-        "LINEN",
-        "LINES",
-        "PINES",
-        "PILES",
-        "POLES",
-        "POLLS",
-        "POOLS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BEND",
-      "target": "TURN",
-      "solution": [
-        "BEND",
-        "BAND",
-        "BARD",
-        "BARN",
-        "BURN",
-        "TURN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DOSE",
-      "target": "VANE",
-      "solution": [
-        "DOSE",
-        "LOSE",
-        "LONE",
-        "LANE",
-        "VANE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SHIRE",
-      "target": "SMOKE",
-      "solution": [
-        "SHIRE",
-        "SPIRE",
-        "SPORE",
-        "SPOKE",
-        "SMOKE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "TALK",
-      "target": "WENT",
-      "solution": [
-        "TALK",
-        "TANK",
-        "RANK",
-        "RANT",
-        "WANT",
-        "WENT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "SHALT",
-      "target": "SWANS",
-      "solution": [
-        "SHALT",
-        "SHALE",
-        "SCALE",
-        "SCARE",
-        "SCARS",
-        "SCANS",
-        "SWANS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LIVER",
-      "target": "SAILS",
-      "solution": [
-        "LIVER",
+        "DOSES",
+        "LOSES",
+        "LOVES",
         "LIVES",
-        "FIVES",
-        "FILES",
+        "LINES",
+        "LINKS",
+        "SINKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MINED",
+      "target": "RISEN",
+      "solution": [
+        "MINED",
+        "MINES",
+        "MITES",
+        "RITES",
+        "RISES",
+        "RISEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BITTER",
+      "target": "FILLED",
+      "solution": [
+        "BITTER",
+        "FITTER",
+        "FILTER",
+        "FILLER",
+        "FILLED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FILLY",
+      "target": "NAILS",
+      "solution": [
+        "FILLY",
         "FILLS",
         "FALLS",
         "FAILS",
-        "SAILS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "SOON",
-      "target": "VARY",
-      "solution": [
-        "SOON",
-        "BOON",
-        "BORN",
-        "WORN",
-        "WARN",
-        "WARY",
-        "VARY"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FLOW",
-      "target": "PEAK",
-      "solution": [
-        "FLOW",
-        "FLAW",
-        "FLAT",
-        "FEAT",
-        "PEAT",
-        "PEAK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "RULE",
-      "target": "TORE",
-      "solution": [
-        "RULE",
-        "MULE",
-        "MOLE",
-        "MORE",
-        "TORE"
+        "NAILS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MOOT",
-      "target": "PESO",
+      "start": "GRAIN",
+      "target": "STAIR",
       "solution": [
-        "MOOT",
-        "MOST",
-        "POST",
-        "PEST",
-        "PESO"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FLAP",
-      "target": "GOAT",
-      "solution": [
-        "FLAP",
-        "CLAP",
-        "CHAP",
-        "CHAT",
-        "COAT",
-        "GOAT"
+        "GRAIN",
+        "TRAIN",
+        "TWAIN",
+        "SWAIN",
+        "STAIN",
+        "STAIR"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "FEED",
-      "target": "MODE",
+      "start": "CELLS",
+      "target": "HATER",
       "solution": [
-        "FEED",
-        "HEED",
-        "HELD",
-        "HOLD",
-        "MOLD",
-        "MOLE",
-        "MODE"
+        "CELLS",
+        "CALLS",
+        "MALLS",
+        "MALES",
+        "MATES",
+        "HATES",
+        "HATER"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DRONE",
-      "target": "WHALE",
-      "solution": [
-        "DRONE",
-        "PRONE",
-        "PHONE",
-        "SHONE",
-        "SHINE",
-        "WHINE",
-        "WHILE",
-        "WHALE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "FEELS",
-      "target": "SCARE",
-      "solution": [
-        "FEELS",
-        "HEELS",
-        "HEALS",
-        "SEALS",
-        "SEARS",
-        "SCARS",
-        "SCARE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MORE",
-      "target": "SUMS",
-      "solution": [
-        "MORE",
-        "MODE",
-        "MODS",
-        "MOMS",
-        "MUMS",
-        "SUMS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BUGS",
-      "target": "RUSE",
-      "solution": [
-        "BUGS",
-        "RUGS",
-        "RUNS",
-        "RUNE",
-        "RUSE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CLOT",
-      "target": "SPIN",
-      "solution": [
-        "CLOT",
-        "SLOT",
-        "SPOT",
-        "SPIT",
-        "SPIN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "COIN",
-      "target": "SOOT",
-      "solution": [
-        "COIN",
-        "CORN",
-        "BORN",
-        "BOON",
-        "SOON",
-        "SOOT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BEST",
-      "target": "MERE",
-      "solution": [
-        "BEST",
-        "LEST",
-        "LAST",
-        "MAST",
-        "MART",
-        "MARE",
-        "MERE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LINK",
-      "target": "SLAM",
-      "solution": [
-        "LINK",
-        "PINK",
-        "PINS",
-        "PENS",
-        "PEAS",
-        "SEAS",
-        "SEAM",
-        "SLAM"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "ERAS",
-      "target": "OAKS",
-      "solution": [
-        "ERAS",
-        "BRAS",
-        "BIAS",
-        "BITS",
-        "BATS",
-        "OATS",
-        "OAKS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "RANG",
-      "target": "SECS",
-      "solution": [
-        "RANG",
-        "RANT",
-        "RENT",
-        "SENT",
-        "SECT",
-        "SECS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FIRES",
+      "start": "HOODS",
       "target": "LITER",
       "solution": [
-        "FIRES",
-        "FINES",
+        "HOODS",
+        "MOODS",
+        "MOLDS",
+        "MOLES",
+        "MILES",
+        "MINES",
         "LINES",
         "LINER",
         "LITER"
       ],
-      "steps": 4,
-      "difficulty": 2
+      "steps": 8,
+      "difficulty": 5
     },
     {
-      "start": "LASH",
-      "target": "WADE",
+      "start": "HARMS",
+      "target": "TAXED",
       "solution": [
-        "LASH",
-        "LAKH",
-        "LAKE",
-        "WAKE",
-        "WADE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GOLF",
-      "target": "WAND",
-      "solution": [
-        "GOLF",
-        "GOLD",
-        "BOLD",
-        "BALD",
-        "BAND",
-        "WAND"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LOBE",
-      "target": "PULP",
-      "solution": [
-        "LOBE",
-        "ROBE",
-        "ROLE",
-        "POLE",
-        "POLL",
-        "PULL",
-        "PULP"
+        "HARMS",
+        "FARMS",
+        "FARES",
+        "FAKES",
+        "TAKES",
+        "TAXES",
+        "TAXED"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "CUFF",
-      "target": "POEM",
+      "start": "MINER",
+      "target": "ROSES",
       "solution": [
-        "CUFF",
-        "RUFF",
-        "RIFF",
-        "RIFE",
-        "RISE",
-        "ROSE",
-        "POSE",
-        "POST",
-        "POET",
-        "POEM"
+        "MINER",
+        "LINER",
+        "LONER",
+        "LOSER",
+        "LOSES",
+        "ROSES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BABES",
+      "target": "GUSTS",
+      "solution": [
+        "BABES",
+        "BASES",
+        "BUSES",
+        "BUSTS",
+        "GUSTS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CASTING",
+      "target": "RANGING",
+      "solution": [
+        "CASTING",
+        "WASTING",
+        "WANTING",
+        "RANTING",
+        "RANGING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "WAGED",
+      "target": "WORKS",
+      "solution": [
+        "WAGED",
+        "WAGES",
+        "WARES",
+        "WARDS",
+        "WORDS",
+        "WORKS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GOLDS",
+      "target": "OILED",
+      "solution": [
+        "GOLDS",
+        "HOLDS",
+        "HOLES",
+        "POLES",
+        "PILES",
+        "PILED",
+        "OILED"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DUCKS",
+      "target": "FEWER",
+      "solution": [
+        "DUCKS",
+        "DICKS",
+        "LICKS",
+        "LINKS",
+        "LINES",
+        "LIVES",
+        "LIVER",
+        "LEVER",
+        "FEVER",
+        "FEWER"
       ],
       "steps": 9,
       "difficulty": 5
     },
     {
-      "start": "MEAD",
-      "target": "SOFA",
+      "start": "HEADS",
+      "target": "SCOPE",
       "solution": [
-        "MEAD",
-        "MEAT",
-        "MOAT",
-        "MOOT",
-        "SOOT",
-        "SOFT",
-        "SOFA"
+        "HEADS",
+        "HEARS",
+        "SEARS",
+        "SCARS",
+        "SCARE",
+        "SCORE",
+        "SCOPE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "VAPE",
-      "target": "WORM",
+      "start": "CASES",
+      "target": "TIMED",
       "solution": [
-        "VAPE",
-        "CAPE",
-        "COPE",
-        "CORE",
-        "WORE",
-        "WORM"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BUNS",
-      "target": "PITA",
-      "solution": [
-        "BUNS",
-        "PUNS",
-        "PINS",
-        "PITS",
-        "PITA"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "STILL",
-      "target": "STONE",
-      "solution": [
-        "STILL",
-        "STALL",
-        "STALE",
-        "STOLE",
-        "STONE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DOLE",
-      "target": "YAWN",
-      "solution": [
-        "DOLE",
-        "DALE",
-        "DARE",
-        "DARN",
-        "YARN",
-        "YAWN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DARN",
-      "target": "FEES",
-      "solution": [
-        "DARN",
-        "BARN",
-        "BARS",
-        "BAGS",
-        "BEGS",
-        "BEES",
-        "FEES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PESTS",
-      "target": "SHUTS",
-      "solution": [
-        "PESTS",
-        "POSTS",
-        "COSTS",
-        "COATS",
-        "CHATS",
-        "CHAPS",
-        "CHOPS",
-        "SHOPS",
-        "SHOTS",
-        "SHUTS"
-      ],
-      "steps": 9,
-      "difficulty": 5
-    },
-    {
-      "start": "FLAGS",
-      "target": "PRANK",
-      "solution": [
-        "FLAGS",
-        "FLAWS",
-        "CLAWS",
-        "CLANS",
-        "PLANS",
-        "PLANK",
-        "PRANK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "RODE",
-      "target": "SILL",
-      "solution": [
-        "RODE",
-        "MODE",
-        "MOLE",
-        "MILE",
-        "MILL",
-        "SILL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MACE",
-      "target": "ROBE",
-      "solution": [
-        "MACE",
-        "MADE",
-        "MODE",
-        "RODE",
-        "ROBE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DARE",
-      "target": "TILT",
-      "solution": [
-        "DARE",
-        "DIRE",
-        "TIRE",
-        "TILE",
-        "TILT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BLOND",
-      "target": "GREET",
-      "solution": [
-        "BLOND",
-        "BLEND",
-        "BLEED",
-        "BREED",
-        "GREED",
-        "GREET"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BEAK",
-      "target": "BLUR",
-      "solution": [
-        "BEAK",
-        "BEAM",
-        "SEAM",
-        "SLAM",
-        "SLUM",
-        "SLUR",
-        "BLUR"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "INKS",
-      "target": "LORD",
-      "solution": [
-        "INKS",
-        "INNS",
-        "IONS",
-        "CONS",
-        "CONE",
-        "LONE",
-        "LORE",
-        "LORD"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "BALM",
-      "target": "DUKE",
-      "solution": [
-        "BALM",
-        "PALM",
-        "PALE",
-        "PILE",
-        "PIKE",
-        "PUKE",
-        "DUKE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "TANG",
-      "target": "WERE",
-      "solution": [
-        "TANG",
-        "BANG",
-        "BANE",
-        "BARE",
-        "WARE",
-        "WERE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "ROSES",
-      "target": "TALES",
-      "solution": [
-        "ROSES",
-        "ROLES",
-        "MOLES",
-        "MALES",
-        "TALES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MATE",
-      "target": "TOLL",
-      "solution": [
-        "MATE",
-        "MALE",
-        "TALE",
-        "TALL",
-        "TOLL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FUND",
-      "target": "LOAN",
-      "solution": [
-        "FUND",
-        "FEND",
-        "LEND",
-        "LEAD",
-        "LOAD",
-        "LOAN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LUSH",
-      "target": "SPAT",
-      "solution": [
-        "LUSH",
-        "BUSH",
-        "BUST",
-        "BEST",
-        "BEAT",
-        "SEAT",
-        "SPAT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CAPES",
-      "target": "RAIDS",
-      "solution": [
+        "CASES",
         "CAPES",
         "TAPES",
-        "TALES",
-        "MALES",
-        "MALLS",
-        "MAILS",
-        "RAILS",
-        "RAIDS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "SHED",
-      "target": "WAIT",
-      "solution": [
-        "SHED",
-        "SEED",
-        "SEND",
-        "SAND",
-        "WAND",
-        "WANT",
-        "WAIT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BANK",
-      "target": "LOWS",
-      "solution": [
-        "BANK",
-        "BANS",
-        "CANS",
-        "CONS",
-        "COWS",
-        "LOWS"
+        "TAPED",
+        "TAMED",
+        "TIMED"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "SAME",
-      "target": "TUNE",
+      "start": "FLATS",
+      "target": "SEEMS",
       "solution": [
-        "SAME",
-        "TAME",
-        "TOME",
-        "TONE",
-        "TUNE"
+        "FLATS",
+        "FEATS",
+        "SEATS",
+        "SEAMS",
+        "SEEMS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "COLT",
-      "target": "MALE",
+      "start": "CARED",
+      "target": "LORDS",
       "solution": [
-        "COLT",
-        "COLD",
-        "MOLD",
-        "MOLE",
-        "MALE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "JAVA",
-      "target": "TIME",
-      "solution": [
-        "JAVA",
-        "LAVA",
-        "LAMA",
-        "LAME",
-        "TAME",
-        "TIME"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MAIN",
-      "target": "POUR",
-      "solution": [
-        "MAIN",
-        "MAIL",
-        "FAIL",
-        "FOIL",
-        "FOUL",
-        "FOUR",
-        "POUR"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SHAPE",
-      "target": "TEASE",
-      "solution": [
-        "SHAPE",
-        "SHARE",
-        "SHORE",
-        "CHORE",
-        "CHOSE",
-        "CHASE",
-        "CEASE",
-        "TEASE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "CUBES",
-      "target": "RACER",
-      "solution": [
-        "CUBES",
-        "CURES",
+        "CARED",
         "CARES",
-        "FARES",
-        "FACES",
-        "RACES",
-        "RACER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HEAD",
-      "target": "LURE",
-      "solution": [
-        "HEAD",
-        "LEAD",
-        "LOAD",
-        "LORD",
-        "LORE",
-        "LURE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FRET",
-      "target": "JEST",
-      "solution": [
-        "FRET",
-        "FEET",
-        "BEET",
-        "BEST",
-        "JEST"
+        "CORES",
+        "CORDS",
+        "LORDS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "CERT",
-      "target": "PACK",
+      "start": "FATHER",
+      "target": "PASTOR",
       "solution": [
-        "CERT",
-        "CART",
-        "PART",
-        "PACT",
-        "PACK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HUBS",
-      "target": "MORE",
-      "solution": [
-        "HUBS",
-        "CUBS",
-        "CUBE",
-        "CURE",
-        "CORE",
-        "MORE"
+        "FATHER",
+        "FATTER",
+        "FASTER",
+        "CASTER",
+        "CASTOR",
+        "PASTOR"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CALM",
-      "target": "KEEP",
+      "start": "GOATS",
+      "target": "SAVES",
       "solution": [
-        "CALM",
-        "CALL",
-        "FALL",
-        "FELL",
-        "FEEL",
-        "KEEL",
-        "KEEP"
+        "GOATS",
+        "COATS",
+        "COSTS",
+        "CASTS",
+        "CASES",
+        "CAVES",
+        "SAVES"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FEEDS",
-      "target": "RISES",
+      "start": "SHOWN",
+      "target": "WEEDS",
       "solution": [
-        "FEEDS",
+        "SHOWN",
+        "SHOWS",
+        "SHOPS",
+        "STOPS",
+        "STEPS",
+        "STEMS",
+        "SEEMS",
         "SEEDS",
-        "SENDS",
-        "BENDS",
-        "BINDS",
-        "MINDS",
-        "MINES",
-        "MITES",
-        "RITES",
-        "RISES"
-      ],
-      "steps": 9,
-      "difficulty": 5
-    },
-    {
-      "start": "LEAF",
-      "target": "MACS",
-      "solution": [
-        "LEAF",
-        "LEAK",
-        "BEAK",
-        "BECK",
-        "BACK",
-        "MACK",
-        "MACS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LIPS",
-      "target": "REEL",
-      "solution": [
-        "LIPS",
-        "LIES",
-        "LEES",
-        "FEES",
-        "FEEL",
-        "REEL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LAGS",
-      "target": "SEEM",
-      "solution": [
-        "LAGS",
-        "LEGS",
-        "LEES",
-        "SEES",
-        "SEEM"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SLATE",
-      "target": "STORM",
-      "solution": [
-        "SLATE",
-        "STATE",
-        "STARE",
-        "STORE",
-        "STORM"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CHOP",
-      "target": "SUIT",
-      "solution": [
-        "CHOP",
-        "SHOP",
-        "SHIP",
-        "SKIP",
-        "SKIT",
-        "SUIT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GONG",
-      "target": "WEAK",
-      "solution": [
-        "GONG",
-        "BONG",
-        "BOND",
-        "BEND",
-        "BEAD",
-        "BEAK",
-        "WEAK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SLICK",
-      "target": "SLUMS",
-      "solution": [
-        "SLICK",
-        "STICK",
-        "STACK",
-        "STARK",
-        "STARS",
-        "SCARS",
-        "SCAMS",
-        "SLAMS",
-        "SLUMS"
+        "WEEDS"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "LETS",
-      "target": "SAME",
+      "start": "GOONS",
+      "target": "MINES",
       "solution": [
-        "LETS",
-        "BETS",
-        "BATS",
-        "CATS",
-        "CAMS",
-        "CAME",
-        "SAME"
+        "GOONS",
+        "MOONS",
+        "MOODS",
+        "MOLDS",
+        "MOLES",
+        "MILES",
+        "MINES"
       ],
       "steps": 6,
       "difficulty": 4
+    },
+    {
+      "start": "BINDS",
+      "target": "BOARD",
+      "solution": [
+        "BINDS",
+        "BENDS",
+        "BEADS",
+        "BEARS",
+        "BEARD",
+        "BOARD"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SORES",
+      "target": "TALKS",
+      "solution": [
+        "SORES",
+        "SOLES",
+        "SALES",
+        "TALES",
+        "TALKS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SETTING",
+      "target": "TEAMING",
+      "solution": [
+        "SETTING",
+        "BETTING",
+        "BEATING",
+        "BEAMING",
+        "TEAMING"
+      ],
+      "steps": 4,
+      "difficulty": 2
     },
     {
       "start": "FLOCK",
-      "target": "PRANK",
+      "target": "TRACE",
       "solution": [
         "FLOCK",
-        "BLOCK",
-        "BLACK",
-        "BLANK",
-        "PLANK",
-        "PRANK"
+        "CLOCK",
+        "CROCK",
+        "CRACK",
+        "TRACK",
+        "TRACE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "MILE",
-      "target": "TUNE",
+      "start": "MIXER",
+      "target": "TENDS",
       "solution": [
-        "MILE",
-        "MULE",
-        "RULE",
-        "RUNE",
-        "TUNE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FONTS",
-      "target": "POLES",
-      "solution": [
-        "FONTS",
-        "FORTS",
-        "PORTS",
-        "PORES",
-        "POLES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DUNG",
-      "target": "GAGE",
-      "solution": [
-        "DUNG",
-        "SUNG",
-        "SANG",
-        "SANE",
-        "SAGE",
-        "GAGE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "STAB",
-      "target": "VAST",
-      "solution": [
-        "STAB",
-        "STAT",
-        "SEAT",
-        "BEAT",
-        "BEST",
-        "VEST",
-        "VAST"
+        "MIXER",
+        "MINER",
+        "MINES",
+        "MINDS",
+        "BINDS",
+        "BENDS",
+        "TENDS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "SCALP",
-      "target": "SPIED",
+      "start": "AIRED",
+      "target": "AUNTY",
       "solution": [
-        "SCALP",
-        "SCALE",
-        "SCARE",
-        "SPARE",
-        "SPIRE",
-        "SPINE",
-        "SPINS",
-        "SPIES",
-        "SPIED"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "CARP",
-      "target": "REEF",
-      "solution": [
-        "CARP",
-        "HARP",
-        "HARD",
-        "HERD",
-        "HEED",
-        "REED",
-        "REEF"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BOOKS",
-      "target": "RACES",
-      "solution": [
-        "BOOKS",
-        "LOOKS",
-        "LOCKS",
-        "ROCKS",
-        "RACKS",
-        "RACES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DOCS",
-      "target": "NODE",
-      "solution": [
-        "DOCS",
-        "DONS",
-        "DONE",
-        "NONE",
-        "NODE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "POLL",
-      "target": "WAVE",
-      "solution": [
-        "POLL",
-        "POLE",
-        "PALE",
-        "PAVE",
-        "WAVE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LEAD",
-      "target": "TAGS",
-      "solution": [
-        "LEAD",
-        "LEND",
-        "LENS",
-        "LEGS",
-        "LAGS",
-        "TAGS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BRAG",
-      "target": "HANG",
-      "solution": [
-        "BRAG",
-        "BRAS",
-        "BIAS",
-        "BINS",
-        "BANS",
-        "BANG",
-        "HANG"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "INNS",
-      "target": "MEAN",
-      "solution": [
-        "INNS",
-        "IONS",
-        "TONS",
-        "TENS",
-        "TEAS",
-        "TEAL",
-        "MEAL",
-        "MEAN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "TYPES",
-      "target": "WOVEN",
-      "solution": [
-        "TYPES",
-        "TAPES",
-        "TAKES",
-        "TAKEN",
-        "TOKEN",
-        "WOKEN",
-        "WOVEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "JOYS",
-      "target": "RIPE",
-      "solution": [
-        "JOYS",
-        "TOYS",
-        "TOPS",
-        "TIPS",
-        "RIPS",
-        "RIPE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BODE",
-      "target": "TENS",
-      "solution": [
-        "BODE",
-        "BONE",
-        "TONE",
-        "TONS",
-        "TENS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SINS",
-      "target": "TAGS",
-      "solution": [
-        "SINS",
-        "BINS",
-        "BANS",
-        "BAGS",
-        "TAGS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CASE",
-      "target": "ROLL",
-      "solution": [
-        "CASE",
-        "CAPE",
-        "COPE",
-        "ROPE",
-        "ROLE",
-        "ROLL"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "PENDING",
-      "target": "ROAMING",
-      "solution": [
-        "PENDING",
-        "LENDING",
-        "LEADING",
-        "READING",
-        "REARING",
-        "ROARING",
-        "ROAMING"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SLUM",
-      "target": "TABS",
-      "solution": [
-        "SLUM",
-        "SLAM",
-        "SEAM",
-        "SEEM",
-        "SEES",
-        "SUES",
-        "SUBS",
-        "TUBS",
-        "TABS"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "BUCK",
-      "target": "CERT",
-      "solution": [
-        "BUCK",
-        "LUCK",
-        "LURK",
-        "LURE",
-        "CURE",
-        "CURT",
-        "CERT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HIPS",
-      "target": "NEWS",
-      "solution": [
-        "HIPS",
-        "HITS",
-        "BITS",
-        "BETS",
-        "NETS",
-        "NEWS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BODY",
-      "target": "FIND",
-      "solution": [
-        "BODY",
-        "BONY",
-        "BOND",
-        "FOND",
-        "FIND"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "TONS",
-      "target": "ZEAL",
-      "solution": [
-        "TONS",
-        "TENS",
-        "TEAS",
-        "TEAL",
-        "ZEAL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BEER",
-      "target": "RUSH",
-      "solution": [
-        "BEER",
-        "BEET",
-        "BEST",
-        "REST",
-        "RUST",
-        "RUSH"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "PREP",
-      "target": "SWAM",
-      "solution": [
-        "PREP",
-        "PEEP",
-        "DEEP",
-        "DEEM",
-        "SEEM",
-        "SEAM",
-        "SWAM"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "ACID",
-      "target": "TALK",
-      "solution": [
-        "ACID",
-        "ARID",
-        "GRID",
-        "GRIN",
-        "GAIN",
-        "MAIN",
-        "MAIL",
-        "TAIL",
-        "TALL",
-        "TALK"
+        "AIRED",
+        "FIRED",
+        "FINED",
+        "MINED",
+        "MINES",
+        "MINTS",
+        "HINTS",
+        "HUNTS",
+        "AUNTS",
+        "AUNTY"
       ],
       "steps": 9,
       "difficulty": 5
     },
     {
-      "start": "EYED",
-      "target": "PROP",
+      "start": "MODEM",
+      "target": "WAVES",
       "solution": [
-        "EYED",
-        "DYED",
-        "DEED",
-        "PEED",
-        "PEEP",
-        "PREP",
-        "PROP"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HEAR",
-      "target": "PAWS",
-      "solution": [
-        "HEAR",
-        "PEAR",
-        "PEAS",
-        "PENS",
-        "PANS",
-        "PAWS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BLANK",
-      "target": "TRICK",
-      "solution": [
-        "BLANK",
-        "BLINK",
-        "BRINK",
-        "BRICK",
-        "TRICK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MALL",
-      "target": "SINE",
-      "solution": [
-        "MALL",
-        "MILL",
-        "MILE",
-        "MINE",
-        "SINE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DRAG",
-      "target": "JEST",
-      "solution": [
-        "DRAG",
-        "BRAG",
-        "BRAT",
-        "BEAT",
-        "BEST",
-        "JEST"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LOCO",
-      "target": "OATS",
-      "solution": [
-        "LOCO",
-        "LOGO",
-        "LOGS",
-        "LAGS",
-        "BAGS",
-        "BATS",
-        "OATS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "COSTS",
-      "target": "GLOSS",
-      "solution": [
-        "COSTS",
-        "COATS",
-        "CHATS",
-        "CHAPS",
-        "CHOPS",
-        "CROPS",
-        "CROSS",
-        "GROSS",
-        "GLOSS"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "ROUT",
-      "target": "STEP",
-      "solution": [
-        "ROUT",
-        "ROOT",
-        "SOOT",
-        "SHOT",
-        "SHOP",
-        "STOP",
-        "STEP"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LIFT",
-      "target": "SILO",
-      "solution": [
-        "LIFT",
-        "GIFT",
-        "GILT",
-        "GILL",
-        "SILL",
-        "SILO"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LENT",
-      "target": "NONE",
-      "solution": [
-        "LENT",
-        "GENT",
-        "GENE",
-        "GONE",
-        "NONE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SEAS",
-      "target": "SUNG",
-      "solution": [
-        "SEAS",
-        "SEES",
-        "SUES",
-        "SUNS",
-        "SUNG"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BUMP",
-      "target": "TENS",
-      "solution": [
-        "BUMP",
-        "BUMS",
-        "BUNS",
-        "PUNS",
-        "PENS",
-        "TENS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FOULED",
-      "target": "LOCKER",
-      "solution": [
-        "FOULED",
-        "FOOLED",
-        "COOLED",
-        "COOKED",
-        "LOOKED",
-        "LOCKED",
-        "LOCKER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BASIC",
-      "target": "SOBER",
-      "solution": [
-        "BASIC",
-        "BASIS",
-        "BASES",
-        "CASES",
+        "MODEM",
+        "MODES",
+        "CODES",
+        "CONES",
+        "CANES",
         "CAVES",
-        "SAVES",
-        "SAVER",
-        "SABER",
-        "SOBER"
+        "WAVES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DOCKED",
+      "target": "FOOTER",
+      "solution": [
+        "DOCKED",
+        "LOCKED",
+        "LOOKED",
+        "LOOTED",
+        "FOOTED",
+        "FOOTER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DOMES",
+      "target": "FARES",
+      "solution": [
+        "DOMES",
+        "COMES",
+        "CORES",
+        "CARES",
+        "FARES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CARTS",
+      "target": "RACES",
+      "solution": [
+        "CARTS",
+        "FARTS",
+        "FACTS",
+        "FACES",
+        "RACES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "RACER",
+      "target": "TIRED",
+      "solution": [
+        "RACER",
+        "RACED",
+        "FACED",
+        "FARED",
+        "FIRED",
+        "TIRED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "OWING",
+      "target": "SLACK",
+      "solution": [
+        "OWING",
+        "SWING",
+        "STING",
+        "STINK",
+        "STICK",
+        "SLICK",
+        "SLACK"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BALLET",
+      "target": "HITTER",
+      "solution": [
+        "BALLET",
+        "WALLET",
+        "WALLED",
+        "WILLED",
+        "FILLED",
+        "FILLER",
+        "FILTER",
+        "FITTER",
+        "HITTER"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "LAWS",
-      "target": "SOUL",
+      "start": "HEADER",
+      "target": "SHARED",
       "solution": [
-        "LAWS",
-        "LOWS",
-        "BOWS",
-        "BOWL",
-        "FOWL",
-        "FOUL",
-        "SOUL"
+        "HEADER",
+        "HEALER",
+        "HEALED",
+        "SEALED",
+        "SCALED",
+        "SCARED",
+        "SHARED"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "BUYS",
-      "target": "DATE",
+      "start": "VESTS",
+      "target": "VOLTS",
       "solution": [
-        "BUYS",
-        "BAYS",
-        "DAYS",
-        "DAMS",
-        "DAME",
-        "DATE"
+        "VESTS",
+        "PESTS",
+        "POSTS",
+        "COSTS",
+        "COLTS",
+        "VOLTS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "LOSS",
-      "target": "PONY",
+      "start": "BOUTS",
+      "target": "SEALS",
       "solution": [
-        "LOSS",
-        "TOSS",
-        "TONS",
-        "TONY",
-        "PONY"
+        "BOUTS",
+        "BOATS",
+        "BEATS",
+        "SEATS",
+        "SEALS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "CUTS",
-      "target": "LICE",
+      "start": "SCAMS",
+      "target": "SHAVE",
       "solution": [
-        "CUTS",
-        "CUTE",
-        "CITE",
-        "LITE",
-        "LICE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GAIT",
-      "target": "OATS",
-      "solution": [
-        "GAIT",
-        "WAIT",
-        "WATT",
-        "MATT",
-        "MATS",
-        "OATS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "NERD",
-      "target": "POSE",
-      "solution": [
-        "NERD",
-        "HERD",
-        "HELD",
-        "HOLD",
-        "HOLE",
-        "POLE",
-        "POSE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DWELL",
-      "target": "SHINE",
-      "solution": [
-        "DWELL",
-        "SWELL",
-        "SHELL",
-        "SHALL",
-        "SHALE",
+        "SCAMS",
+        "SCARS",
+        "SCARE",
         "SHARE",
-        "SHIRE",
-        "SHINE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "SHOPS",
-      "target": "STATS",
-      "solution": [
-        "SHOPS",
-        "SHIPS",
-        "SLIPS",
-        "SLAPS",
-        "SLABS",
-        "STABS",
-        "STATS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "TOTE",
-      "target": "WASP",
-      "solution": [
-        "TOTE",
-        "TORE",
-        "WORE",
-        "WARE",
-        "WARP",
-        "WASP"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BORE",
-      "target": "CAPS",
-      "solution": [
-        "BORE",
-        "CORE",
-        "CARE",
-        "CAPE",
-        "CAPS"
+        "SHAVE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BOTS",
-      "target": "PUNT",
+      "start": "BENDS",
+      "target": "DINER",
       "solution": [
-        "BOTS",
-        "POTS",
-        "PUTS",
-        "PUNS",
-        "PUNT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DUMB",
-      "target": "VALE",
-      "solution": [
-        "DUMB",
-        "DUMP",
-        "DAMP",
-        "DAME",
-        "DALE",
-        "VALE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "SINE",
-      "target": "WEST",
-      "solution": [
-        "SINE",
-        "LINE",
-        "LONE",
-        "LOSE",
-        "LOST",
-        "LEST",
-        "WEST"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BEAM",
-      "target": "PLEA",
-      "solution": [
-        "BEAM",
-        "SEAM",
-        "SEEM",
-        "SEED",
-        "FEED",
-        "FLED",
-        "FLEA",
-        "PLEA"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "HEAPS",
-      "target": "ZONES",
-      "solution": [
-        "HEAPS",
-        "HEADS",
-        "BEADS",
         "BENDS",
-        "BONDS",
-        "BONES",
-        "ZONES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BALM",
-      "target": "SOUL",
-      "solution": [
-        "BALM",
-        "BALL",
-        "BAIL",
-        "SAIL",
-        "SOIL",
-        "SOUL"
+        "BINDS",
+        "FINDS",
+        "FINES",
+        "FINER",
+        "DINER"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CANT",
-      "target": "FARM",
+      "start": "LEASE",
+      "target": "SHONE",
       "solution": [
-        "CANT",
-        "CART",
-        "HART",
-        "HARM",
-        "FARM"
+        "LEASE",
+        "CEASE",
+        "CHASE",
+        "CHOSE",
+        "CHORE",
+        "SHORE",
+        "SHONE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SALTY",
+      "target": "WINGS",
+      "solution": [
+        "SALTY",
+        "SALTS",
+        "SALES",
+        "MALES",
+        "MILES",
+        "MINES",
+        "WINES",
+        "WINGS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "WORDS",
+      "target": "YANKS",
+      "solution": [
+        "WORDS",
+        "WARDS",
+        "WARNS",
+        "BARNS",
+        "BARKS",
+        "BANKS",
+        "YANKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BUCKS",
+      "target": "FADES",
+      "solution": [
+        "BUCKS",
+        "BACKS",
+        "LACKS",
+        "LACES",
+        "FACES",
+        "FADES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CAFES",
+      "target": "FACET",
+      "solution": [
+        "CAFES",
+        "CAKES",
+        "FAKES",
+        "FACES",
+        "FACET"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BELT",
-      "target": "HEEL",
+      "start": "BITES",
+      "target": "FARES",
       "solution": [
-        "BELT",
-        "FELT",
-        "FEET",
-        "FEEL",
-        "HEEL"
+        "BITES",
+        "MITES",
+        "MATES",
+        "FATES",
+        "FARES"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "GIVEN",
+      "start": "FEVER",
+      "target": "ROSES",
+      "solution": [
+        "FEVER",
+        "LEVER",
+        "LOVER",
+        "LOSER",
+        "LOSES",
+        "ROSES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FARTS",
+      "target": "LENDS",
+      "solution": [
+        "FARTS",
+        "CARTS",
+        "CARES",
+        "CANES",
+        "LANES",
+        "LANDS",
+        "LENDS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SLIDE",
+      "target": "SWIFT",
+      "solution": [
+        "SLIDE",
+        "SLICE",
+        "SPICE",
+        "SPIRE",
+        "SHIRE",
+        "SHIRT",
+        "SHIFT",
+        "SWIFT"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BROWS",
+      "target": "TEAMS",
+      "solution": [
+        "BROWS",
+        "GROWS",
+        "GROSS",
+        "GRASS",
+        "GRAMS",
+        "TRAMS",
+        "TEAMS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SELLS",
+      "target": "SNARE",
+      "solution": [
+        "SELLS",
+        "SEALS",
+        "SEARS",
+        "SCARS",
+        "SCARE",
+        "SNARE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DANGER",
+      "target": "RACKED",
+      "solution": [
+        "DANGER",
+        "RANGER",
+        "RANGED",
+        "RANKED",
+        "RACKED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LIKING",
+      "target": "MATING",
+      "solution": [
+        "LIKING",
+        "BIKING",
+        "BAKING",
+        "MAKING",
+        "MATING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "COOKS",
+      "target": "FILLS",
+      "solution": [
+        "COOKS",
+        "COOLS",
+        "POOLS",
+        "POLLS",
+        "PILLS",
+        "FILLS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SMART",
+      "target": "SPITS",
+      "solution": [
+        "SMART",
+        "START",
+        "STARE",
+        "SPARE",
+        "SPIRE",
+        "SPITE",
+        "SPITS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FLOOD",
+      "target": "SWUNG",
+      "solution": [
+        "FLOOD",
+        "BLOOD",
+        "BLOND",
+        "BLIND",
+        "BLING",
+        "SLING",
+        "SWING",
+        "SWUNG"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BAKED",
+      "target": "SANDS",
+      "solution": [
+        "BAKED",
+        "FAKED",
+        "FAKES",
+        "LAKES",
+        "LANES",
+        "LANDS",
+        "SANDS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DARES",
       "target": "MINUS",
       "solution": [
-        "GIVEN",
-        "GIVES",
-        "FIVES",
+        "DARES",
+        "FARES",
+        "FIRES",
         "FINES",
         "MINES",
         "MINUS"
@@ -1958,2225 +910,3581 @@
       "difficulty": 3
     },
     {
-      "start": "BUMP",
-      "target": "DEAL",
+      "start": "STOMPING",
+      "target": "WHIPPING",
       "solution": [
-        "BUMP",
-        "PUMP",
-        "PULP",
-        "PULL",
-        "DULL",
-        "DELL",
-        "DEAL"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BEATS",
-      "target": "WHOLE",
-      "solution": [
-        "BEATS",
-        "SEATS",
-        "STATS",
-        "STATE",
-        "STALE",
-        "SHALE",
-        "WHALE",
-        "WHOLE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "HERB",
-      "target": "STAG",
-      "solution": [
-        "HERB",
-        "HERD",
-        "HEAD",
-        "HEAT",
-        "SEAT",
-        "STAT",
-        "STAG"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PUCK",
-      "target": "WAVY",
-      "solution": [
-        "PUCK",
-        "PACK",
-        "PACE",
-        "PAVE",
-        "WAVE",
-        "WAVY"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FISHING",
-      "target": "TASTING",
-      "solution": [
-        "FISHING",
-        "WISHING",
-        "WASHING",
-        "WASTING",
-        "TASTING"
+        "STOMPING",
+        "STOPPING",
+        "SHOPPING",
+        "WHOPPING",
+        "WHIPPING"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "NOON",
-      "target": "POST",
+      "start": "BEGGING",
+      "target": "RANKING",
       "solution": [
-        "NOON",
-        "MOON",
-        "MOOT",
-        "MOST",
-        "POST"
+        "BEGGING",
+        "BAGGING",
+        "BANGING",
+        "RANGING",
+        "RANKING"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "LANE",
-      "target": "VOWS",
+      "start": "FLAGS",
+      "target": "SHOES",
       "solution": [
-        "LANE",
-        "CANE",
-        "CONE",
-        "CONS",
-        "COWS",
-        "VOWS"
+        "FLAGS",
+        "FLAWS",
+        "FLOWS",
+        "SLOWS",
+        "SHOWS",
+        "SHOES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "LAYS",
-      "target": "MUCH",
+      "start": "GRADED",
+      "target": "TRAINS",
       "solution": [
-        "LAYS",
-        "LAGS",
-        "MAGS",
-        "MACS",
-        "MACK",
-        "MUCK",
-        "MUCH"
+        "GRADED",
+        "TRADED",
+        "TRACED",
+        "TRACES",
+        "TRACTS",
+        "TRAITS",
+        "TRAINS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "JAMS",
-      "target": "TRIM",
+      "start": "BLOWING",
+      "target": "SETTING",
       "solution": [
-        "JAMS",
-        "CAMS",
-        "CANS",
-        "PANS",
-        "PENS",
-        "TENS",
-        "TEAS",
-        "TEAM",
-        "TRAM",
-        "TRIM"
-      ],
-      "steps": 9,
-      "difficulty": 5
-    },
-    {
-      "start": "CARS",
-      "target": "SEAM",
-      "solution": [
-        "CARS",
-        "BARS",
-        "BATS",
-        "BETS",
-        "SETS",
-        "SEAS",
-        "SEAM"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GAVE",
-      "target": "WITS",
-      "solution": [
-        "GAVE",
-        "FAVE",
-        "FATE",
-        "FATS",
-        "FITS",
-        "WITS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FOOT",
-      "target": "WIND",
-      "solution": [
-        "FOOT",
-        "FONT",
-        "FOND",
-        "FIND",
-        "WIND"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CART",
-      "target": "MESH",
-      "solution": [
-        "CART",
-        "MART",
-        "MAST",
-        "MASH",
-        "MESH"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BARNS",
-      "target": "HIRED",
-      "solution": [
-        "BARNS",
-        "WARNS",
-        "WARES",
-        "WIRES",
-        "HIRES",
-        "HIRED"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BRAG",
-      "target": "HIDE",
-      "solution": [
-        "BRAG",
-        "BRAS",
-        "BIAS",
-        "BIDS",
-        "AIDS",
-        "AIDE",
-        "HIDE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MAMA",
-      "target": "SAIL",
-      "solution": [
-        "MAMA",
-        "LAMA",
-        "LAME",
-        "SAME",
-        "SANE",
-        "SAND",
-        "SAID",
-        "SAIL"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "SEWN",
-      "target": "STAB",
-      "solution": [
-        "SEWN",
-        "SEEN",
-        "SEEM",
-        "SEAM",
-        "SLAM",
-        "SLAB",
-        "STAB"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DORM",
-      "target": "PEEP",
-      "solution": [
-        "DORM",
-        "DORK",
-        "PORK",
-        "PERK",
-        "PEEK",
-        "PEEP"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GAPS",
-      "target": "PACK",
-      "solution": [
-        "GAPS",
-        "MAPS",
-        "MACS",
-        "MACK",
-        "PACK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HUSH",
-      "target": "MAPS",
-      "solution": [
-        "HUSH",
-        "HASH",
-        "MASH",
-        "MASS",
-        "MAPS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SINK",
-      "target": "WATT",
-      "solution": [
-        "SINK",
-        "MINK",
-        "MINT",
-        "MITT",
-        "MATT",
-        "WATT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DING",
-      "target": "WOOD",
-      "solution": [
-        "DING",
-        "KING",
-        "KIND",
-        "FIND",
-        "FOND",
-        "FOOD",
-        "WOOD"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FACT",
-      "target": "SKIP",
-      "solution": [
-        "FACT",
-        "PACT",
-        "PANT",
-        "RANT",
-        "RAND",
-        "SAND",
-        "SAID",
-        "SKID",
-        "SKIP"
+        "BLOWING",
+        "SLOWING",
+        "SNOWING",
+        "SNORING",
+        "STORING",
+        "STARING",
+        "STATING",
+        "SEATING",
+        "SETTING"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "ROAR",
-      "target": "TOYS",
+      "start": "CRUSH",
+      "target": "SEAMS",
       "solution": [
-        "ROAR",
-        "BOAR",
-        "BOAT",
-        "BOOT",
-        "BOOS",
-        "BOYS",
-        "TOYS"
+        "CRUSH",
+        "CRASH",
+        "CLASH",
+        "CLASS",
+        "CLAMS",
+        "SLAMS",
+        "SEAMS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "AIDE",
-      "target": "EARS",
+      "start": "BLAND",
+      "target": "WHACK",
       "solution": [
-        "AIDE",
-        "WIDE",
-        "WADE",
-        "WARE",
-        "WARS",
-        "EARS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FAWN",
-      "target": "JAYS",
-      "solution": [
-        "FAWN",
-        "LAWN",
-        "LAWS",
-        "JAWS",
-        "JAYS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BIRD",
-      "target": "CASE",
-      "solution": [
-        "BIRD",
-        "BARD",
-        "CARD",
-        "CARE",
-        "CASE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BELLE",
-      "target": "CULTS",
-      "solution": [
-        "BELLE",
-        "BELLS",
-        "BELTS",
-        "BOLTS",
-        "COLTS",
-        "CULTS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BIAS",
-      "target": "JOCK",
-      "solution": [
-        "BIAS",
-        "BINS",
-        "SINS",
-        "SINK",
-        "SICK",
-        "SOCK",
-        "JOCK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CHIP",
-      "target": "DONS",
-      "solution": [
-        "CHIP",
-        "CHOP",
-        "COOP",
-        "COMP",
-        "COME",
-        "DOME",
-        "DONE",
-        "DONS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DUAL",
-      "target": "GOUT",
-      "solution": [
-        "DUAL",
-        "DEAL",
-        "MEAL",
-        "MEAT",
-        "MOAT",
-        "GOAT",
-        "GOUT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "RITE",
-      "target": "ZEST",
-      "solution": [
-        "RITE",
-        "RISE",
-        "RUSE",
-        "RUST",
-        "REST",
-        "ZEST"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "COLTS",
-      "target": "TELLS",
-      "solution": [
-        "COLTS",
-        "BOLTS",
-        "BELTS",
-        "BELLS",
-        "TELLS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GUTS",
-      "target": "LAGS",
-      "solution": [
-        "GUTS",
-        "GETS",
-        "LETS",
-        "LEGS",
-        "LAGS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GODS",
-      "target": "RANG",
-      "solution": [
-        "GODS",
-        "PODS",
-        "PADS",
-        "PANS",
-        "PANG",
-        "RANG"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FLEX",
-      "target": "PICS",
-      "solution": [
-        "FLEX",
-        "FLED",
-        "FEED",
-        "PEED",
-        "PIED",
-        "PIES",
-        "PICS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PEACH",
-      "target": "SHAFT",
-      "solution": [
-        "PEACH",
-        "PEACE",
-        "PLACE",
-        "PLATE",
-        "SLATE",
-        "STATE",
-        "STALE",
-        "SHALE",
-        "SHALT",
-        "SHAFT"
-      ],
-      "steps": 9,
-      "difficulty": 5
-    },
-    {
-      "start": "HOLED",
-      "target": "TAKEN",
-      "solution": [
-        "HOLED",
-        "HOLES",
-        "MOLES",
-        "MALES",
-        "TALES",
-        "TAKES",
-        "TAKEN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FINS",
-      "target": "HAZE",
-      "solution": [
-        "FINS",
-        "FANS",
-        "MANS",
-        "MANE",
-        "MAZE",
-        "HAZE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "POLLS",
-      "target": "SILLY",
-      "solution": [
-        "POLLS",
-        "PILLS",
-        "BILLS",
-        "BILLY",
-        "SILLY"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LONGS",
-      "target": "WINES",
-      "solution": [
-        "LONGS",
-        "SONGS",
-        "SINGS",
-        "WINGS",
-        "WINES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DIED",
-      "target": "LOUD",
-      "solution": [
-        "DIED",
-        "DEED",
-        "DEAD",
-        "LEAD",
-        "LOAD",
-        "LOUD"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LAWN",
-      "target": "MINT",
-      "solution": [
-        "LAWN",
-        "LAWS",
-        "PAWS",
-        "PANS",
-        "PINS",
-        "PINT",
-        "MINT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HIPS",
-      "target": "NORM",
-      "solution": [
-        "HIPS",
-        "DIPS",
-        "DISS",
-        "DISK",
-        "DIRK",
-        "DORK",
-        "DORM",
-        "NORM"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "JAVA",
-      "target": "TIRE",
-      "solution": [
-        "JAVA",
-        "LAVA",
-        "LAMA",
-        "LAME",
-        "TAME",
-        "TIME",
-        "TIRE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BANKS",
-      "target": "FINED",
-      "solution": [
-        "BANKS",
-        "BANDS",
-        "BINDS",
-        "FINDS",
-        "FINES",
-        "FINED"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DEALING",
-      "target": "LOADING",
-      "solution": [
-        "DEALING",
-        "HEALING",
-        "HEADING",
-        "LEADING",
-        "LOADING"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BASH",
-      "target": "MODS",
-      "solution": [
-        "BASH",
-        "MASH",
-        "MASS",
-        "MOSS",
-        "MODS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BEANS",
-      "target": "JERKS",
-      "solution": [
-        "BEANS",
-        "LEANS",
-        "LEAKS",
-        "PEAKS",
-        "PERKS",
-        "JERKS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "PLANT",
-      "target": "STALK",
-      "solution": [
-        "PLANT",
-        "PLANE",
-        "PLATE",
-        "SLATE",
-        "STATE",
-        "STALE",
-        "STALK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HUES",
-      "target": "STUN",
-      "solution": [
-        "HUES",
-        "SUES",
-        "SEES",
-        "SEAS",
-        "SEAM",
-        "SPAM",
-        "SPAN",
-        "SPUN",
-        "STUN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FLOW",
-      "target": "SPUN",
-      "solution": [
-        "FLOW",
-        "SLOW",
-        "SHOW",
-        "SHOT",
-        "SHUT",
-        "SHUN",
-        "SPUN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FOOL",
-      "target": "TIDE",
-      "solution": [
-        "FOOL",
-        "TOOL",
-        "TOLL",
-        "TILL",
-        "TILE",
-        "TIDE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BULB",
-      "target": "HALT",
-      "solution": [
-        "BULB",
-        "BULL",
-        "HULL",
-        "HALL",
-        "HALT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "COOK",
-      "target": "TOME",
-      "solution": [
-        "COOK",
-        "CORK",
-        "CORE",
-        "TORE",
-        "TOME"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LONGED",
-      "target": "SINNED",
-      "solution": [
-        "LONGED",
-        "LONGER",
-        "LINGER",
-        "SINGER",
-        "SINNER",
-        "SINNED"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BLOND",
-      "target": "SHARK",
-      "solution": [
-        "BLOND",
         "BLAND",
         "BLANK",
         "BLACK",
         "SLACK",
         "SHACK",
-        "SHARK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FILMS",
-      "target": "VIALS",
-      "solution": [
-        "FILMS",
-        "FILLS",
-        "BILLS",
-        "BELLS",
-        "SELLS",
-        "SEALS",
-        "DEALS",
-        "DIALS",
-        "VIALS"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "BOON",
-      "target": "STEP",
-      "solution": [
-        "BOON",
-        "SOON",
-        "SOOT",
-        "SHOT",
-        "SHOP",
-        "STOP",
-        "STEP"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MONK",
-      "target": "WELL",
-      "solution": [
-        "MONK",
-        "MINK",
-        "MILK",
-        "MILL",
-        "WILL",
-        "WELL"
+        "WHACK"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "DANK",
-      "target": "HERE",
+      "start": "CODES",
+      "target": "MILLS",
       "solution": [
-        "DANK",
-        "DARK",
-        "DARE",
-        "HARE",
-        "HERE"
+        "CODES",
+        "MODES",
+        "MOLES",
+        "MILES",
+        "MILLS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "LETS",
-      "target": "MASH",
+      "start": "COOKING",
+      "target": "RACKING",
       "solution": [
-        "LETS",
-        "LESS",
-        "MESS",
-        "MASS",
-        "MASH"
+        "COOKING",
+        "LOOKING",
+        "LOCKING",
+        "ROCKING",
+        "RACKING"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "COOK",
-      "target": "SIZE",
+      "start": "FILES",
+      "target": "RACED",
       "solution": [
-        "COOK",
-        "CORK",
-        "CORE",
-        "SORE",
-        "SIRE",
-        "SIZE"
+        "FILES",
+        "FIRES",
+        "FARES",
+        "FACES",
+        "RACES",
+        "RACED"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "LANE",
-      "target": "SLAP",
+      "start": "CORES",
+      "target": "DINER",
       "solution": [
-        "LANE",
-        "SANE",
-        "SAND",
-        "SAID",
-        "SLID",
-        "SLIP",
-        "SLAP"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GOATS",
-      "target": "PATSY",
-      "solution": [
-        "GOATS",
-        "COATS",
-        "COSTS",
-        "POSTS",
-        "PORTS",
-        "PARTS",
-        "PARTY",
-        "PATTY",
-        "PATSY"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "KART",
-      "target": "RICH",
-      "solution": [
-        "KART",
-        "CART",
-        "CARE",
-        "RARE",
-        "RACE",
-        "RICE",
-        "RICH"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LETS",
-      "target": "MORE",
-      "solution": [
-        "LETS",
-        "LOTS",
-        "TOTS",
-        "TOTE",
-        "TORE",
-        "MORE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HALT",
-      "target": "LAZY",
-      "solution": [
-        "HALT",
-        "HALE",
-        "HAZE",
-        "HAZY",
-        "LAZY"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FORK",
-      "target": "FUNK",
-      "solution": [
-        "FORK",
-        "FORD",
-        "FOND",
-        "FUND",
-        "FUNK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GALE",
-      "target": "LUSH",
-      "solution": [
-        "GALE",
-        "BALE",
-        "BASE",
-        "BASH",
-        "LASH",
-        "LUSH"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GAIT",
-      "target": "LAME",
-      "solution": [
-        "GAIT",
-        "WAIT",
-        "WANT",
-        "CANT",
-        "CANE",
-        "LANE",
-        "LAME"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "STAY",
-      "target": "TWIN",
-      "solution": [
-        "STAY",
-        "SLAY",
-        "SLAP",
-        "SLIP",
-        "SHIP",
-        "SHIN",
-        "THIN",
-        "TWIN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "HEATER",
-      "target": "SHAPED",
-      "solution": [
-        "HEATER",
-        "HEATED",
-        "SEATED",
-        "STATED",
-        "STARED",
-        "SHARED",
-        "SHAPED"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PAGES",
-      "target": "POPES",
-      "solution": [
-        "PAGES",
-        "CAGES",
-        "CARES",
         "CORES",
-        "PORES",
-        "POPES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GAME",
-      "target": "WIFE",
-      "solution": [
-        "GAME",
-        "LAME",
-        "LIME",
-        "LIFE",
-        "WIFE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RIDE",
-      "target": "SOCK",
-      "solution": [
-        "RIDE",
-        "RICE",
-        "RICK",
-        "SICK",
-        "SOCK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BURY",
-      "target": "LOVE",
-      "solution": [
-        "BURY",
-        "BURN",
-        "BORN",
-        "BORE",
-        "LORE",
-        "LOVE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GUNNING",
-      "target": "SACKING",
-      "solution": [
-        "GUNNING",
-        "CUNNING",
-        "CANNING",
-        "BANNING",
-        "BANKING",
-        "BACKING",
-        "SACKING"
+        "CARES",
+        "FARES",
+        "FIRES",
+        "FINES",
+        "FINER",
+        "DINER"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "JAVA",
-      "target": "PASS",
+      "start": "FLOOR",
+      "target": "OWING",
       "solution": [
-        "JAVA",
-        "LAVA",
-        "LAMA",
-        "LAME",
-        "LANE",
-        "PANE",
-        "PANS",
-        "PASS"
+        "FLOOR",
+        "FLOOD",
+        "BLOOD",
+        "BLOND",
+        "BLIND",
+        "BLING",
+        "SLING",
+        "SWING",
+        "OWING"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "HANDS",
+      "target": "LATER",
+      "solution": [
+        "HANDS",
+        "LANDS",
+        "LANES",
+        "LINES",
+        "LINER",
+        "LITER",
+        "LATER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SCORES",
+      "target": "SLATED",
+      "solution": [
+        "SCORES",
+        "STORES",
+        "STARES",
+        "STATES",
+        "STATED",
+        "SLATED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BEARING",
+      "target": "PUTTING",
+      "solution": [
+        "BEARING",
+        "BEATING",
+        "BETTING",
+        "PETTING",
+        "PUTTING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SHOVING",
+      "target": "STATING",
+      "solution": [
+        "SHOVING",
+        "SHAVING",
+        "SHARING",
+        "STARING",
+        "STATING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PESTS",
+      "target": "PILED",
+      "solution": [
+        "PESTS",
+        "POSTS",
+        "POSES",
+        "POLES",
+        "PILES",
+        "PILED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CLOSE",
+      "target": "RHYME",
+      "solution": [
+        "CLOSE",
+        "CHOSE",
+        "THOSE",
+        "THESE",
+        "THEME",
+        "THYME",
+        "RHYME"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "POSED",
+      "target": "RACER",
+      "solution": [
+        "POSED",
+        "POSES",
+        "ROSES",
+        "RISES",
+        "RITES",
+        "RATES",
+        "RACES",
+        "RACER"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "AIDE",
-      "target": "CUES",
+      "start": "HEARD",
+      "target": "SCALP",
       "solution": [
-        "AIDE",
-        "RIDE",
-        "RITE",
-        "CITE",
-        "CUTE",
-        "CUTS",
-        "CUES"
+        "HEARD",
+        "HEARS",
+        "SEARS",
+        "SCARS",
+        "SCARE",
+        "SCALE",
+        "SCALP"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "GEEK",
-      "target": "MOOT",
+      "start": "GILLS",
+      "target": "VIPER",
       "solution": [
-        "GEEK",
-        "MEEK",
-        "MEET",
-        "MEAT",
-        "MOAT",
-        "MOOT"
+        "GILLS",
+        "PILLS",
+        "PILES",
+        "PIPES",
+        "PIPER",
+        "VIPER"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "BEAU",
-      "target": "SEED",
+      "start": "KICKS",
+      "target": "LIKES",
       "solution": [
-        "BEAU",
-        "BEAD",
-        "DEAD",
-        "DEED",
-        "SEED"
+        "KICKS",
+        "LICKS",
+        "LINKS",
+        "LINES",
+        "LIKES"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "PATS",
-      "target": "RICE",
+      "start": "CHAOS",
+      "target": "SKIPS",
       "solution": [
-        "PATS",
-        "RATS",
-        "RATE",
-        "RITE",
-        "RICE"
+        "CHAOS",
+        "CHAPS",
+        "CHIPS",
+        "SHIPS",
+        "SKIPS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BOOKS",
-      "target": "YELLS",
+      "start": "LINED",
+      "target": "TAKER",
       "solution": [
-        "BOOKS",
-        "BOOTS",
-        "BOLTS",
-        "BELTS",
-        "BELLS",
-        "YELLS"
+        "LINED",
+        "LIKED",
+        "LIKES",
+        "LAKES",
+        "TAKES",
+        "TAKER"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "GOON",
-      "target": "HACK",
+      "start": "DRAWN",
+      "target": "FLAPS",
       "solution": [
-        "GOON",
-        "BOON",
-        "BORN",
-        "BARN",
-        "BARK",
-        "BACK",
-        "HACK"
+        "DRAWN",
+        "DROWN",
+        "FROWN",
+        "FLOWN",
+        "FLOWS",
+        "FLAWS",
+        "FLAPS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "LAWS",
-      "target": "WEIR",
+      "start": "JEANS",
+      "target": "SPOUT",
       "solution": [
-        "LAWS",
-        "PAWS",
-        "PANS",
-        "PENS",
-        "PEAS",
-        "PEAR",
-        "WEAR",
-        "WEIR"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "ARES",
-      "target": "TONS",
-      "solution": [
-        "ARES",
-        "ARMS",
-        "AIMS",
-        "SIMS",
-        "SINS",
-        "TINS",
-        "TONS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "COIN",
-      "target": "WAND",
-      "solution": [
-        "COIN",
-        "CORN",
-        "WORN",
-        "WARN",
-        "WARD",
-        "WAND"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GIVE",
-      "target": "MULE",
-      "solution": [
-        "GIVE",
-        "FIVE",
-        "FILE",
-        "MILE",
-        "MULE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FOOT",
-      "target": "HOSE",
-      "solution": [
-        "FOOT",
-        "LOOT",
-        "LOST",
-        "HOST",
-        "HOSE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DASH",
-      "target": "GONE",
-      "solution": [
-        "DASH",
-        "BASH",
-        "BASE",
-        "BANE",
-        "BONE",
-        "GONE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DISS",
-      "target": "HOLD",
-      "solution": [
-        "DISS",
-        "HISS",
-        "HIPS",
-        "HOPS",
-        "HOPE",
-        "HOLE",
-        "HOLD"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FEEL",
-      "target": "ORCS",
-      "solution": [
-        "FEEL",
-        "FEES",
-        "BEES",
-        "BEDS",
-        "BIDS",
-        "AIDS",
-        "AIMS",
-        "ARMS",
-        "ARCS",
-        "ORCS"
+        "JEANS",
+        "BEANS",
+        "BEARS",
+        "SEARS",
+        "SCARS",
+        "SCARE",
+        "SPARE",
+        "SPORE",
+        "SPORT",
+        "SPOUT"
       ],
       "steps": 9,
       "difficulty": 5
     },
     {
-      "start": "TINY",
-      "target": "VISA",
+      "start": "KEEPS",
+      "target": "START",
       "solution": [
-        "TINY",
-        "TINS",
-        "PINS",
-        "PITS",
-        "PITA",
-        "VITA",
-        "VISA"
+        "KEEPS",
+        "PEEPS",
+        "PEERS",
+        "PEARS",
+        "SEARS",
+        "STARS",
+        "START"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "CARED",
-      "target": "HOSTS",
+      "start": "HANKS",
+      "target": "KINDA",
       "solution": [
-        "CARED",
-        "CARES",
-        "CASES",
-        "CASTS",
-        "COSTS",
-        "HOSTS"
+        "HANKS",
+        "BANKS",
+        "BANDS",
+        "BINDS",
+        "KINDS",
+        "KINDA"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "SHED",
-      "target": "VETS",
+      "start": "BARKER",
+      "target": "DANCER",
       "solution": [
-        "SHED",
-        "SEED",
-        "SEES",
-        "SETS",
-        "VETS"
+        "BARKER",
+        "BANKER",
+        "BANGER",
+        "DANGER",
+        "DANCER"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "OOPS",
-      "target": "SOLE",
+      "start": "CHORUS",
+      "target": "SHIRTS",
       "solution": [
-        "OOPS",
-        "HOPS",
-        "HOPE",
-        "HOLE",
-        "SOLE"
+        "CHORUS",
+        "CHORES",
+        "SHORES",
+        "SHORTS",
+        "SHIRTS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "ROCK",
-      "target": "SPAM",
+      "start": "SLEEK",
+      "target": "STEAK",
       "solution": [
-        "ROCK",
-        "SOCK",
-        "SOAK",
-        "SOAR",
-        "SPAR",
-        "SPAM"
+        "SLEEK",
+        "SLEEP",
+        "STEEP",
+        "STEEL",
+        "STEAL",
+        "STEAK"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "HATE",
-      "target": "VIAL",
+      "start": "NORTH",
+      "target": "POLLS",
       "solution": [
-        "HATE",
-        "HALE",
-        "HALL",
-        "HILL",
-        "DILL",
-        "DIAL",
-        "VIAL"
+        "NORTH",
+        "FORTH",
+        "FORTS",
+        "PORTS",
+        "PORES",
+        "POLES",
+        "POLLS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DRUGS",
-      "target": "GROSS",
+      "start": "SEEDS",
+      "target": "SONGS",
       "solution": [
-        "DRUGS",
-        "DRAGS",
-        "DRAWS",
-        "DRAWN",
-        "DROWN",
-        "GROWN",
-        "GROWS",
-        "GROSS"
+        "SEEDS",
+        "SENDS",
+        "BENDS",
+        "BINDS",
+        "KINDS",
+        "KINGS",
+        "SINGS",
+        "SONGS"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "ADDS",
-      "target": "TIFF",
+      "start": "COLTS",
+      "target": "DOCKS",
       "solution": [
-        "ADDS",
-        "AIDS",
-        "AIDE",
-        "RIDE",
-        "RIFE",
-        "RIFF",
-        "TIFF"
+        "COLTS",
+        "BOLTS",
+        "BOOTS",
+        "BOOKS",
+        "LOOKS",
+        "LOCKS",
+        "DOCKS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FLATS",
-      "target": "STALE",
+      "start": "BARBED",
+      "target": "BUTLER",
       "solution": [
-        "FLATS",
-        "FEATS",
-        "SEATS",
-        "STATS",
-        "STATE",
-        "STALE"
+        "BARBED",
+        "BARBER",
+        "BARTER",
+        "BATTER",
+        "BUTTER",
+        "BUTLER"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "BULLS",
-      "target": "MEALS",
+      "start": "PORES",
+      "target": "RANTS",
       "solution": [
-        "BULLS",
-        "BELLS",
-        "SELLS",
-        "SEALS",
-        "MEALS"
+        "PORES",
+        "PORTS",
+        "PARTS",
+        "PANTS",
+        "RANTS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "FEARS",
-      "target": "ROADS",
+      "start": "PICKS",
+      "target": "WAGES",
       "solution": [
-        "FEARS",
-        "BEARS",
-        "BEADS",
-        "READS",
-        "ROADS"
+        "PICKS",
+        "PACKS",
+        "PACES",
+        "PAGES",
+        "WAGES"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BARE",
-      "target": "DOGS",
+      "start": "BANNER",
+      "target": "PARKED",
       "solution": [
-        "BARE",
-        "BORE",
-        "BONE",
-        "DONE",
-        "DONS",
-        "DOGS"
+        "BANNER",
+        "BANKER",
+        "BACKER",
+        "PACKER",
+        "PACKED",
+        "PARKED"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "DIVES",
-      "target": "MOORS",
+      "start": "TASKS",
+      "target": "TURNS",
       "solution": [
-        "DIVES",
-        "DOVES",
-        "MOVES",
-        "MOLES",
-        "MOLDS",
-        "MOODS",
-        "MOORS"
+        "TASKS",
+        "MASKS",
+        "MARKS",
+        "BARKS",
+        "BARNS",
+        "BURNS",
+        "TURNS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "GATES",
-      "target": "TENTH",
+      "start": "BANGS",
+      "target": "MODEL",
       "solution": [
-        "GATES",
-        "RATES",
-        "RACES",
-        "RACKS",
-        "RANKS",
-        "RANTS",
-        "RENTS",
-        "TENTS",
-        "TENTH"
+        "BANGS",
+        "BANDS",
+        "BONDS",
+        "BONES",
+        "CONES",
+        "CODES",
+        "MODES",
+        "MODEL"
       ],
-      "steps": 8,
+      "steps": 7,
       "difficulty": 5
     },
     {
+      "start": "CHORE",
+      "target": "SPELL",
+      "solution": [
+        "CHORE",
+        "SHORE",
+        "SHARE",
+        "SHALE",
+        "SHALL",
+        "SHELL",
+        "SPELL"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FUNDS",
+      "target": "HIKES",
+      "solution": [
+        "FUNDS",
+        "FINDS",
+        "FINES",
+        "LINES",
+        "LIKES",
+        "HIKES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BELLS",
+      "target": "MINES",
+      "solution": [
+        "BELLS",
+        "BILLS",
+        "MILLS",
+        "MILES",
+        "MINES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FATTY",
+      "target": "PARKS",
+      "solution": [
+        "FATTY",
+        "PATTY",
+        "PARTY",
+        "PARTS",
+        "PARKS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HANKS",
+      "target": "PARRY",
+      "solution": [
+        "HANKS",
+        "HANDS",
+        "HANDY",
+        "HARDY",
+        "HARRY",
+        "PARRY"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PRONE",
+      "target": "TRUCE",
+      "solution": [
+        "PRONE",
+        "PROVE",
+        "GROVE",
+        "GRAVE",
+        "GRACE",
+        "TRACE",
+        "TRUCE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DARED",
+      "target": "SINKS",
+      "solution": [
+        "DARED",
+        "CARED",
+        "CARES",
+        "CANES",
+        "LANES",
+        "LINES",
+        "LINKS",
+        "SINKS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "COCKY",
+      "target": "PACED",
+      "solution": [
+        "COCKY",
+        "ROCKY",
+        "ROCKS",
+        "RACKS",
+        "PACKS",
+        "PACES",
+        "PACED"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BOUTS",
+      "target": "TOOLS",
+      "solution": [
+        "BOUTS",
+        "BOOTS",
+        "BOOKS",
+        "COOKS",
+        "COOLS",
+        "TOOLS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MINER",
+      "target": "MOLDS",
+      "solution": [
+        "MINER",
+        "MINES",
+        "MILES",
+        "MOLES",
+        "MOLDS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BAKED",
+      "target": "MALES",
+      "solution": [
+        "BAKED",
+        "FAKED",
+        "FAKES",
+        "MAKES",
+        "MALES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FAIRS",
+      "target": "FINES",
+      "solution": [
+        "FAIRS",
+        "FAILS",
+        "FALLS",
+        "FILLS",
+        "FILES",
+        "FINES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DANDY",
+      "target": "WINGS",
+      "solution": [
+        "DANDY",
+        "HANDY",
+        "HANDS",
+        "BANDS",
+        "BINDS",
+        "WINDS",
+        "WINGS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SCANT",
+      "target": "STOOD",
+      "solution": [
+        "SCANT",
+        "SCANS",
+        "SCAMS",
+        "SLAMS",
+        "SLUMS",
+        "SLUMP",
+        "STUMP",
+        "STOMP",
+        "STOOP",
+        "STOOD"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "HANKS",
+      "target": "MILLS",
+      "solution": [
+        "HANKS",
+        "TANKS",
+        "TALKS",
+        "WALKS",
+        "WALLS",
+        "MALLS",
+        "MILLS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BALLS",
+      "target": "VINES",
+      "solution": [
+        "BALLS",
+        "FALLS",
+        "FILLS",
+        "FILES",
+        "FINES",
+        "VINES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DARED",
+      "target": "MINED",
+      "solution": [
+        "DARED",
+        "FARED",
+        "FIRED",
+        "FINED",
+        "MINED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FILES",
+      "target": "TIMID",
+      "solution": [
+        "FILES",
+        "TILES",
+        "TIMES",
+        "TIMED",
+        "TIMID"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BUCKS",
+      "target": "COCKY",
+      "solution": [
+        "BUCKS",
+        "DUCKS",
+        "DOCKS",
+        "ROCKS",
+        "ROCKY",
+        "COCKY"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "ENTER",
+      "target": "NAMES",
+      "solution": [
+        "ENTER",
+        "EATER",
+        "HATER",
+        "HATES",
+        "GATES",
+        "GAMES",
+        "NAMES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
       "start": "QUOTA",
-      "target": "SPICY",
+      "target": "STYLE",
       "solution": [
         "QUOTA",
         "QUOTE",
         "QUITE",
         "SUITE",
         "SPITE",
-        "SPICE",
-        "SPICY"
+        "SPIKE",
+        "SPOKE",
+        "STOKE",
+        "STOLE",
+        "STYLE"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "DUNES",
+      "target": "SOLES",
+      "solution": [
+        "DUNES",
+        "TUNES",
+        "TONES",
+        "CONES",
+        "CORES",
+        "SORES",
+        "SOLES"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FACT",
-      "target": "PONY",
+      "start": "TAPES",
+      "target": "TUBES",
       "solution": [
-        "FACT",
-        "PACT",
-        "PANT",
-        "PANG",
-        "PONG",
-        "PONY"
+        "TAPES",
+        "CAPES",
+        "CARES",
+        "CURES",
+        "CUBES",
+        "TUBES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "EAST",
-      "target": "SOOT",
+      "start": "LEAPS",
+      "target": "MOONS",
       "solution": [
-        "EAST",
-        "LAST",
-        "LOST",
-        "LOOT",
-        "SOOT"
+        "LEAPS",
+        "LEANS",
+        "MEANS",
+        "MOANS",
+        "MOONS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "PUTT",
-      "target": "WEST",
+      "start": "SNORING",
+      "target": "SPACING",
       "solution": [
-        "PUTT",
-        "BUTT",
-        "BUST",
-        "BEST",
-        "WEST"
+        "SNORING",
+        "SCORING",
+        "SCARING",
+        "SPARING",
+        "SPACING"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MALLS",
-      "target": "WIRES",
+      "start": "FLANK",
+      "target": "GRAVE",
       "solution": [
-        "MALLS",
+        "FLANK",
+        "FRANK",
+        "CRANK",
+        "CRANE",
+        "CRAVE",
+        "GRAVE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SPOUT",
+      "target": "STATS",
+      "solution": [
+        "SPOUT",
+        "SPORT",
+        "SPORE",
+        "STORE",
+        "STARE",
+        "STATE",
+        "STATS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LATEX",
+      "target": "LOCUS",
+      "solution": [
+        "LATEX",
+        "LATER",
+        "LITER",
+        "LINER",
+        "LINES",
+        "LINKS",
+        "LICKS",
+        "LOCKS",
+        "LOCUS"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "PIPER",
+      "target": "TONES",
+      "solution": [
+        "PIPER",
+        "PIPES",
+        "POPES",
+        "PORES",
+        "CORES",
+        "CONES",
+        "TONES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CROCK",
+      "target": "SHACK",
+      "solution": [
+        "CROCK",
+        "CLOCK",
+        "BLOCK",
+        "BLACK",
+        "SLACK",
+        "SHACK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BOGUS",
+      "target": "FOXES",
+      "solution": [
+        "BOGUS",
+        "BONUS",
+        "BONES",
+        "BOXES",
+        "FOXES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GIVER",
+      "target": "LAKES",
+      "solution": [
+        "GIVER",
+        "LIVER",
+        "LIVES",
+        "LIKES",
+        "LAKES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GEARS",
+      "target": "PRAYS",
+      "solution": [
+        "GEARS",
+        "TEARS",
+        "TEAMS",
+        "TRAMS",
+        "TRAYS",
+        "PRAYS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CODES",
+      "target": "YANKS",
+      "solution": [
+        "CODES",
+        "CONES",
+        "BONES",
+        "BONDS",
+        "BANDS",
+        "BANKS",
+        "YANKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CORPS",
+      "target": "PAYER",
+      "solution": [
+        "CORPS",
+        "CORES",
+        "PORES",
+        "POPES",
+        "PIPES",
+        "PIPER",
+        "PAPER",
+        "PAYER"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "LOCUS",
+      "target": "MASKS",
+      "solution": [
+        "LOCUS",
+        "LOCKS",
+        "LACKS",
+        "BACKS",
+        "BARKS",
+        "MARKS",
+        "MASKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BELLS",
+      "target": "ROSES",
+      "solution": [
+        "BELLS",
+        "TELLS",
+        "TOLLS",
+        "ROLLS",
+        "ROLES",
+        "ROSES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BILLY",
+      "target": "FAILS",
+      "solution": [
+        "BILLY",
+        "FILLY",
+        "FILLS",
         "FALLS",
+        "FAILS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BOOMS",
+      "target": "FOOLS",
+      "solution": [
+        "BOOMS",
+        "BOOKS",
+        "COOKS",
+        "COOLS",
+        "FOOLS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "STONE",
+      "target": "STUCK",
+      "solution": [
+        "STONE",
+        "STOLE",
+        "STALE",
+        "STALK",
+        "STACK",
+        "STUCK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GULLY",
+      "target": "WIVES",
+      "solution": [
+        "GULLY",
+        "FULLY",
+        "FILLY",
         "FILLS",
         "FILES",
-        "FIRES",
+        "FIVES",
+        "WIVES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HOTEL",
+      "target": "RIVER",
+      "solution": [
+        "HOTEL",
+        "MOTEL",
+        "MODEL",
+        "MODES",
+        "MOVES",
+        "MOVER",
+        "ROVER",
+        "RIVER"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "CURED",
+      "target": "TOLLS",
+      "solution": [
+        "CURED",
+        "CURES",
+        "CORES",
+        "PORES",
+        "POLES",
+        "POLLS",
+        "TOLLS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BARTER",
+      "target": "PINNED",
+      "solution": [
+        "BARTER",
+        "BANTER",
+        "BANNER",
+        "BANNED",
+        "PANNED",
+        "PINNED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BACKS",
+      "target": "DESKS",
+      "solution": [
+        "BACKS",
+        "BUCKS",
+        "DUCKS",
+        "DECKS",
+        "DESKS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DATES",
+      "target": "FORMS",
+      "solution": [
+        "DATES",
+        "FATES",
+        "FARES",
+        "FARMS",
+        "FORMS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BONDED",
+      "target": "LOCKED",
+      "solution": [
+        "BONDED",
+        "BANDED",
+        "BANKED",
+        "BACKED",
+        "LACKED",
+        "LOCKED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CONES",
+      "target": "WALLS",
+      "solution": [
+        "CONES",
+        "CANES",
+        "CAKES",
+        "MAKES",
+        "MALES",
+        "MALLS",
+        "WALLS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "KITTEN",
+      "target": "MANNED",
+      "solution": [
+        "KITTEN",
+        "BITTEN",
+        "BITTER",
+        "BATTER",
+        "BANTER",
+        "BANNER",
+        "MANNER",
+        "MANNED"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "LORDS",
+      "target": "MEATY",
+      "solution": [
+        "LORDS",
+        "LOADS",
+        "LEADS",
+        "BEADS",
+        "BEATS",
+        "MEATS",
+        "MEATY"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CONES",
+      "target": "GAMER",
+      "solution": [
+        "CONES",
+        "CANES",
+        "CASES",
+        "GASES",
+        "GAMES",
+        "GAMER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HATES",
+      "target": "HOLES",
+      "solution": [
+        "HATES",
+        "MATES",
+        "MALES",
+        "MOLES",
+        "HOLES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CASTE",
+      "target": "VOLTS",
+      "solution": [
+        "CASTE",
+        "CASTS",
+        "COSTS",
+        "COLTS",
+        "VOLTS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CAFES",
+      "target": "PIPER",
+      "solution": [
+        "CAFES",
+        "CAPES",
+        "TAPES",
+        "TAPER",
+        "PAPER",
+        "PIPER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BULLS",
+      "target": "CARES",
+      "solution": [
+        "BULLS",
+        "PULLS",
+        "POLLS",
+        "POLES",
+        "PORES",
+        "CORES",
+        "CARES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BOOMS",
+      "target": "HIKES",
+      "solution": [
+        "BOOMS",
+        "LOOMS",
+        "LOOKS",
+        "LOCKS",
+        "LACKS",
+        "LACES",
+        "LAKES",
+        "LIKES",
+        "HIKES"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "DEALS",
+      "target": "SWORE",
+      "solution": [
+        "DEALS",
+        "SEALS",
+        "SEARS",
+        "SCARS",
+        "SCARE",
+        "SCORE",
+        "SWORE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MILLS",
+      "target": "WIPED",
+      "solution": [
+        "MILLS",
+        "PILLS",
+        "PILES",
+        "PIPES",
+        "WIPES",
+        "WIPED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HADES",
+      "target": "WINES",
+      "solution": [
+        "HADES",
+        "HIDES",
+        "HIRES",
+        "WIRES",
+        "WINES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BRAVES",
+      "target": "TRADER",
+      "solution": [
+        "BRAVES",
+        "GRAVES",
+        "GRADES",
+        "TRADES",
+        "TRADER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SANDY",
+      "target": "VINES",
+      "solution": [
+        "SANDY",
+        "SANDS",
+        "LANDS",
+        "LANES",
+        "LINES",
+        "VINES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BANKER",
+      "target": "LEADER",
+      "solution": [
+        "BANKER",
+        "TANKER",
+        "TINKER",
+        "TINDER",
+        "TENDER",
+        "LENDER",
+        "LEADER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BROWS",
+      "target": "SPADE",
+      "solution": [
+        "BROWS",
+        "BLOWS",
+        "SLOWS",
+        "SLOTS",
+        "SPOTS",
+        "SPITS",
+        "SPITE",
+        "SPICE",
+        "SPACE",
+        "SPADE"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "CEASE",
+      "target": "COACH",
+      "solution": [
+        "CEASE",
+        "LEASE",
+        "LEASH",
+        "LEACH",
+        "REACH",
+        "ROACH",
+        "COACH"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BENDS",
+      "target": "PORES",
+      "solution": [
+        "BENDS",
+        "BONDS",
+        "BONES",
+        "CONES",
+        "CORES",
+        "PORES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BITTEN",
+      "target": "FILLER",
+      "solution": [
+        "BITTEN",
+        "BITTER",
+        "FITTER",
+        "FILTER",
+        "FILLER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CAKES",
+      "target": "DATED",
+      "solution": [
+        "CAKES",
+        "FAKES",
+        "FATES",
+        "DATES",
+        "DATED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CARRY",
+      "target": "FACTS",
+      "solution": [
+        "CARRY",
+        "PARRY",
+        "PARTY",
+        "PARTS",
+        "FARTS",
+        "FACTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BOOKS",
+      "target": "CALLS",
+      "solution": [
+        "BOOKS",
+        "BOOTS",
+        "BOLTS",
+        "BELTS",
+        "BELLS",
+        "CELLS",
+        "CALLS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BLOWS",
+      "target": "CREEP",
+      "solution": [
+        "BLOWS",
+        "FLOWS",
+        "FLOPS",
+        "FLIPS",
+        "FLIES",
+        "FRIES",
+        "CRIES",
+        "CRIED",
+        "CREED",
+        "CREEP"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "GAMES",
+      "target": "LORDS",
+      "solution": [
+        "GAMES",
+        "GASES",
+        "CASES",
+        "CARES",
+        "CORES",
+        "CORDS",
+        "LORDS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GENUS",
+      "target": "MOLES",
+      "solution": [
+        "GENUS",
+        "MENUS",
+        "MINUS",
+        "MINES",
+        "MILES",
+        "MOLES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PACKS",
+      "target": "PARRY",
+      "solution": [
+        "PACKS",
+        "PARKS",
+        "PARTS",
+        "PARTY",
+        "PARRY"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "JERKS",
+      "target": "PACES",
+      "solution": [
+        "JERKS",
+        "PERKS",
+        "PARKS",
+        "PACKS",
+        "PACES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CLICK",
+      "target": "TRUCE",
+      "solution": [
+        "CLICK",
+        "CHICK",
+        "THICK",
+        "TRICK",
+        "TRUCK",
+        "TRUCE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HASTY",
+      "target": "PARTY",
+      "solution": [
+        "HASTY",
+        "HASTE",
+        "CASTE",
+        "CASTS",
+        "CARTS",
+        "PARTS",
+        "PARTY"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FURRY",
+      "target": "LANES",
+      "solution": [
+        "FURRY",
+        "CURRY",
+        "CURLY",
+        "CURLS",
+        "CURES",
+        "CARES",
+        "CANES",
+        "LANES"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "FUSES",
+      "target": "HOMER",
+      "solution": [
+        "FUSES",
+        "MUSES",
+        "MULES",
+        "MOLES",
+        "HOLES",
+        "HOMES",
+        "HOMER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SHONE",
+      "target": "SMALL",
+      "solution": [
+        "SHONE",
+        "STONE",
+        "STOLE",
+        "STALE",
+        "STALL",
+        "SMALL"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BACKED",
+      "target": "DANGER",
+      "solution": [
+        "BACKED",
+        "BANKED",
+        "BANGED",
+        "BANGER",
+        "DANGER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PACED",
+      "target": "WAKES",
+      "solution": [
+        "PACED",
+        "FACED",
+        "FAKED",
+        "FAKES",
+        "WAKES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LAKHS",
+      "target": "MOVES",
+      "solution": [
+        "LAKHS",
+        "LAKES",
+        "MAKES",
+        "MALES",
+        "MOLES",
+        "MOVES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FINER",
+      "target": "HAILS",
+      "solution": [
+        "FINER",
+        "FINES",
+        "FILES",
+        "FILLS",
+        "HILLS",
+        "HALLS",
+        "HAILS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CRAMP",
+      "target": "SLATE",
+      "solution": [
+        "CRAMP",
+        "CLAMP",
+        "CLAMS",
+        "CLANS",
+        "PLANS",
+        "PLANE",
+        "PLATE",
+        "SLATE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BOLTS",
+      "target": "MIXES",
+      "solution": [
+        "BOLTS",
+        "BELTS",
+        "BELLS",
+        "BILLS",
+        "MILLS",
+        "MILES",
+        "MIXES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GIRLS",
+      "target": "MINTS",
+      "solution": [
+        "GIRLS",
+        "GILLS",
+        "MILLS",
+        "MILES",
+        "MINES",
+        "MINTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CARTS",
+      "target": "DATED",
+      "solution": [
+        "CARTS",
+        "DARTS",
+        "DARES",
+        "DATES",
+        "DATED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SPORE",
+      "target": "WHINE",
+      "solution": [
+        "SPORE",
+        "SHORE",
+        "SHIRE",
+        "SHINE",
+        "WHINE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PHONE",
+      "target": "THICK",
+      "solution": [
+        "PHONE",
+        "SHONE",
+        "SHINE",
+        "THINE",
+        "THINK",
+        "THICK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LIKED",
+      "target": "SENDS",
+      "solution": [
+        "LIKED",
+        "LINED",
+        "LINES",
+        "LANES",
+        "LANDS",
+        "SANDS",
+        "SENDS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HURRY",
+      "target": "MODEL",
+      "solution": [
+        "HURRY",
+        "CURRY",
+        "CURLY",
+        "CURLS",
+        "CURES",
+        "CORES",
+        "CODES",
+        "MODES",
+        "MODEL"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "PITTING",
+      "target": "SCARING",
+      "solution": [
+        "PITTING",
+        "SITTING",
+        "SETTING",
+        "SEATING",
+        "STATING",
+        "STARING",
+        "SCARING"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BANGS",
+      "target": "WIRES",
+      "solution": [
+        "BANGS",
+        "BANDS",
+        "BINDS",
+        "WINDS",
+        "WINES",
         "WIRES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "LIVE",
-      "target": "PAIN",
+      "start": "NEVER",
+      "target": "WAVES",
       "solution": [
-        "LIVE",
-        "LINE",
-        "LANE",
-        "LAND",
-        "LAID",
-        "PAID",
-        "PAIN"
+        "NEVER",
+        "SEVER",
+        "SAVER",
+        "SAVES",
+        "WAVES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FEELS",
+      "target": "READY",
+      "solution": [
+        "FEELS",
+        "REELS",
+        "REEDS",
+        "READS",
+        "READY"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BEAVER",
+      "target": "HOTTER",
+      "solution": [
+        "BEAVER",
+        "BEATER",
+        "BETTER",
+        "BITTER",
+        "HITTER",
+        "HOTTER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "COLTS",
+      "target": "FAKED",
+      "solution": [
+        "COLTS",
+        "COSTS",
+        "CASTS",
+        "CASES",
+        "CAKES",
+        "FAKES",
+        "FAKED"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SHARD",
+      "target": "SPEED",
+      "solution": [
+        "SHARD",
+        "SHARE",
+        "SPARE",
+        "SPIRE",
+        "SPINE",
+        "SPINS",
+        "SPIES",
+        "SPIED",
+        "SPEED"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MANOR",
+      "target": "RIDES",
+      "solution": [
+        "MANOR",
+        "MINOR",
+        "MINER",
+        "MINES",
+        "MITES",
+        "RITES",
+        "RIDES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CHILI",
+      "target": "THOSE",
+      "solution": [
+        "CHILI",
+        "CHILE",
+        "WHILE",
+        "WHOLE",
+        "WHOSE",
+        "THOSE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BEADS",
+      "target": "WINDY",
+      "solution": [
+        "BEADS",
+        "BENDS",
+        "BINDS",
+        "WINDS",
+        "WINDY"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DOVES",
+      "target": "HIRED",
+      "solution": [
+        "DOVES",
+        "DIVES",
+        "HIVES",
+        "HIRES",
+        "HIRED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CLAMP",
+      "target": "STARS",
+      "solution": [
+        "CLAMP",
+        "CLAMS",
+        "SLAMS",
+        "SCAMS",
+        "SCARS",
+        "STARS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BULBS",
+      "target": "HEIRS",
+      "solution": [
+        "BULBS",
+        "BULLS",
+        "BALLS",
+        "HALLS",
+        "HAILS",
+        "HAIRS",
+        "HEIRS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CANES",
+      "target": "PEDAL",
+      "solution": [
+        "CANES",
+        "CONES",
+        "CODES",
+        "MODES",
+        "MODEL",
+        "MODAL",
+        "MEDAL",
+        "PEDAL"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "FARES",
+      "target": "LOWER",
+      "solution": [
+        "FARES",
+        "FIRES",
+        "FINES",
+        "LINES",
+        "LINER",
+        "LONER",
+        "LOWER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SEALED",
+      "target": "SHADES",
+      "solution": [
+        "SEALED",
+        "SCALED",
+        "SCARED",
+        "SHARED",
+        "SHADED",
+        "SHADES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BARKING",
+      "target": "CUNNING",
+      "solution": [
+        "BARKING",
+        "BANKING",
+        "BANNING",
+        "CANNING",
+        "CUNNING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PICKY",
+      "target": "SINKS",
+      "solution": [
+        "PICKY",
+        "PICKS",
+        "KICKS",
+        "KINKS",
+        "SINKS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MINED",
+      "target": "SIDED",
+      "solution": [
+        "MINED",
+        "FINED",
+        "FIRED",
+        "AIRED",
+        "AIDED",
+        "SIDED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PEEPS",
+      "target": "SMART",
+      "solution": [
+        "PEEPS",
+        "PEERS",
+        "PEARS",
+        "SEARS",
+        "STARS",
+        "START",
+        "SMART"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MADLY",
+      "target": "SAVED",
+      "solution": [
+        "MADLY",
+        "SADLY",
+        "SALLY",
+        "SALTY",
+        "SALTS",
+        "SALES",
+        "SAVES",
+        "SAVED"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "STARK",
+      "target": "SWUNG",
+      "solution": [
+        "STARK",
+        "STACK",
+        "STICK",
+        "STINK",
+        "STING",
+        "SWING",
+        "SWUNG"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
       "start": "CAFES",
-      "target": "FOLLY",
+      "target": "SENDS",
       "solution": [
         "CAFES",
-        "CARES",
-        "FARES",
-        "FIRES",
-        "FILES",
-        "FILLS",
-        "FILLY",
-        "FOLLY"
+        "CANES",
+        "LANES",
+        "LANDS",
+        "SANDS",
+        "SENDS"
       ],
-      "steps": 7,
-      "difficulty": 5
+      "steps": 5,
+      "difficulty": 3
     },
     {
-      "start": "BENT",
-      "target": "TWIN",
+      "start": "CARED",
+      "target": "POPES",
       "solution": [
-        "BENT",
-        "BEET",
-        "BEEN",
-        "TEEN",
-        "THEN",
-        "THIN",
-        "TWIN"
+        "CARED",
+        "CARES",
+        "CORES",
+        "PORES",
+        "POPES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "JOKED",
+      "target": "POPES",
+      "solution": [
+        "JOKED",
+        "POKED",
+        "POSED",
+        "POSES",
+        "POPES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FECES",
+      "target": "MIXES",
+      "solution": [
+        "FECES",
+        "FACES",
+        "FARES",
+        "FIRES",
+        "FIXES",
+        "MIXES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SLACK",
+      "target": "SPIES",
+      "solution": [
+        "SLACK",
+        "SHACK",
+        "SHANK",
+        "SPANK",
+        "SPANS",
+        "SPINS",
+        "SPIES"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "COST",
-      "target": "SINK",
+      "start": "FOULS",
+      "target": "VOTER",
       "solution": [
-        "COST",
-        "MOST",
-        "MIST",
-        "MINT",
-        "MINK",
-        "SINK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CONE",
-      "target": "NICK",
-      "solution": [
-        "CONE",
-        "NONE",
-        "NINE",
-        "NICE",
-        "NICK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BITE",
-      "target": "LAMA",
-      "solution": [
-        "BITE",
-        "LITE",
-        "LATE",
-        "LAME",
-        "LAMA"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "OILED",
-      "target": "TOLLS",
-      "solution": [
-        "OILED",
-        "PILED",
-        "PILES",
-        "POLES",
+        "FOULS",
+        "FOOLS",
+        "POOLS",
         "POLLS",
-        "TOLLS"
+        "POLES",
+        "POSES",
+        "NOSES",
+        "NOTES",
+        "VOTES",
+        "VOTER"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "HEALS",
+      "target": "SLOWS",
+      "solution": [
+        "HEALS",
+        "HEATS",
+        "FEATS",
+        "FLATS",
+        "FLAWS",
+        "FLOWS",
+        "SLOWS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LOADED",
+      "target": "TEAMED",
+      "solution": [
+        "LOADED",
+        "LOANED",
+        "LEANED",
+        "LEASED",
+        "TEASED",
+        "TEAMED"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "SUMS",
-      "target": "WELL",
+      "start": "COLTS",
+      "target": "MEETS",
       "solution": [
-        "SUMS",
-        "SUES",
-        "DUES",
-        "DUEL",
-        "DULL",
-        "DELL",
-        "WELL"
+        "COLTS",
+        "BOLTS",
+        "BELTS",
+        "MELTS",
+        "MEETS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "TILES",
+      "target": "WAVES",
+      "solution": [
+        "TILES",
+        "FILES",
+        "FIVES",
+        "WIVES",
+        "WAVES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BEADED",
+      "target": "STAYED",
+      "solution": [
+        "BEADED",
+        "HEADED",
+        "HEATED",
+        "SEATED",
+        "STATED",
+        "STAYED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LEADS",
+      "target": "TALKS",
+      "solution": [
+        "LEADS",
+        "BEADS",
+        "BENDS",
+        "BANDS",
+        "BANKS",
+        "TANKS",
+        "TALKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "TASKS",
+      "target": "VOLTS",
+      "solution": [
+        "TASKS",
+        "TALKS",
+        "WALKS",
+        "WALLS",
+        "BALLS",
+        "BELLS",
+        "BELTS",
+        "BOLTS",
+        "VOLTS"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "BAKED",
+      "target": "SORTS",
+      "solution": [
+        "BAKED",
+        "FAKED",
+        "FARED",
+        "FARES",
+        "FARTS",
+        "FORTS",
+        "SORTS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HEATH",
+      "target": "LANDS",
+      "solution": [
+        "HEATH",
+        "HEATS",
+        "HEADS",
+        "LEADS",
+        "LENDS",
+        "LANDS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FIXER",
+      "target": "TIMED",
+      "solution": [
+        "FIXER",
+        "FIXED",
+        "FILED",
+        "TILED",
+        "TIMED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DROPS",
+      "target": "SHOTS",
+      "solution": [
+        "DROPS",
+        "CROPS",
+        "CHOPS",
+        "SHOPS",
+        "SHOTS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FATED",
+      "target": "WATTS",
+      "solution": [
+        "FATED",
+        "FARED",
+        "FARES",
+        "WARES",
+        "WARTS",
+        "WATTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FACED",
+      "target": "PEAKS",
+      "solution": [
+        "FACED",
+        "PACED",
+        "PACES",
+        "PACKS",
+        "PARKS",
+        "PERKS",
+        "PEAKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BEATS",
+      "target": "WARES",
+      "solution": [
+        "BEATS",
+        "BOATS",
+        "COATS",
+        "COSTS",
+        "CASTS",
+        "CARTS",
+        "WARTS",
+        "WARES"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "MODAL",
+      "target": "ROGER",
+      "solution": [
+        "MODAL",
+        "MODEL",
+        "MODES",
+        "MOVES",
+        "MOVER",
+        "ROVER",
+        "ROGER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BIKING",
+      "target": "CURING",
+      "solution": [
+        "BIKING",
+        "BAKING",
+        "BASING",
+        "CASING",
+        "CARING",
+        "CURING"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BANDS",
+      "target": "TALES",
+      "solution": [
+        "BANDS",
+        "BANKS",
+        "TANKS",
+        "TALKS",
+        "TALES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MEETS",
+      "target": "STATE",
+      "solution": [
+        "MEETS",
+        "MEATS",
+        "SEATS",
+        "STATS",
+        "STATE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MINDS",
+      "target": "MOVER",
+      "solution": [
+        "MINDS",
+        "MINES",
+        "MILES",
+        "MOLES",
+        "MOVES",
+        "MOVER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "ROLLS",
+      "target": "WARES",
+      "solution": [
+        "ROLLS",
+        "POLLS",
+        "POLES",
+        "PORES",
+        "CORES",
+        "CARES",
+        "WARES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CLAWS",
+      "target": "FANGS",
+      "solution": [
+        "CLAWS",
+        "FLAWS",
+        "FLATS",
+        "FEATS",
+        "BEATS",
+        "BEADS",
+        "BENDS",
+        "BANDS",
+        "BANGS",
+        "FANGS"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "BARNS",
+      "target": "NORTH",
+      "solution": [
+        "BARNS",
+        "WARNS",
+        "WARTS",
+        "FARTS",
+        "FORTS",
+        "FORTH",
+        "NORTH"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DUCTS",
+      "target": "RACES",
+      "solution": [
+        "DUCTS",
+        "DUCKS",
+        "BUCKS",
+        "BACKS",
+        "RACKS",
+        "RACES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BOMBS",
+      "target": "CURES",
+      "solution": [
+        "BOMBS",
+        "COMBS",
+        "COMES",
+        "CORES",
+        "CURES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BOGUS",
+      "target": "TENDS",
+      "solution": [
+        "BOGUS",
+        "BONUS",
+        "BONDS",
+        "BENDS",
+        "TENDS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MONKS",
+      "target": "PARKS",
+      "solution": [
+        "MONKS",
+        "MOCKS",
+        "LOCKS",
+        "LACKS",
+        "PACKS",
+        "PARKS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "JACKS",
+      "target": "MIXES",
+      "solution": [
+        "JACKS",
+        "LACKS",
+        "LICKS",
+        "LINKS",
+        "LINES",
+        "MINES",
+        "MIXES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LITER",
+      "target": "ROADS",
+      "solution": [
+        "LITER",
+        "LINER",
+        "LINES",
+        "LANES",
+        "LANDS",
+        "LENDS",
+        "LEADS",
+        "READS",
+        "ROADS"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "CASES",
+      "target": "NAVAL",
+      "solution": [
+        "CASES",
+        "BASES",
+        "BASIS",
+        "BASIL",
+        "BASAL",
+        "NASAL",
+        "NAVAL"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BIRDS",
+      "target": "DEANS",
+      "solution": [
+        "BIRDS",
+        "BINDS",
+        "BENDS",
+        "BEADS",
+        "BEANS",
+        "DEANS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SEALING",
+      "target": "VENTING",
+      "solution": [
+        "SEALING",
+        "SEATING",
+        "SETTING",
+        "VETTING",
+        "VENTING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PINES",
+      "target": "WARNS",
+      "solution": [
+        "PINES",
+        "WINES",
+        "WIRES",
+        "WARES",
+        "WARNS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "COLTS",
+      "target": "LEANS",
+      "solution": [
+        "COLTS",
+        "BOLTS",
+        "BELTS",
+        "BEATS",
+        "BEANS",
+        "LEANS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DATED",
+      "target": "YANKS",
+      "solution": [
+        "DATED",
+        "RATED",
+        "RACED",
+        "RACES",
+        "RACKS",
+        "RANKS",
+        "YANKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BLUSH",
+      "target": "BRINK",
+      "solution": [
+        "BLUSH",
+        "FLUSH",
+        "FLASH",
+        "FLASK",
+        "FLANK",
+        "BLANK",
+        "BLINK",
+        "BRINK"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "PARKED",
+      "target": "WRITER",
+      "solution": [
+        "PARKED",
+        "PARTED",
+        "PASTED",
+        "WASTED",
+        "WAITED",
+        "WAITER",
+        "WRITER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BRAND",
+      "target": "DROWN",
+      "solution": [
+        "BRAND",
+        "BRAID",
+        "BRAIN",
+        "DRAIN",
+        "DRAWN",
+        "DROWN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "STICK",
+      "target": "STOLE",
+      "solution": [
+        "STICK",
+        "STACK",
+        "STALK",
+        "STALE",
+        "STOLE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BANKED",
+      "target": "BARBED",
+      "solution": [
+        "BANKED",
+        "BANKER",
+        "BARKER",
+        "BARBER",
+        "BARBED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BANKING",
+      "target": "LOOSING",
+      "solution": [
+        "BANKING",
+        "BACKING",
+        "LACKING",
+        "LOCKING",
+        "LOOKING",
+        "LOOSING"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "QUITS",
+      "target": "SLICK",
+      "solution": [
+        "QUITS",
+        "SUITS",
+        "SPITS",
+        "SPITE",
+        "SPICE",
+        "SLICE",
+        "SLICK"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CIDER",
+      "target": "SOLOS",
+      "solution": [
+        "CIDER",
+        "RIDER",
+        "RIDES",
+        "RISES",
+        "ROSES",
+        "ROLES",
+        "SOLES",
+        "SOLOS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BYTES",
+      "target": "LANDS",
+      "solution": [
+        "BYTES",
+        "BITES",
+        "MITES",
+        "MINES",
+        "LINES",
+        "LANES",
+        "LANDS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BOOTS",
+      "target": "LOANS",
+      "solution": [
+        "BOOTS",
+        "BOATS",
+        "BEATS",
+        "BEANS",
+        "LEANS",
+        "LOANS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MALLS",
+      "target": "TELLY",
+      "solution": [
+        "MALLS",
+        "BALLS",
+        "BELLS",
+        "TELLS",
+        "TELLY"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SNORING",
+      "target": "SWAYING",
+      "solution": [
+        "SNORING",
+        "STORING",
+        "STARING",
+        "STAYING",
+        "SWAYING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DAZED",
+      "target": "TAKES",
+      "solution": [
+        "DAZED",
+        "DARED",
+        "CARED",
+        "CARES",
+        "CAKES",
+        "TAKES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "TIMER",
+      "target": "WIDEN",
+      "solution": [
+        "TIMER",
+        "TIMES",
+        "TIDES",
+        "RIDES",
+        "RIDER",
+        "WIDER",
+        "WIDEN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DEALS",
+      "target": "FADES",
+      "solution": [
+        "DEALS",
+        "HEALS",
+        "HEADS",
+        "LEADS",
+        "LENDS",
+        "LANDS",
+        "LANES",
+        "LACES",
+        "FACES",
+        "FADES"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "BONDS",
+      "target": "HURTS",
+      "solution": [
+        "BONDS",
+        "BINDS",
+        "MINDS",
+        "MINTS",
+        "HINTS",
+        "HUNTS",
+        "HURTS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FACET",
+      "target": "PARTY",
+      "solution": [
+        "FACET",
+        "FACES",
+        "FARES",
+        "FARTS",
+        "PARTS",
+        "PARTY"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SHAKE",
+      "target": "STONY",
+      "solution": [
+        "SHAKE",
+        "STAKE",
+        "STOKE",
+        "STONE",
+        "STONY"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LAKES",
+      "target": "MODES",
+      "solution": [
+        "LAKES",
+        "MAKES",
+        "MALES",
+        "MOLES",
+        "MODES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "REBEL",
+      "target": "ROVER",
+      "solution": [
+        "REBEL",
+        "REVEL",
+        "LEVEL",
+        "LEVER",
+        "LOVER",
+        "ROVER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BROOK",
+      "target": "SLACK",
+      "solution": [
+        "BROOK",
+        "CROOK",
+        "CROCK",
+        "CLOCK",
+        "BLOCK",
+        "BLACK",
+        "SLACK"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FACTS",
+      "target": "KEEPS",
+      "solution": [
+        "FACTS",
+        "FARTS",
+        "PARTS",
+        "PARKS",
+        "PERKS",
+        "PEAKS",
+        "PEARS",
+        "PEERS",
+        "PEEPS",
+        "KEEPS"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "WALKER",
+      "target": "WASHED",
+      "solution": [
+        "WALKER",
+        "WALKED",
+        "TALKED",
+        "TASKED",
+        "MASKED",
+        "MASHED",
+        "WASHED"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FLICK",
+      "target": "THANK",
+      "solution": [
+        "FLICK",
+        "CLICK",
+        "CHICK",
+        "THICK",
+        "THINK",
+        "THANK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MAKER",
+      "target": "MILLS",
+      "solution": [
+        "MAKER",
+        "MAKES",
+        "MALES",
+        "MILES",
+        "MILLS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GOLDS",
+      "target": "LOVES",
+      "solution": [
+        "GOLDS",
+        "MOLDS",
+        "MOLES",
+        "MOVES",
+        "LOVES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HAWKS",
+      "target": "RAGED",
+      "solution": [
+        "HAWKS",
+        "HACKS",
+        "RACKS",
+        "RACES",
+        "RAGES",
+        "RAGED"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HOARD",
+      "target": "STEMS",
+      "solution": [
+        "HOARD",
+        "HEARD",
+        "HEARS",
+        "SEARS",
+        "SEAMS",
+        "SEEMS",
+        "STEMS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GOODY",
+      "target": "PEAKS",
+      "solution": [
+        "GOODY",
+        "MOODY",
+        "MOODS",
+        "MOONS",
+        "MOANS",
+        "LOANS",
+        "LEANS",
+        "LEAKS",
+        "PEAKS"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "LINES",
+      "target": "LUNGS",
+      "solution": [
+        "LINES",
+        "WINES",
+        "WINGS",
+        "SINGS",
+        "SONGS",
+        "LONGS",
+        "LUNGS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
       "start": "BOOKS",
-      "target": "RINGS",
+      "target": "PEARS",
       "solution": [
         "BOOKS",
-        "LOOKS",
-        "LOCKS",
-        "LICKS",
-        "KICKS",
-        "KINKS",
-        "KINGS",
-        "RINGS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "FRAT",
-      "target": "RITE",
-      "solution": [
-        "FRAT",
-        "BRAT",
-        "BRAS",
-        "BIAS",
-        "BITS",
-        "BITE",
-        "RITE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "RANG",
-      "target": "WHIP",
-      "solution": [
-        "RANG",
-        "RANT",
-        "WANT",
-        "WAIT",
-        "WHIT",
-        "WHIP"
+        "BOOTS",
+        "BOATS",
+        "BEATS",
+        "BEARS",
+        "PEARS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "BIKE",
-      "target": "LORE",
+      "start": "LIVES",
+      "target": "SITES",
       "solution": [
-        "BIKE",
-        "LIKE",
-        "LINE",
-        "LONE",
-        "LORE"
+        "LIVES",
+        "HIVES",
+        "HIDES",
+        "SIDES",
+        "SITES"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "TAPS",
-      "target": "TOLL",
+      "start": "FILES",
+      "target": "GATES",
       "solution": [
-        "TAPS",
-        "TAPE",
-        "TALE",
-        "TALL",
-        "TOLL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BRINE",
-      "target": "FLASK",
-      "solution": [
-        "BRINE",
-        "BRINK",
-        "BLINK",
-        "BLANK",
-        "FLANK",
-        "FLASK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HUSH",
-      "target": "PINE",
-      "solution": [
-        "HUSH",
-        "BUSH",
-        "BASH",
-        "BASE",
-        "BANE",
-        "PANE",
-        "PINE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "NECKS",
-      "target": "TILED",
-      "solution": [
-        "NECKS",
-        "NICKS",
-        "LICKS",
-        "LINKS",
-        "LINES",
-        "FINES",
         "FILES",
-        "TILES",
-        "TILED"
+        "MILES",
+        "MALES",
+        "MATES",
+        "GATES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FACES",
+      "target": "MINDS",
+      "solution": [
+        "FACES",
+        "LACES",
+        "LANES",
+        "LINES",
+        "MINES",
+        "MINDS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HOODS",
+      "target": "NOTES",
+      "solution": [
+        "HOODS",
+        "MOODS",
+        "MOLDS",
+        "MOLES",
+        "MODES",
+        "NODES",
+        "NOTES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GEEKS",
+      "target": "MITES",
+      "solution": [
+        "GEEKS",
+        "SEEKS",
+        "SEEDS",
+        "SENDS",
+        "BENDS",
+        "BINDS",
+        "MINDS",
+        "MINES",
+        "MITES"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "EARNS",
-      "target": "RACER",
+      "start": "LEAKY",
+      "target": "TIERS",
       "solution": [
-        "EARNS",
-        "BARNS",
-        "BARKS",
+        "LEAKY",
+        "LEAKS",
+        "PEAKS",
+        "PEARS",
+        "PEERS",
+        "PIERS",
+        "TIERS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FINES",
+      "target": "RENTS",
+      "solution": [
+        "FINES",
+        "PINES",
+        "PINTS",
+        "PANTS",
+        "RANTS",
+        "RENTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DINER",
+      "target": "FEVER",
+      "solution": [
+        "DINER",
+        "LINER",
+        "LIVER",
+        "LEVER",
+        "FEVER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FLUNG",
+      "target": "STINT",
+      "solution": [
+        "FLUNG",
+        "FLING",
+        "SLING",
+        "STING",
+        "STINT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "RAGES",
+      "target": "SALTS",
+      "solution": [
+        "RAGES",
+        "CAGES",
+        "CAVES",
+        "SAVES",
+        "SALES",
+        "SALTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CAGED",
+      "target": "DIVER",
+      "solution": [
+        "CAGED",
+        "WAGED",
+        "WAVED",
+        "WAVES",
+        "WIVES",
+        "DIVES",
+        "DIVER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BUCKS",
+      "target": "FEATS",
+      "solution": [
+        "BUCKS",
         "BACKS",
-        "RACKS",
-        "RACES",
-        "RACER"
+        "BANKS",
+        "BANDS",
+        "BENDS",
+        "BEADS",
+        "BEATS",
+        "FEATS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "GLIDE",
+      "target": "KNACK",
+      "solution": [
+        "GLIDE",
+        "SLIDE",
+        "SLICE",
+        "SLICK",
+        "SLACK",
+        "SNACK",
+        "KNACK"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "KING",
-      "target": "PULL",
+      "start": "HATER",
+      "target": "LOBES",
       "solution": [
-        "KING",
-        "PING",
-        "PINE",
-        "PILE",
-        "PILL",
-        "PULL"
+        "HATER",
+        "LATER",
+        "LASER",
+        "LOSER",
+        "LOSES",
+        "LOBES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "HEAD",
-      "target": "LETS",
+      "start": "DINER",
+      "target": "WATER",
       "solution": [
-        "HEAD",
-        "LEAD",
-        "LEND",
-        "LENS",
-        "LETS"
+        "DINER",
+        "LINER",
+        "LITER",
+        "LATER",
+        "WATER"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BOSS",
-      "target": "YANG",
+      "start": "BANKER",
+      "target": "BEGGED",
       "solution": [
-        "BOSS",
-        "BASS",
-        "BANS",
-        "BANG",
-        "YANG"
+        "BANKER",
+        "BANGER",
+        "BANGED",
+        "BAGGED",
+        "BEGGED"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MORN",
-      "target": "RAGS",
+      "start": "MOLES",
+      "target": "TESTS",
       "solution": [
-        "MORN",
-        "BORN",
-        "BARN",
-        "BARS",
-        "BAGS",
-        "RAGS"
+        "MOLES",
+        "POLES",
+        "POSES",
+        "POSTS",
+        "PESTS",
+        "TESTS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "PAGE",
-      "target": "SKIP",
+      "start": "SHOVE",
+      "target": "SLIME",
       "solution": [
-        "PAGE",
-        "SAGE",
-        "SANE",
-        "SAND",
-        "SAID",
-        "SKID",
-        "SKIP"
+        "SHOVE",
+        "SHONE",
+        "SHINE",
+        "SPINE",
+        "SPICE",
+        "SLICE",
+        "SLIME"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "BOAST",
-      "target": "PORCH",
+      "start": "HOLED",
+      "target": "JERKS",
       "solution": [
-        "BOAST",
+        "HOLED",
+        "HOLES",
+        "POLES",
+        "PORES",
+        "PORTS",
+        "PARTS",
+        "PARKS",
+        "PERKS",
+        "JERKS"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "HAILS",
+      "target": "ROPES",
+      "solution": [
+        "HAILS",
+        "MAILS",
+        "MALLS",
+        "MALES",
+        "MOLES",
+        "ROLES",
+        "ROPES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BEETS",
+      "target": "SCARF",
+      "solution": [
+        "BEETS",
+        "BEATS",
+        "SEATS",
+        "SEARS",
+        "SCARS",
+        "SCARF"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SHELL",
+      "target": "SNAKE",
+      "solution": [
+        "SHELL",
+        "SHALL",
+        "SHALE",
+        "SHAKE",
+        "SNAKE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BLAST",
+      "target": "LEACH",
+      "solution": [
+        "BLAST",
         "BEAST",
         "LEAST",
         "LEASH",
-        "LEACH",
-        "PEACH",
-        "PERCH",
-        "PORCH"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "FOWL",
-      "target": "JOKE",
-      "solution": [
-        "FOWL",
-        "FOOL",
-        "POOL",
-        "POLL",
-        "POLE",
-        "POKE",
-        "JOKE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GUYS",
-      "target": "WARD",
-      "solution": [
-        "GUYS",
-        "BUYS",
-        "BAYS",
-        "WAYS",
-        "WARS",
-        "WARD"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DAME",
-      "target": "LASS",
-      "solution": [
-        "DAME",
-        "DAMS",
-        "DADS",
-        "LADS",
-        "LASS"
+        "LEACH"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BASE",
-      "target": "DILL",
+      "start": "CARED",
+      "target": "MULES",
       "solution": [
-        "BASE",
-        "BALE",
-        "BILE",
-        "BILL",
-        "DILL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DEEM",
-      "target": "STAR",
-      "solution": [
-        "DEEM",
-        "SEEM",
-        "SEAM",
-        "SCAM",
-        "SCAR",
-        "STAR"
+        "CARED",
+        "CARES",
+        "CAKES",
+        "MAKES",
+        "MALES",
+        "MULES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CARS",
-      "target": "SOFA",
-      "solution": [
-        "CARS",
-        "CARE",
-        "CORE",
-        "SORE",
-        "SORT",
-        "SOFT",
-        "SOFA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BENDING",
-      "target": "HAWKING",
-      "solution": [
-        "BENDING",
-        "VENDING",
-        "VENTING",
-        "RENTING",
-        "RANTING",
-        "RANKING",
-        "RACKING",
-        "HACKING",
-        "HAWKING"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "BASIS",
-      "target": "PESTS",
-      "solution": [
-        "BASIS",
-        "BASES",
-        "CASES",
-        "CASTS",
-        "COSTS",
-        "POSTS",
-        "PESTS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CANE",
-      "target": "POSH",
-      "solution": [
-        "CANE",
-        "LANE",
-        "LONE",
-        "LOSE",
-        "POSE",
-        "POSH"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GOES",
-      "target": "WIGS",
-      "solution": [
-        "GOES",
-        "DOES",
-        "DIES",
-        "DIGS",
-        "WIGS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "PICS",
-      "target": "RAPS",
-      "solution": [
-        "PICS",
-        "PIGS",
-        "RIGS",
-        "RAGS",
-        "RAPS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CASH",
-      "target": "LAVA",
-      "solution": [
-        "CASH",
-        "CASE",
-        "CAME",
-        "LAME",
-        "LAMA",
-        "LAVA"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BALE",
-      "target": "TIED",
-      "solution": [
-        "BALE",
-        "TALE",
-        "TAPE",
-        "TAPS",
-        "TIPS",
-        "TIES",
-        "TIED"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DYED",
-      "target": "REIN",
-      "solution": [
-        "DYED",
-        "DEED",
-        "DEAD",
-        "DEAL",
-        "VEAL",
-        "VEIL",
-        "VEIN",
-        "REIN"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "POPE",
-      "target": "READ",
-      "solution": [
-        "POPE",
-        "HOPE",
-        "HOLE",
-        "HOLD",
-        "HELD",
-        "HEAD",
-        "READ"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GRIM",
-      "target": "SWAG",
-      "solution": [
-        "GRIM",
-        "GRAM",
-        "GLAM",
-        "SLAM",
-        "SWAM",
-        "SWAG"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MUMS",
-      "target": "WINS",
-      "solution": [
-        "MUMS",
-        "BUMS",
-        "BUNS",
-        "BINS",
-        "WINS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "JOYS",
-      "target": "TIED",
-      "solution": [
-        "JOYS",
-        "TOYS",
-        "TOES",
-        "TIES",
-        "TIED"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DUST",
-      "target": "HALO",
-      "solution": [
-        "DUST",
-        "MUST",
-        "MAST",
-        "HAST",
-        "HALT",
-        "HALO"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FOLDS",
+      "start": "CAPES",
       "target": "WELLS",
       "solution": [
-        "FOLDS",
-        "MOLDS",
-        "MOLES",
+        "CAPES",
+        "TAPES",
+        "TALES",
         "MALES",
         "MALLS",
         "WALLS",
@@ -4186,939 +4494,787 @@
       "difficulty": 4
     },
     {
-      "start": "PLANTS",
-      "target": "SHARED",
+      "start": "FRIES",
+      "target": "SLICK",
       "solution": [
-        "PLANTS",
-        "PLANES",
-        "PLATES",
-        "PLATED",
-        "SLATED",
-        "STATED",
-        "STARED",
-        "SHARED"
+        "FRIES",
+        "CRIES",
+        "CRIED",
+        "CREED",
+        "CREEK",
+        "CHEEK",
+        "CHECK",
+        "CHICK",
+        "CLICK",
+        "SLICK"
       ],
-      "steps": 7,
+      "steps": 9,
       "difficulty": 5
     },
     {
-      "start": "GILT",
-      "target": "HUES",
+      "start": "LONER",
+      "target": "MUSES",
       "solution": [
-        "GILT",
-        "GIST",
-        "GUST",
-        "DUST",
-        "DUET",
-        "DUES",
-        "HUES"
+        "LONER",
+        "LINER",
+        "MINER",
+        "MINES",
+        "MILES",
+        "MULES",
+        "MUSES"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "LOOKING",
-      "target": "MARKING",
+      "start": "HEATED",
+      "target": "STOKED",
       "solution": [
-        "LOOKING",
-        "LOCKING",
-        "LACKING",
-        "BACKING",
-        "BARKING",
-        "MARKING"
+        "HEATED",
+        "SEATED",
+        "STATED",
+        "STARED",
+        "STORED",
+        "STOKED"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "BEARD",
-      "target": "BONDS",
+      "start": "BATHING",
+      "target": "PUTTING",
       "solution": [
-        "BEARD",
-        "BEARS",
-        "BEADS",
+        "BATHING",
+        "BATTING",
+        "BETTING",
+        "PETTING",
+        "PUTTING"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LONGS",
+      "target": "WINDS",
+      "solution": [
+        "LONGS",
+        "SONGS",
+        "SINGS",
+        "WINGS",
+        "WINDS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FEVER",
+      "target": "SOLES",
+      "solution": [
+        "FEVER",
+        "SEVER",
+        "SAVER",
+        "SAVES",
+        "SALES",
+        "SOLES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FUNDS",
+      "target": "VENTS",
+      "solution": [
+        "FUNDS",
+        "FINDS",
+        "BINDS",
         "BENDS",
-        "BONDS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MORN",
-      "target": "WADE",
-      "solution": [
-        "MORN",
-        "WORN",
-        "WARN",
-        "WARE",
-        "WADE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MOON",
-      "target": "TAME",
-      "solution": [
-        "MOON",
-        "MORN",
-        "TORN",
-        "TORE",
-        "TOME",
-        "TAME"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FURY",
-      "target": "MOOT",
-      "solution": [
-        "FURY",
-        "BURY",
-        "BUSY",
-        "BUST",
-        "MUST",
-        "MOST",
-        "MOOT"
+        "TENDS",
+        "TENTS",
+        "VENTS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "EATEN",
-      "target": "MAINS",
+      "start": "BOUTS",
+      "target": "CRABS",
       "solution": [
-        "EATEN",
-        "EATER",
-        "HATER",
-        "HATES",
+        "BOUTS",
+        "BOATS",
+        "BEATS",
+        "BEAMS",
+        "TEAMS",
+        "TRAMS",
+        "GRAMS",
+        "GRABS",
+        "CRABS"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "GIRLS",
+      "target": "HEALS",
+      "solution": [
+        "GIRLS",
+        "GILLS",
+        "BILLS",
+        "BELLS",
+        "SELLS",
+        "SEALS",
+        "HEALS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BARKS",
+      "target": "FEARS",
+      "solution": [
+        "BARKS",
+        "PARKS",
+        "PERKS",
+        "PEAKS",
+        "PEARS",
+        "FEARS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FATTER",
+      "target": "KITTEN",
+      "solution": [
+        "FATTER",
+        "BATTER",
+        "BITTER",
+        "BITTEN",
+        "KITTEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MAIDS",
+      "target": "PILLS",
+      "solution": [
+        "MAIDS",
+        "MAILS",
+        "MALLS",
+        "MILLS",
+        "PILLS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BLIND",
+      "target": "CREEP",
+      "solution": [
+        "BLIND",
+        "BLEND",
+        "BLEED",
+        "BREED",
+        "CREED",
+        "CREEP"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DEALS",
+      "target": "WORDS",
+      "solution": [
+        "DEALS",
+        "HEALS",
+        "HEADS",
+        "LEADS",
+        "LOADS",
+        "LORDS",
+        "WORDS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FEAST",
+      "target": "SKATE",
+      "solution": [
+        "FEAST",
+        "LEAST",
+        "LEAPT",
+        "LEAPS",
+        "HEAPS",
+        "HEATS",
+        "SEATS",
+        "STATS",
+        "STATE",
+        "SKATE"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "MINDS",
+      "target": "MOCKS",
+      "solution": [
+        "MINDS",
+        "KINDS",
+        "KINKS",
+        "LINKS",
+        "LICKS",
+        "LOCKS",
+        "MOCKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LIKED",
+      "target": "MODES",
+      "solution": [
+        "LIKED",
+        "LIVED",
+        "LOVED",
+        "MOVED",
+        "MOVES",
+        "MODES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LOOMS",
+      "target": "MOODS",
+      "solution": [
+        "LOOMS",
+        "LOOKS",
+        "HOOKS",
+        "HOODS",
+        "MOODS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GIVEN",
+      "target": "PILES",
+      "solution": [
+        "GIVEN",
+        "GIVES",
+        "FIVES",
+        "FILES",
+        "PILES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SKIPS",
+      "target": "WHINE",
+      "solution": [
+        "SKIPS",
+        "SKINS",
+        "SPINS",
+        "SPINE",
+        "SHINE",
+        "WHINE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FLAMING",
+      "target": "SITTING",
+      "solution": [
+        "FLAMING",
+        "BLAMING",
+        "BEAMING",
+        "BEATING",
+        "SEATING",
+        "SETTING",
+        "SITTING"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BLEEP",
+      "target": "STALK",
+      "solution": [
+        "BLEEP",
+        "BLEED",
+        "BLEND",
+        "BLAND",
+        "BLANK",
+        "BLACK",
+        "SLACK",
+        "STACK",
+        "STALK"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "LAGER",
+      "target": "RARER",
+      "solution": [
+        "LAGER",
+        "WAGER",
+        "WAGED",
+        "RAGED",
+        "RACED",
+        "RACER",
+        "RARER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MATES",
+      "target": "TALLY",
+      "solution": [
         "MATES",
         "MALES",
         "MALLS",
-        "MAILS",
-        "MAINS"
+        "WALLS",
+        "WALLY",
+        "TALLY"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GROVES",
+      "target": "TRADER",
+      "solution": [
+        "GROVES",
+        "GRAVES",
+        "GRADES",
+        "TRADES",
+        "TRADER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BACKED",
+      "target": "RAGGED",
+      "solution": [
+        "BACKED",
+        "RACKED",
+        "RANKED",
+        "RANGED",
+        "RAGGED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BIRDS",
+      "target": "MINOR",
+      "solution": [
+        "BIRDS",
+        "BINDS",
+        "MINDS",
+        "MINES",
+        "MINER",
+        "MINOR"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MEATS",
+      "target": "TANKS",
+      "solution": [
+        "MEATS",
+        "BEATS",
+        "BEADS",
+        "BENDS",
+        "BANDS",
+        "BANKS",
+        "TANKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HEADS",
+      "target": "HOLLY",
+      "solution": [
+        "HEADS",
+        "BEADS",
+        "BEATS",
+        "BELTS",
+        "BELLS",
+        "BILLS",
+        "HILLS",
+        "HILLY",
+        "HOLLY"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "COOL",
-      "target": "DASH",
+      "start": "LAKHS",
+      "target": "LEAPS",
       "solution": [
-        "COOL",
-        "COAL",
-        "COAT",
-        "COST",
-        "CAST",
-        "CASH",
-        "DASH"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SLEW",
-      "target": "TEAS",
-      "solution": [
-        "SLEW",
-        "SLED",
-        "SEED",
-        "SEES",
-        "TEES",
-        "TEAS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FIVE",
-      "target": "HALF",
-      "solution": [
-        "FIVE",
-        "HIVE",
-        "HAVE",
-        "HALE",
-        "HALF"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LOOK",
-      "target": "TOSS",
-      "solution": [
-        "LOOK",
-        "BOOK",
-        "BOOS",
-        "BOSS",
-        "TOSS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HOLD",
-      "target": "LINK",
-      "solution": [
-        "HOLD",
-        "FOLD",
-        "FOND",
-        "FIND",
-        "FINK",
-        "LINK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DEED",
-      "target": "NAME",
-      "solution": [
-        "DEED",
-        "SEED",
-        "SEND",
-        "SAND",
-        "SANE",
-        "SAME",
-        "NAME"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MENU",
-      "target": "SLAG",
-      "solution": [
-        "MENU",
-        "MEND",
-        "BEND",
-        "BEAD",
-        "BEAM",
-        "SEAM",
-        "SLAM",
-        "SLAG"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DUNE",
-      "target": "SECS",
-      "solution": [
-        "DUNE",
-        "RUNE",
-        "RUNS",
-        "SUNS",
-        "SUES",
-        "SEES",
-        "SECS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HOVER",
-      "target": "POKED",
-      "solution": [
-        "HOVER",
-        "LOVER",
-        "LOWER",
-        "POWER",
-        "POKER",
-        "POKED"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GAGE",
-      "target": "HACK",
-      "solution": [
-        "GAGE",
-        "PAGE",
-        "PACE",
-        "PACK",
-        "HACK"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GAME",
-      "target": "MOTH",
-      "solution": [
-        "GAME",
-        "GATE",
-        "MATE",
-        "MATH",
-        "MOTH"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DIVA",
-      "target": "DUMP",
-      "solution": [
-        "DIVA",
-        "DIVE",
-        "DIME",
-        "DAME",
-        "DAMP",
-        "DUMP"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LENDS",
-      "target": "STAYS",
-      "solution": [
-        "LENDS",
-        "BENDS",
-        "BEADS",
-        "BEARS",
-        "SEARS",
-        "STARS",
-        "STAYS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CALF",
-      "target": "FLEX",
-      "solution": [
-        "CALF",
-        "CALL",
-        "FALL",
-        "FELL",
-        "FEEL",
-        "FEED",
-        "FLED",
-        "FLEX"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "SOLE",
-      "target": "SPAM",
-      "solution": [
-        "SOLE",
-        "SORE",
-        "SORT",
-        "SOOT",
-        "SPOT",
-        "SPAT",
-        "SPAM"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MINK",
-      "target": "TYRE",
-      "solution": [
-        "MINK",
-        "FINK",
-        "FINE",
-        "FIRE",
-        "TIRE",
-        "TYRE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DANK",
-      "target": "TONE",
-      "solution": [
-        "DANK",
-        "BANK",
-        "BANE",
-        "BONE",
-        "TONE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "TOAD",
-      "target": "WELL",
-      "solution": [
-        "TOAD",
-        "TOLD",
-        "TOLL",
-        "TELL",
-        "WELL"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "NEAT",
-      "target": "SAID",
-      "solution": [
-        "NEAT",
-        "SEAT",
-        "SENT",
-        "SEND",
-        "SAND",
-        "SAID"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FOURS",
-      "target": "HAIRS",
-      "solution": [
-        "FOURS",
-        "FOULS",
-        "SOULS",
-        "SOILS",
-        "SAILS",
-        "HAILS",
-        "HAIRS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DOSE",
-      "target": "FLAX",
-      "solution": [
-        "DOSE",
-        "LOSE",
-        "LOST",
-        "LIST",
-        "FIST",
-        "FIAT",
-        "FLAT",
-        "FLAX"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "BUSY",
-      "target": "FLED",
-      "solution": [
-        "BUSY",
-        "BUST",
-        "BEST",
-        "BEET",
-        "FEET",
-        "FEED",
-        "FLED"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MOOT",
-      "target": "PALE",
-      "solution": [
-        "MOOT",
-        "MOST",
-        "POST",
-        "POSE",
-        "POLE",
-        "PALE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GANG",
-      "target": "MAKE",
-      "solution": [
-        "GANG",
-        "BANG",
-        "BANE",
-        "MANE",
-        "MAKE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FOND",
-      "target": "RARE",
-      "solution": [
-        "FOND",
-        "FORD",
-        "FORE",
-        "FARE",
-        "RARE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FRANK",
-      "target": "SMASH",
-      "solution": [
-        "FRANK",
-        "FLANK",
-        "FLASK",
-        "FLASH",
-        "SLASH",
-        "SMASH"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "SOUR",
-      "target": "WORM",
-      "solution": [
-        "SOUR",
-        "POUR",
-        "POOR",
-        "DOOR",
-        "DOOM",
-        "DORM",
-        "WORM"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CHEFS",
-      "target": "CLASH",
-      "solution": [
-        "CHEFS",
-        "CHESS",
-        "CHEST",
-        "CREST",
-        "CRUST",
-        "CRUSH",
-        "CRASH",
-        "CLASH"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "MADE",
-      "target": "TROT",
-      "solution": [
-        "MADE",
-        "MODE",
-        "MORE",
-        "TORE",
-        "TORT",
-        "TOOT",
-        "TROT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SOCK",
-      "target": "SPIN",
-      "solution": [
-        "SOCK",
-        "SOAK",
-        "SOAR",
-        "SPAR",
-        "SPAN",
-        "SPIN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "KIDS",
-      "target": "NUNS",
-      "solution": [
-        "KIDS",
-        "BIDS",
-        "BUDS",
-        "BUNS",
-        "NUNS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CITY",
-      "target": "MAKE",
-      "solution": [
-        "CITY",
-        "CITE",
-        "MITE",
-        "MATE",
-        "MAKE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CURE",
-      "target": "KING",
-      "solution": [
-        "CURE",
-        "SURE",
-        "SIRE",
-        "SINE",
-        "SING",
-        "KING"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HANKS",
-      "target": "LOANS",
-      "solution": [
-        "HANKS",
-        "HANDS",
+        "LAKHS",
+        "LAKES",
+        "LANES",
         "LANDS",
         "LENDS",
         "LEADS",
-        "LOADS",
-        "LOANS"
+        "LEAPS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "MOORS",
-      "target": "PEARL",
+      "start": "BASIC",
+      "target": "LASTS",
       "solution": [
-        "MOORS",
-        "MOONS",
-        "MOANS",
-        "MEANS",
-        "BEANS",
-        "BEARS",
-        "PEARS",
-        "PEARL"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "SPOT",
-      "target": "ZONE",
-      "solution": [
-        "SPOT",
-        "SOOT",
-        "LOOT",
-        "LOST",
-        "LOSE",
-        "LONE",
-        "ZONE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FILM",
-      "target": "SUNS",
-      "solution": [
-        "FILM",
-        "FILE",
-        "FINE",
-        "SINE",
-        "SINS",
-        "SUNS"
+        "BASIC",
+        "BASIS",
+        "BASES",
+        "CASES",
+        "CASTS",
+        "LASTS"
       ],
       "steps": 5,
       "difficulty": 3
+    },
+    {
+      "start": "SHINY",
+      "target": "SWORE",
+      "solution": [
+        "SHINY",
+        "SHINE",
+        "SHONE",
+        "SHORE",
+        "SWORE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FECES",
+      "target": "TAKEN",
+      "solution": [
+        "FECES",
+        "FACES",
+        "FAKES",
+        "TAKES",
+        "TAKEN"
+      ],
+      "steps": 4,
+      "difficulty": 2
     },
     {
       "start": "CARDS",
-      "target": "HOMES",
+      "target": "TYRES",
       "solution": [
         "CARDS",
-        "CORDS",
-        "CORES",
-        "COMES",
-        "HOMES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DART",
-      "target": "MOTH",
-      "solution": [
-        "DART",
-        "MART",
-        "MATT",
-        "MATH",
-        "MOTH"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "AIDES",
-      "target": "ROGER",
-      "solution": [
-        "AIDES",
-        "RIDES",
-        "RIDER",
-        "RIVER",
-        "ROVER",
-        "ROGER"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "COME",
-      "target": "DESK",
-      "solution": [
-        "COME",
-        "DOME",
-        "DIME",
-        "DIRE",
-        "DIRK",
-        "DISK",
-        "DESK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "AIDED",
-      "target": "YELLS",
-      "solution": [
-        "AIDED",
-        "AIRED",
-        "FIRED",
-        "FILED",
-        "FILES",
-        "FILLS",
-        "BILLS",
-        "BELLS",
-        "YELLS"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "HUBS",
-      "target": "WICK",
-      "solution": [
-        "HUBS",
-        "PUBS",
-        "PUNS",
-        "PINS",
-        "WINS",
-        "WINK",
-        "WICK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GAME",
-      "target": "SICK",
-      "solution": [
-        "GAME",
-        "LAME",
-        "LIME",
-        "LICE",
-        "LICK",
-        "SICK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DASH",
-      "target": "VANE",
-      "solution": [
-        "DASH",
-        "BASH",
-        "BASE",
-        "VASE",
-        "VANE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DAYS",
-      "target": "LIMP",
-      "solution": [
-        "DAYS",
-        "DAMS",
-        "DAMP",
-        "LAMP",
-        "LIMP"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SAME",
-      "target": "WICK",
-      "solution": [
-        "SAME",
-        "LAME",
-        "LIME",
-        "LICE",
-        "LICK",
-        "WICK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FISH",
-      "target": "PAVE",
-      "solution": [
-        "FISH",
-        "DISH",
-        "DASH",
-        "CASH",
-        "CASE",
-        "CAVE",
-        "PAVE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MIKE",
-      "target": "SPAT",
-      "solution": [
-        "MIKE",
-        "MAKE",
-        "MALE",
-        "MALT",
-        "MELT",
-        "MEAT",
-        "SEAT",
-        "SPAT"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "PERKS",
-      "target": "SAVES",
-      "solution": [
-        "PERKS",
-        "PARKS",
-        "PARTS",
-        "CARTS",
-        "CARES",
-        "CAVES",
-        "SAVES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "REAP",
-      "target": "SOCK",
-      "solution": [
-        "REAP",
-        "REAR",
-        "ROAR",
-        "SOAR",
-        "SOAK",
-        "SOCK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "SCALP",
-      "target": "SCOPE",
-      "solution": [
-        "SCALP",
-        "SCALE",
-        "SCARE",
-        "SCORE",
-        "SCOPE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DIPS",
-      "target": "MOST",
-      "solution": [
-        "DIPS",
-        "DISS",
-        "MISS",
-        "MOSS",
-        "MOST"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FACT",
-      "target": "ROUT",
-      "solution": [
-        "FACT",
-        "TACT",
-        "TART",
-        "TORT",
-        "TOUT",
-        "ROUT"
+        "WARDS",
+        "WARES",
+        "WIRES",
+        "TIRES",
+        "TYRES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
       "start": "GEEKS",
-      "target": "MEATY",
+      "target": "STARK",
       "solution": [
         "GEEKS",
         "SEEKS",
         "SEEMS",
         "SEAMS",
-        "SEATS",
-        "MEATS",
-        "MEATY"
+        "SEARS",
+        "STARS",
+        "STARK"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "TRIP",
-      "target": "VASE",
+      "start": "FLOWS",
+      "target": "WHINE",
       "solution": [
-        "TRIP",
-        "DRIP",
-        "DROP",
-        "CROP",
-        "COOP",
-        "COMP",
-        "CAMP",
-        "CAME",
-        "CASE",
-        "VASE"
+        "FLOWS",
+        "SLOWS",
+        "SLOTS",
+        "SPOTS",
+        "SPITS",
+        "SPINS",
+        "SPINE",
+        "SHINE",
+        "WHINE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MASHED",
+      "target": "POCKET",
+      "solution": [
+        "MASHED",
+        "MASKED",
+        "MARKED",
+        "PARKED",
+        "PACKED",
+        "PACKET",
+        "POCKET"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MODES",
+      "target": "PETAL",
+      "solution": [
+        "MODES",
+        "MODEL",
+        "MODAL",
+        "MEDAL",
+        "PEDAL",
+        "PETAL"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HAIRS",
+      "target": "MEALS",
+      "solution": [
+        "HAIRS",
+        "HEIRS",
+        "HEARS",
+        "HEALS",
+        "MEALS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CAFES",
+      "target": "HANDS",
+      "solution": [
+        "CAFES",
+        "CANES",
+        "LANES",
+        "LANDS",
+        "HANDS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "VENDING",
+      "target": "WEARING",
+      "solution": [
+        "VENDING",
+        "LENDING",
+        "LEADING",
+        "HEADING",
+        "HEARING",
+        "WEARING"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MINER",
+      "target": "SANDY",
+      "solution": [
+        "MINER",
+        "LINER",
+        "LINES",
+        "LANES",
+        "LANDS",
+        "SANDS",
+        "SANDY"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FISHING",
+      "target": "GEARING",
+      "solution": [
+        "FISHING",
+        "WISHING",
+        "WASHING",
+        "BASHING",
+        "BATHING",
+        "BATTING",
+        "BETTING",
+        "BEATING",
+        "BEARING",
+        "GEARING"
       ],
       "steps": 9,
       "difficulty": 5
     },
     {
-      "start": "KEEP",
-      "target": "TWIG",
+      "start": "DANCER",
+      "target": "SACKED",
       "solution": [
-        "KEEP",
-        "KEEN",
-        "TEEN",
-        "THEN",
-        "THIN",
-        "TWIN",
-        "TWIG"
+        "DANCER",
+        "DANGER",
+        "BANGER",
+        "BANKER",
+        "BACKER",
+        "BACKED",
+        "SACKED"
       ],
       "steps": 6,
       "difficulty": 4
+    },
+    {
+      "start": "HOMER",
+      "target": "WOKEN",
+      "solution": [
+        "HOMER",
+        "HOVER",
+        "COVER",
+        "COVEN",
+        "WOVEN",
+        "WOKEN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BELLS",
+      "target": "FIXES",
+      "solution": [
+        "BELLS",
+        "BILLS",
+        "FILLS",
+        "FILES",
+        "FIXES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HOLED",
+      "target": "TAPED",
+      "solution": [
+        "HOLED",
+        "HOPED",
+        "HYPED",
+        "TYPED",
+        "TAPED"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "ROSES",
+      "target": "TOWEL",
+      "solution": [
+        "ROSES",
+        "LOSES",
+        "LOSER",
+        "LOWER",
+        "TOWER",
+        "TOWEL"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LOVED",
+      "target": "WARMS",
+      "solution": [
+        "LOVED",
+        "LIVED",
+        "LIVES",
+        "WIVES",
+        "WAVES",
+        "WARES",
+        "WARMS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FLIPS",
+      "target": "PILES",
+      "solution": [
+        "FLIPS",
+        "FLAPS",
+        "FLATS",
+        "FEATS",
+        "BEATS",
+        "BELTS",
+        "BELLS",
+        "BILLS",
+        "PILLS",
+        "PILES"
+      ],
+      "steps": 9,
+      "difficulty": 5
+    },
+    {
+      "start": "CASES",
+      "target": "TICKS",
+      "solution": [
+        "CASES",
+        "CAGES",
+        "PAGES",
+        "PACES",
+        "PACKS",
+        "PICKS",
+        "TICKS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CODED",
+      "target": "TUBES",
+      "solution": [
+        "CODED",
+        "CODES",
+        "CONES",
+        "TONES",
+        "TUNES",
+        "TUBES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CARED",
+      "target": "WAFER",
+      "solution": [
+        "CARED",
+        "CAGED",
+        "WAGED",
+        "WAGER",
+        "WAFER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BABES",
+      "target": "GATED",
+      "solution": [
+        "BABES",
+        "BASES",
+        "GASES",
+        "GATES",
+        "GATED"
+      ],
+      "steps": 4,
+      "difficulty": 2
     }
   ]
 }

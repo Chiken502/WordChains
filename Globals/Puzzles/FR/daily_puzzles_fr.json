@@ -1,303 +1,544 @@
 {
   "word_length": "mixed",
-  "total_puzzles": 356,
+  "total_puzzles": 366,
   "puzzles": [
     {
-      "start": "NULS",
-      "target": "SUER",
+      "start": "MAGE",
+      "target": "POSE",
       "solution": [
-        "NULS",
-        "NUES",
-        "TUES",
-        "TUER",
-        "SUER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "PERSE",
-      "target": "RESTA",
-      "solution": [
-        "PERSE",
-        "PERTE",
-        "PESTE",
-        "RESTE",
-        "RESTA"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FORTS",
-      "target": "VENGE",
-      "solution": [
-        "FORTS",
-        "FORTE",
-        "FONTE",
-        "FENTE",
-        "VENTE",
-        "VENGE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "AIES",
-      "target": "VOUE",
-      "solution": [
-        "AIES",
-        "AIRS",
-        "AIRE",
-        "VIRE",
-        "VITE",
-        "VOTE",
-        "VOUE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "NIER",
-      "target": "RADE",
-      "solution": [
-        "NIER",
-        "LIER",
-        "LIES",
-        "AIES",
-        "AIRS",
-        "AIRE",
-        "RIRE",
-        "RARE",
-        "RADE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "HUIT",
-      "target": "TIGE",
-      "solution": [
-        "HUIT",
-        "HAIT",
-        "HAIE",
-        "PAIE",
+        "MAGE",
         "PAGE",
-        "PIGE",
-        "TIGE"
+        "PAPE",
+        "POPE",
+        "POSE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BEIGE",
+      "target": "TULLE",
+      "solution": [
+        "BEIGE",
+        "BELGE",
+        "BELLE",
+        "TELLE",
+        "TULLE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BOIT",
+      "target": "EAUX",
+      "solution": [
+        "BOIT",
+        "TOIT",
+        "TOUT",
+        "TOUX",
+        "TAUX",
+        "EAUX"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CARTE",
+      "target": "LAINE",
+      "solution": [
+        "CARTE",
+        "TARTE",
+        "TANTE",
+        "VANTE",
+        "VANNE",
+        "VAINE",
+        "LAINE"
       ],
       "steps": 6,
       "difficulty": 4
-    },
-    {
-      "start": "FARD",
-      "target": "HUIT",
-      "solution": [
-        "FARD",
-        "LARD",
-        "LAID",
-        "LAIT",
-        "HAIT",
-        "HUIT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "COLLES",
-      "target": "VILLAS",
-      "solution": [
-        "COLLES",
-        "FOLLES",
-        "FILLES",
-        "VILLES",
-        "VILLAS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "PENSA",
-      "target": "VERSA",
-      "solution": [
-        "PENSA",
-        "PENSE",
-        "PERSE",
-        "VERSE",
-        "VERSA"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SAUTE",
-      "target": "TOITS",
-      "solution": [
-        "SAUTE",
-        "SOUTE",
-        "SORTE",
-        "SORTS",
-        "TORTS",
-        "TOITS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DISE",
-      "target": "TOUT",
-      "solution": [
-        "DISE",
-        "DOSE",
-        "ROSE",
-        "ROUE",
-        "BOUE",
-        "BOUT",
-        "TOUT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FAITS",
-      "target": "POMME",
-      "solution": [
-        "FAITS",
-        "FAITE",
-        "FAUTE",
-        "SAUTE",
-        "SOUTE",
-        "SOUPE",
-        "POUPE",
-        "POMPE",
-        "POMME"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "KART",
-      "target": "MUSE",
-      "solution": [
-        "KART",
-        "PART",
-        "PARE",
-        "MARE",
-        "MIRE",
-        "MISE",
-        "MUSE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DENSE",
-      "target": "RENDU",
-      "solution": [
-        "DENSE",
-        "PENSE",
-        "PENTE",
-        "RENTE",
-        "RENDE",
-        "RENDU"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "RARE",
-      "target": "VAIN",
-      "solution": [
-        "RARE",
-        "GARE",
-        "GAIE",
-        "GAIN",
-        "VAIN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BENNE",
-      "target": "SERRE",
-      "solution": [
-        "BENNE",
-        "BERNE",
-        "TERNE",
-        "TERRE",
-        "SERRE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DEUX",
-      "target": "VOIE",
-      "solution": [
-        "DEUX",
-        "DOUX",
-        "ROUX",
-        "ROUE",
-        "VOUE",
-        "VOIE"
-      ],
-      "steps": 5,
-      "difficulty": 3
     },
     {
       "start": "GESTE",
-      "target": "POUPE",
+      "target": "LANDE",
       "solution": [
         "GESTE",
-        "PESTE",
-        "POSTE",
-        "PONTE",
-        "PONCE",
-        "POUCE",
-        "POUPE"
+        "RESTE",
+        "RENTE",
+        "RENDE",
+        "RONDE",
+        "RONGE",
+        "LONGE",
+        "LANGE",
+        "LANDE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "PLANT",
+      "target": "SEINS",
+      "solution": [
+        "PLANT",
+        "PLANS",
+        "CLANS",
+        "CLINS",
+        "COINS",
+        "SOINS",
+        "SEINS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CALE",
+      "target": "POTS",
+      "solution": [
+        "CALE",
+        "PALE",
+        "PAPE",
+        "POPE",
+        "POTE",
+        "POTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PAIRS",
+      "target": "RIRES",
+      "solution": [
+        "PAIRS",
+        "PAIES",
+        "RAIES",
+        "RARES",
+        "RIRES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HAIT",
+      "target": "VERT",
+      "solution": [
+        "HAIT",
+        "HAUT",
+        "VAUT",
+        "VEUT",
+        "VERT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "ARME",
+      "target": "PAGE",
+      "solution": [
+        "ARME",
+        "AIME",
+        "RIME",
+        "RAME",
+        "RAGE",
+        "PAGE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FERRER",
+      "target": "PENTES",
+      "solution": [
+        "FERRER",
+        "SERRER",
+        "SERRES",
+        "VERRES",
+        "VERTES",
+        "PERTES",
+        "PENTES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LASER",
+      "target": "NOIRS",
+      "solution": [
+        "LASER",
+        "BASER",
+        "BASES",
+        "BAIES",
+        "BAINS",
+        "SAINS",
+        "SOINS",
+        "SOIRS",
+        "NOIRS"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "FRET",
+      "target": "GARE",
+      "solution": [
+        "FRET",
+        "FRIT",
+        "PRIT",
+        "PRIE",
+        "PAIE",
+        "GAIE",
+        "GARE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BOULES",
+      "target": "DOUTER",
+      "solution": [
+        "BOULES",
+        "POULES",
+        "POUCES",
+        "DOUCES",
+        "DOUTES",
+        "DOUTER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "COLLER",
+      "target": "POULES",
+      "solution": [
+        "COLLER",
+        "COULER",
+        "FOULER",
+        "FOULES",
+        "POULES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GAIE",
+      "target": "PURS",
+      "solution": [
+        "GAIE",
+        "PAIE",
+        "PARE",
+        "PURE",
+        "PURS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "AIRE",
+      "target": "PETS",
+      "solution": [
+        "AIRE",
+        "PIRE",
+        "PARE",
+        "PARS",
+        "PERS",
+        "PETS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "JOUE",
+      "target": "PANS",
+      "solution": [
+        "JOUE",
+        "MOUE",
+        "MOUS",
+        "SOUS",
+        "SONS",
+        "SANS",
+        "PANS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LARVE",
+      "target": "POUCE",
+      "solution": [
+        "LARVE",
+        "LARGE",
+        "LANGE",
+        "RANGE",
+        "RONGE",
+        "ROUGE",
+        "ROULE",
+        "POULE",
+        "POUCE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MANGE",
+      "target": "SERRA",
+      "solution": [
+        "MANGE",
+        "MARGE",
+        "BARGE",
+        "BERGE",
+        "SERGE",
+        "SERRE",
+        "SERRA"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
       "start": "SKIS",
-      "target": "TIEN",
+      "target": "VENT",
       "solution": [
         "SKIS",
-        "SOIS",
-        "LOIS",
-        "LOTS",
-        "LITS",
-        "LIES",
-        "LIEN",
-        "TIEN"
+        "SAIS",
+        "SANS",
+        "SENS",
+        "SENT",
+        "VENT"
       ],
-      "steps": 7,
-      "difficulty": 5
+      "steps": 5,
+      "difficulty": 3
     },
     {
-      "start": "ROND",
-      "target": "SERA",
+      "start": "BILE",
+      "target": "PAPA",
       "solution": [
-        "ROND",
-        "BOND",
-        "BONS",
-        "SONS",
-        "SENS",
-        "SERS",
-        "SERA"
+        "BILE",
+        "PILE",
+        "PALE",
+        "PAPE",
+        "PAPA"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CASTE",
+      "target": "PENTE",
+      "solution": [
+        "CASTE",
+        "VASTE",
+        "VESTE",
+        "PESTE",
+        "PENTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FILME",
+      "target": "HOMME",
+      "solution": [
+        "FILME",
+        "FIRME",
+        "FORME",
+        "NORME",
+        "NOMME",
+        "HOMME"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BARS",
+      "target": "FILM",
+      "solution": [
+        "BARS",
+        "CARS",
+        "CORS",
+        "COLS",
+        "CILS",
+        "FILS",
+        "FILM"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "BERGER",
+      "start": "EAUX",
+      "target": "RAGE",
+      "solution": [
+        "EAUX",
+        "FAUX",
+        "FAUT",
+        "HAUT",
+        "HAIT",
+        "HAIE",
+        "RAIE",
+        "RAGE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "PARU",
+      "target": "SILO",
+      "solution": [
+        "PARU",
+        "PARE",
+        "PALE",
+        "SALE",
+        "SOLE",
+        "SOLO",
+        "SILO"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HALTE",
+      "target": "VIOLE",
+      "solution": [
+        "HALTE",
+        "HALLE",
+        "BALLE",
+        "BILLE",
+        "VILLE",
+        "VIOLE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PESTE",
+      "target": "RONDE",
+      "solution": [
+        "PESTE",
+        "RESTE",
+        "RENTE",
+        "RENDE",
+        "RONDE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CHAR",
+      "target": "CRUE",
+      "solution": [
+        "CHAR",
+        "CHAT",
+        "CHUT",
+        "CRUT",
+        "CRUE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "ANSE",
+      "target": "BURE",
+      "solution": [
+        "ANSE",
+        "AISE",
+        "DISE",
+        "DIRE",
+        "DURE",
+        "BURE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "ROSE",
+      "target": "SKIS",
+      "solution": [
+        "ROSE",
+        "POSE",
+        "POTE",
+        "POTS",
+        "POIS",
+        "SOIS",
+        "SKIS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "POLIE",
+      "target": "SONGE",
+      "solution": [
+        "POLIE",
+        "FOLIE",
+        "FOLLE",
+        "FOULE",
+        "ROULE",
+        "ROUGE",
+        "RONGE",
+        "SONGE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "GANG",
+      "target": "LOIR",
+      "solution": [
+        "GANG",
+        "SANG",
+        "SANS",
+        "SONS",
+        "SOIS",
+        "LOIS",
+        "LOIR"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "JURA",
+      "target": "TOIT",
+      "solution": [
+        "JURA",
+        "DURA",
+        "DORA",
+        "DORT",
+        "TORT",
+        "TOIT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BOND",
+      "target": "CILS",
+      "solution": [
+        "BOND",
+        "BONS",
+        "CONS",
+        "COLS",
+        "CILS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "ROUGE",
+      "target": "VENDE",
+      "solution": [
+        "ROUGE",
+        "RONGE",
+        "RONDE",
+        "RENDE",
+        "VENDE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CORNER",
       "target": "PERSES",
       "solution": [
-        "BERGER",
-        "VERGER",
-        "VERGES",
-        "VERTES",
+        "CORNER",
+        "CERNER",
+        "CERNES",
+        "CERTES",
         "PERTES",
         "PERSES"
       ],
@@ -305,587 +546,246 @@
       "difficulty": 3
     },
     {
-      "start": "DOIS",
-      "target": "TANT",
+      "start": "PAPAS",
+      "target": "PORTA",
       "solution": [
-        "DOIS",
-        "DOIT",
-        "TOIT",
-        "TAIT",
-        "TANT"
+        "PAPAS",
+        "PAPES",
+        "PIPES",
+        "PIRES",
+        "PORES",
+        "PORTS",
+        "PORTA"
       ],
-      "steps": 4,
-      "difficulty": 2
+      "steps": 6,
+      "difficulty": 4
     },
     {
-      "start": "FASTE",
-      "target": "SORTE",
+      "start": "HUILE",
+      "target": "PARCS",
       "solution": [
-        "FASTE",
-        "FAUTE",
-        "SAUTE",
-        "SOUTE",
-        "SORTE"
+        "HUILE",
+        "TUILE",
+        "TULLE",
+        "TELLE",
+        "PELLE",
+        "PERLE",
+        "PARLE",
+        "PARCE",
+        "PARCS"
       ],
-      "steps": 4,
-      "difficulty": 2
+      "steps": 8,
+      "difficulty": 5
     },
     {
-      "start": "PORC",
-      "target": "TEND",
+      "start": "DOTE",
+      "target": "IBIS",
       "solution": [
-        "PORC",
-        "PORT",
-        "PONT",
-        "POND",
-        "PEND",
-        "TEND"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "JOUE",
-      "target": "PAYE",
-      "solution": [
-        "JOUE",
-        "NOUE",
-        "NOTE",
+        "DOTE",
         "POTE",
-        "POPE",
-        "PAPE",
-        "PAYE"
+        "POTS",
+        "POIS",
+        "PRIS",
+        "IRIS",
+        "IBIS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
       "start": "CITE",
-      "target": "GENS",
+      "target": "KART",
       "solution": [
         "CITE",
-        "DITE",
-        "DATE",
-        "MATE",
-        "MATS",
-        "METS",
-        "MENS",
-        "GENS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "FABLE",
-      "target": "ROULE",
-      "solution": [
-        "FABLE",
-        "SABLE",
-        "SALLE",
-        "MALLE",
-        "MOLLE",
-        "MOULE",
-        "ROULE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CASSE",
-      "target": "RAMPE",
-      "solution": [
-        "CASSE",
-        "CASTE",
-        "CARTE",
-        "CARPE",
-        "CAMPE",
-        "RAMPE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DOIT",
-      "target": "FAIM",
-      "solution": [
-        "DOIT",
-        "SOIT",
-        "SAIT",
-        "FAIT",
-        "FAIM"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SCIE",
-      "target": "TONS",
-      "solution": [
-        "SCIE",
-        "SOIE",
-        "SOIS",
-        "SONS",
-        "TONS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DIRAIT",
-      "target": "FUIENT",
-      "solution": [
-        "DIRAIT",
-        "DURAIT",
-        "DURANT",
-        "DURENT",
-        "FURENT",
-        "FUIENT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "COKE",
-      "target": "VINT",
-      "solution": [
-        "COKE",
-        "COTE",
-        "VOTE",
-        "VOIE",
-        "VOIT",
-        "VONT",
-        "VINT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GANG",
-      "target": "LITS",
-      "solution": [
-        "GANG",
-        "SANG",
-        "SANS",
-        "SONS",
-        "BONS",
-        "BOTS",
-        "LOTS",
-        "LITS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "MOULE",
-      "target": "VANTE",
-      "solution": [
-        "MOULE",
-        "MOLLE",
-        "MALLE",
-        "HALLE",
-        "HALTE",
-        "HANTE",
-        "VANTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CRUS",
-      "target": "SOIE",
-      "solution": [
-        "CRUS",
-        "CRIS",
-        "BRIS",
-        "BOIS",
-        "SOIS",
-        "SOIE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "PARTS",
-      "target": "PERDS",
-      "solution": [
-        "PARTS",
-        "PARTE",
-        "PERTE",
-        "PERDE",
-        "PERDS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FARCE",
-      "target": "FEMME",
-      "solution": [
-        "FARCE",
-        "FORCE",
-        "FORME",
-        "FERME",
-        "FEMME"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CARS",
-      "target": "RUES",
-      "solution": [
-        "CARS",
-        "MARS",
-        "MURS",
-        "DURS",
-        "DUES",
-        "RUES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "SEAU",
-      "target": "SETS",
-      "solution": [
-        "SEAU",
-        "VEAU",
-        "VENU",
-        "MENU",
-        "MENS",
-        "SENS",
-        "SETS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MARIA",
-      "target": "TENDU",
-      "solution": [
-        "MARIA",
-        "MARIE",
-        "PARIE",
-        "PARCE",
-        "PERCE",
-        "PERDE",
-        "PERDU",
-        "PENDU",
-        "TENDU"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "MAGE",
-      "target": "OIES",
-      "solution": [
-        "MAGE",
-        "MARE",
-        "MIRE",
-        "AIRE",
-        "AIRS",
-        "AIES",
-        "OIES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BRUN",
-      "target": "GALE",
-      "solution": [
-        "BRUN",
-        "BRIN",
-        "BAIN",
-        "GAIN",
-        "GAIE",
-        "GALE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DUNE",
-      "target": "MARE",
-      "solution": [
-        "DUNE",
-        "DURE",
-        "PURE",
+        "CIRE",
+        "PIRE",
         "PARE",
-        "MARE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "COTE",
-      "target": "LIME",
-      "solution": [
-        "COTE",
-        "CITE",
-        "RITE",
-        "RIME",
-        "LIME"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DATE",
-      "target": "MENU",
-      "solution": [
-        "DATE",
-        "MATE",
-        "MATS",
-        "METS",
-        "MENS",
-        "MENU"
+        "PART",
+        "KART"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CENT",
-      "target": "NOTE",
+      "start": "MENT",
+      "target": "SORS",
       "solution": [
-        "CENT",
+        "MENT",
         "SENT",
         "SONT",
-        "SOIT",
-        "SOIE",
-        "NOIE",
-        "NOTE"
+        "SORT",
+        "SORS"
       ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MENTEZ",
-      "target": "SALLES",
-      "solution": [
-        "MENTEZ",
-        "TENTEZ",
-        "TENTES",
-        "PENTES",
-        "PERTES",
-        "PERLES",
-        "PELLES",
-        "SELLES",
-        "SALLES"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FILET",
-      "target": "TORTS",
-      "solution": [
-        "FILET",
-        "FILES",
-        "PILES",
-        "PIRES",
-        "PORES",
-        "PORTS",
-        "TORTS"
-      ],
-      "steps": 6,
-      "difficulty": 4
+      "steps": 4,
+      "difficulty": 2
     },
     {
       "start": "BILE",
-      "target": "SOIE",
+      "target": "PARC",
       "solution": [
         "BILE",
         "PILE",
         "PALE",
+        "PARE",
+        "PARC"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CAKE",
+      "target": "SOIS",
+      "solution": [
+        "CAKE",
+        "CALE",
         "SALE",
         "SOLE",
-        "SOIE"
+        "SOIE",
+        "SOIS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "MENU",
-      "target": "SANA",
+      "start": "BOUC",
+      "target": "JURE",
       "solution": [
-        "MENU",
-        "MENS",
-        "SENS",
-        "SANS",
-        "SANA"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CALE",
-      "target": "DURE",
-      "solution": [
-        "CALE",
-        "PALE",
-        "PARE",
-        "PURE",
-        "DURE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FEND",
-      "target": "ROIS",
-      "solution": [
-        "FEND",
-        "FOND",
-        "BOND",
-        "BONS",
-        "BOIS",
-        "ROIS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BOUES",
-      "target": "MURET",
-      "solution": [
-        "BOUES",
-        "JOUES",
-        "JOUET",
-        "FOUET",
-        "FORET",
-        "FURET",
-        "MURET"
+        "BOUC",
+        "BOUE",
+        "LOUE",
+        "LOGE",
+        "LUGE",
+        "JUGE",
+        "JURE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FAITE",
-      "target": "HOMME",
+      "start": "DUNES",
+      "target": "VERBE",
       "solution": [
-        "FAITE",
-        "FAUTE",
-        "HAUTE",
-        "HANTE",
-        "HONTE",
-        "CONTE",
-        "COMTE",
-        "COMME",
-        "HOMME"
+        "DUNES",
+        "DURES",
+        "PURES",
+        "PORES",
+        "PORTS",
+        "PORTE",
+        "PERTE",
+        "VERTE",
+        "VERBE"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "COGNE",
-      "target": "FAUTE",
+      "start": "AIDA",
+      "target": "VIFS",
       "solution": [
-        "COGNE",
-        "CONNE",
-        "CONTE",
-        "HONTE",
-        "HANTE",
-        "HAUTE",
-        "FAUTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GALA",
-      "target": "VIRE",
-      "solution": [
-        "GALA",
-        "GALE",
-        "PALE",
-        "PILE",
-        "PIRE",
-        "VIRE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FAIRE",
-      "target": "VITRE",
-      "solution": [
-        "FAIRE",
-        "FOIRE",
-        "VOIRE",
-        "VOTRE",
-        "VITRE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "PAIRS",
-      "target": "RATER",
-      "solution": [
-        "PAIRS",
-        "PAIES",
-        "RAIES",
-        "RATES",
-        "RATER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "JOUTE",
-      "target": "SALUE",
-      "solution": [
-        "JOUTE",
-        "SOUTE",
-        "SAUTE",
-        "SAULE",
-        "SALLE",
-        "SALUE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DUES",
-      "target": "VEUT",
-      "solution": [
-        "DUES",
-        "VUES",
-        "VIES",
+        "AIDA",
+        "AIDE",
+        "AINE",
+        "FINE",
+        "FINS",
         "VINS",
-        "VINT",
-        "VENT",
-        "VEUT"
+        "VIFS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FACES",
-      "target": "PORTO",
+      "start": "IONS",
+      "target": "PICS",
       "solution": [
-        "FACES",
-        "RACES",
-        "RARES",
-        "RIRES",
-        "PIRES",
-        "PORES",
-        "PORTS",
-        "PORTO"
+        "IONS",
+        "DONS",
+        "DANS",
+        "PANS",
+        "PINS",
+        "PICS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BASES",
+      "target": "CUBES",
+      "solution": [
+        "BASES",
+        "CASES",
+        "CAVES",
+        "CUVES",
+        "CUBES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "POULE",
+      "target": "SOMME",
+      "solution": [
+        "POULE",
+        "POUPE",
+        "POMPE",
+        "POMME",
+        "SOMME"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BOSSE",
+      "target": "VANTE",
+      "solution": [
+        "BOSSE",
+        "FOSSE",
+        "FASSE",
+        "FASTE",
+        "VASTE",
+        "VANTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "NOIX",
+      "target": "RARE",
+      "solution": [
+        "NOIX",
+        "NOIE",
+        "NOTE",
+        "DOTE",
+        "DATE",
+        "RATE",
+        "RARE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MARIN",
+      "target": "POUCE",
+      "solution": [
+        "MARIN",
+        "MARIE",
+        "PARIE",
+        "PARTE",
+        "PORTE",
+        "PONTE",
+        "PONCE",
+        "POUCE"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "MARIS",
+      "start": "LAVES",
       "target": "VIDER",
       "solution": [
-        "MARIS",
-        "MARES",
-        "RARES",
-        "RIRES",
+        "LAVES",
+        "LAMES",
+        "RAMES",
+        "RIMES",
         "RIDES",
         "VIDES",
         "VIDER"
@@ -894,915 +794,1922 @@
       "difficulty": 4
     },
     {
-      "start": "BRAS",
-      "target": "TORT",
+      "start": "SERAI",
+      "target": "VENTE",
       "solution": [
-        "BRAS",
-        "BRIS",
-        "BOIS",
-        "BOIT",
-        "TOIT",
-        "TORT"
+        "SERAI",
+        "SERVI",
+        "SERVE",
+        "VERVE",
+        "VERTE",
+        "VENTE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CAPS",
-      "target": "PORT",
+      "start": "LAPS",
+      "target": "SONS",
       "solution": [
-        "CAPS",
-        "CARS",
-        "PARS",
-        "PART",
-        "PORT"
+        "LAPS",
+        "LACS",
+        "SACS",
+        "SANS",
+        "SONS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "CARTES",
-      "target": "FORTES",
+      "start": "HERBE",
+      "target": "PERCE",
       "solution": [
+        "HERBE",
+        "VERBE",
+        "VERSE",
+        "PERSE",
+        "PERCE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PAYEZ",
+      "target": "RIRES",
+      "solution": [
+        "PAYEZ",
+        "PAYES",
+        "PAGES",
+        "PIGES",
+        "PIRES",
+        "RIRES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BACS",
+      "target": "LOUE",
+      "solution": [
+        "BACS",
+        "BALS",
+        "BOLS",
+        "VOLS",
+        "VOUS",
+        "VOUE",
+        "LOUE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MULES",
+      "target": "PAROI",
+      "solution": [
+        "MULES",
+        "MILES",
+        "PILES",
+        "PIRES",
+        "PORES",
+        "PORTS",
+        "PARTS",
+        "PARTI",
+        "PAROI"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "REND",
+      "target": "TOUX",
+      "solution": [
+        "REND",
+        "ROND",
+        "BOND",
+        "BONS",
+        "TONS",
+        "TOUS",
+        "TOUX"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PELLE",
+      "target": "VALSE",
+      "solution": [
+        "PELLE",
+        "SELLE",
+        "SALLE",
+        "SALUE",
+        "VALUE",
+        "VALSE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "ROSE",
+      "target": "VIRE",
+      "solution": [
+        "ROSE",
+        "DOSE",
+        "DISE",
+        "VISE",
+        "VIRE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FANS",
+      "target": "METS",
+      "solution": [
+        "FANS",
+        "SANS",
+        "SENS",
+        "MENS",
+        "METS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MEUTE",
+      "target": "MOINE",
+      "solution": [
+        "MEUTE",
+        "METTE",
+        "MOTTE",
+        "MORTE",
+        "MORNE",
+        "MOINE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "AIME",
+      "target": "TUES",
+      "solution": [
+        "AIME",
+        "AIRE",
+        "DIRE",
+        "DURE",
+        "DURS",
+        "DUES",
+        "TUES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BALLE",
+      "target": "PIGES",
+      "solution": [
+        "BALLE",
+        "BILLE",
+        "FILLE",
+        "FILME",
+        "FILMS",
+        "FILES",
+        "PILES",
+        "PIGES"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "AUNE",
+      "target": "VERS",
+      "solution": [
+        "AUNE",
+        "DUNE",
+        "DURE",
+        "PURE",
+        "PURS",
+        "PERS",
+        "VERS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BATS",
+      "target": "BISE",
+      "solution": [
+        "BATS",
+        "RATS",
+        "RATE",
+        "RASE",
+        "BASE",
+        "BISE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "RIMES",
+      "target": "VISER",
+      "solution": [
+        "RIMES",
+        "RIDES",
+        "VIDES",
+        "VIDER",
+        "VISER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "COMTE",
+      "target": "SORTE",
+      "solution": [
+        "COMTE",
+        "CONTE",
+        "FONTE",
+        "FORTE",
+        "SORTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "HALLE",
+      "target": "POLIE",
+      "solution": [
+        "HALLE",
+        "MALLE",
+        "MOLLE",
+        "FOLLE",
+        "FOLIE",
+        "POLIE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "JURER",
+      "target": "PORTO",
+      "solution": [
+        "JURER",
+        "DURER",
+        "DURES",
+        "PURES",
+        "PORES",
+        "PORTS",
+        "PORTO"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SOIRS",
+      "target": "TORTS",
+      "solution": [
+        "SOIRS",
+        "SOINS",
+        "MOINS",
+        "MOINE",
+        "MORNE",
+        "MORTE",
+        "MORTS",
+        "TORTS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "CULS",
+      "target": "HAIT",
+      "solution": [
+        "CULS",
+        "COLS",
+        "SOLS",
+        "SOIS",
+        "SAIS",
+        "HAIS",
+        "HAIT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FERME",
+      "target": "PATTE",
+      "solution": [
+        "FERME",
+        "FORME",
+        "FORTE",
+        "PORTE",
+        "PARTE",
+        "PATTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PLIS",
+      "target": "SALE",
+      "solution": [
+        "PLIS",
+        "PLIE",
+        "PAIE",
+        "PALE",
+        "SALE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CHASSE",
+      "target": "PLAIRE",
+      "solution": [
+        "CHASSE",
+        "CHAISE",
+        "CHAIRE",
+        "CLAIRE",
+        "PLAIRE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MACH",
+      "target": "PIRE",
+      "solution": [
+        "MACH",
+        "MATH",
+        "MATE",
+        "MARE",
+        "PARE",
+        "PIRE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LENT",
+      "target": "MULE",
+      "solution": [
+        "LENT",
+        "MENT",
+        "MENA",
+        "MINA",
+        "MINE",
+        "MILE",
+        "MULE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CASE",
+      "target": "VENT",
+      "solution": [
+        "CASE",
+        "BASE",
+        "BISE",
+        "MISE",
+        "MINE",
+        "MINA",
+        "MENA",
+        "MENT",
+        "VENT"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "JOUE",
+      "target": "VAUT",
+      "solution": [
+        "JOUE",
+        "ROUE",
+        "ROUX",
+        "TOUX",
+        "TAUX",
+        "VAUX",
+        "VAUT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CODE",
+      "target": "FOIS",
+      "solution": [
+        "CODE",
+        "MODE",
+        "MOUE",
+        "MOUS",
+        "FOUS",
+        "FOIS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PERLE",
+      "target": "SERVE",
+      "solution": [
+        "PERLE",
+        "PERSE",
+        "VERSE",
+        "VERVE",
+        "SERVE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PORTA",
+      "target": "POSER",
+      "solution": [
+        "PORTA",
+        "PORTS",
+        "PORES",
+        "POSES",
+        "POSER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CAMPS",
+      "target": "FASTE",
+      "solution": [
+        "CAMPS",
+        "CAMPE",
+        "CARPE",
+        "CARTE",
+        "CASTE",
+        "FASTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "COLA",
+      "target": "TIRA",
+      "solution": [
+        "COLA",
+        "COLS",
+        "CORS",
+        "DORS",
+        "DORA",
+        "DIRA",
+        "TIRA"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CLIN",
+      "target": "GANG",
+      "solution": [
+        "CLIN",
+        "COIN",
+        "SOIN",
+        "SAIN",
+        "SAIS",
+        "SANS",
+        "SANG",
+        "GANG"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "AIDER",
+      "target": "JUPES",
+      "solution": [
+        "AIDER",
+        "AIDES",
+        "AIRES",
+        "DIRES",
+        "DURES",
+        "DUPES",
+        "JUPES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "AIDES",
+      "target": "SORTS",
+      "solution": [
+        "AIDES",
+        "AIRES",
+        "PIRES",
+        "PORES",
+        "PORTS",
+        "SORTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MOUE",
+      "target": "SETS",
+      "solution": [
+        "MOUE",
+        "MOUS",
+        "MOTS",
+        "METS",
+        "SETS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FRITE",
+      "target": "PROUE",
+      "solution": [
+        "FRITE",
+        "FRISE",
+        "PRISE",
+        "PROSE",
+        "PROUE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BALS",
+      "target": "DORT",
+      "solution": [
+        "BALS",
+        "BOLS",
+        "COLS",
+        "CORS",
+        "DORS",
+        "DORT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BAIE",
+      "target": "SILO",
+      "solution": [
+        "BAIE",
+        "GAIE",
+        "GALE",
+        "SALE",
+        "SOLE",
+        "SOLO",
+        "SILO"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BORDE",
+      "target": "SABRE",
+      "solution": [
+        "BORDE",
+        "CORDE",
+        "COUDE",
+        "SOUDE",
+        "SOUTE",
+        "SAUTE",
+        "SAULE",
+        "SABLE",
+        "SABRE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MURS",
+      "target": "RUSH",
+      "solution": [
+        "MURS",
+        "MARS",
+        "MARE",
+        "RARE",
+        "RASE",
+        "RUSE",
+        "RUSH"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MARI",
+      "target": "SANA",
+      "solution": [
+        "MARI",
+        "PARI",
+        "PARS",
+        "PANS",
+        "SANS",
+        "SANA"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "POIS",
+      "target": "ROUE",
+      "solution": [
+        "POIS",
+        "MOIS",
+        "MOUS",
+        "MOUE",
+        "ROUE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "SORT",
+      "target": "TAIN",
+      "solution": [
+        "SORT",
+        "TORT",
+        "TOIT",
+        "TAIT",
+        "TAIN"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CURES",
+      "target": "FORTE",
+      "solution": [
+        "CURES",
+        "PURES",
+        "PORES",
+        "PORTS",
+        "FORTS",
+        "FORTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DATE",
+      "target": "SELF",
+      "solution": [
+        "DATE",
+        "MATE",
+        "MATS",
+        "METS",
+        "SETS",
+        "SELS",
+        "SELF"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BOUGE",
+      "target": "JOUER",
+      "solution": [
+        "BOUGE",
+        "BOULE",
+        "COULE",
+        "COUPE",
+        "COUPS",
+        "COURS",
+        "JOURS",
+        "JOUES",
+        "JOUER"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "BULLE",
+      "target": "LENTE",
+      "solution": [
+        "BULLE",
+        "BELLE",
+        "PELLE",
+        "PERLE",
+        "PERTE",
+        "PENTE",
+        "LENTE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BOTTE",
+      "target": "COGNE",
+      "solution": [
+        "BOTTE",
+        "MOTTE",
+        "MONTE",
+        "CONTE",
+        "CONNE",
+        "COGNE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LOBE",
+      "target": "RAVE",
+      "solution": [
+        "LOBE",
+        "ROBE",
+        "ROSE",
+        "RASE",
+        "RAVE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BONS",
+      "target": "SEPT",
+      "solution": [
+        "BONS",
+        "SONS",
+        "SENS",
+        "SENT",
+        "SEPT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BOURSE",
+      "target": "FONDUE",
+      "solution": [
+        "BOURSE",
+        "BOURRE",
+        "FOURRE",
+        "FOUDRE",
+        "FONDRE",
+        "FONDUE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HAUTS",
+      "target": "PORTO",
+      "solution": [
+        "HAUTS",
+        "SAUTS",
+        "SAUTE",
+        "SOUTE",
+        "SORTE",
+        "PORTE",
+        "PORTO"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FEMMES",
+      "target": "MARGES",
+      "solution": [
+        "FEMMES",
+        "FERMES",
+        "FORMES",
+        "FORTES",
+        "MORTES",
+        "MONTES",
+        "MANTES",
+        "MANGES",
+        "MARGES"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "FERRER",
+      "target": "RESTES",
+      "solution": [
+        "FERRER",
+        "SERRER",
+        "SERRES",
+        "VERRES",
+        "VERTES",
+        "VESTES",
+        "RESTES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CORSET",
+      "target": "COUPEZ",
+      "solution": [
+        "CORSET",
+        "CORSES",
+        "CORDES",
+        "COUDES",
+        "COUPES",
+        "COUPEZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GRIS",
+      "target": "SOIE",
+      "solution": [
+        "GRIS",
+        "BRIS",
+        "BOIS",
+        "SOIS",
+        "SOIE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "JOUA",
+      "target": "VOIX",
+      "solution": [
+        "JOUA",
+        "JOUE",
+        "VOUE",
+        "VOIE",
+        "VOIX"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GAZE",
+      "target": "VOIX",
+      "solution": [
+        "GAZE",
+        "GAIE",
+        "GAIS",
+        "VAIS",
+        "VOIS",
+        "VOIX"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CORDE",
+      "target": "PARCE",
+      "solution": [
+        "CORDE",
+        "CORNE",
+        "MORNE",
+        "MARNE",
+        "MARIE",
+        "PARIE",
+        "PARCE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PORTO",
+      "target": "SATIN",
+      "solution": [
+        "PORTO",
+        "PORTE",
+        "PARTE",
+        "PARIE",
+        "MARIE",
+        "MARIN",
+        "MATIN",
+        "SATIN"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "DAME",
+      "target": "PERD",
+      "solution": [
+        "DAME",
+        "RAME",
+        "RARE",
+        "PARE",
+        "PARS",
+        "PERS",
+        "PERD"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MAIRE",
+      "target": "PARTS",
+      "solution": [
+        "MAIRE",
+        "MARRE",
+        "MARIE",
+        "PARIE",
+        "PARTE",
+        "PARTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FOIS",
+      "target": "LIES",
+      "solution": [
+        "FOIS",
+        "LOIS",
+        "LOTS",
+        "LITS",
+        "LIES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CONTES",
+      "target": "SENTEZ",
+      "solution": [
+        "CONTES",
+        "MONTES",
+        "MONTEZ",
+        "MENTEZ",
+        "SENTEZ"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LAVER",
+      "target": "TAPER",
+      "solution": [
+        "LAVER",
+        "LAVES",
+        "CAVES",
+        "CAPES",
+        "TAPES",
+        "TAPER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CANNE",
+      "target": "GARES",
+      "solution": [
+        "CANNE",
+        "MANNE",
+        "MARNE",
+        "MARIE",
+        "MARIS",
+        "MARES",
+        "GARES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CESSER",
+      "target": "PARLES",
+      "solution": [
+        "CESSER",
+        "CASSER",
+        "CASSES",
+        "CASTES",
         "CARTES",
         "CERTES",
         "PERTES",
-        "PORTES",
-        "FORTES"
+        "PERLES",
+        "PARLES"
       ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RANG",
-      "target": "TOUS",
-      "solution": [
-        "RANG",
-        "SANG",
-        "SANS",
-        "SONS",
-        "TONS",
-        "TOUS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "SUITE",
-      "target": "TANTE",
-      "solution": [
-        "SUITE",
-        "FUITE",
-        "FAITE",
-        "FASTE",
-        "VASTE",
-        "VANTE",
-        "TANTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DORME",
-      "target": "SALLE",
-      "solution": [
-        "DORME",
-        "FORME",
-        "FIRME",
-        "FILME",
-        "FILLE",
-        "BILLE",
-        "BALLE",
-        "SALLE"
-      ],
-      "steps": 7,
+      "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "COKE",
-      "target": "SANS",
+      "start": "FOUR",
+      "target": "VICE",
       "solution": [
-        "COKE",
-        "CAKE",
-        "CAGE",
-        "SAGE",
-        "SAGA",
-        "SANA",
-        "SANS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PAPA",
-      "target": "TRIO",
-      "solution": [
-        "PAPA",
-        "PAPE",
-        "PAIE",
-        "PRIE",
-        "TRIE",
-        "TRIO"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "JEUN",
-      "target": "POUF",
-      "solution": [
-        "JEUN",
-        "JEUX",
-        "PEUX",
-        "POUX",
-        "POUF"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CRIE",
-      "target": "PART",
-      "solution": [
-        "CRIE",
-        "PRIE",
-        "PAIE",
-        "PARE",
-        "PART"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FUIR",
-      "target": "POUR",
-      "solution": [
-        "FUIR",
-        "FUIS",
-        "FOIS",
-        "FOUS",
         "FOUR",
-        "POUR"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CELA",
-      "target": "IRIS",
-      "solution": [
-        "CELA",
-        "COLA",
-        "COLS",
-        "BOLS",
-        "BOIS",
-        "BRIS",
-        "IRIS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GARCE",
-      "target": "MOINS",
-      "solution": [
-        "GARCE",
-        "FARCE",
-        "FORCE",
-        "FORTE",
-        "MORTE",
-        "MORNE",
-        "MOINE",
-        "MOINS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DENT",
-      "target": "NOTE",
-      "solution": [
-        "DENT",
-        "SENT",
-        "SONT",
-        "SOIT",
-        "SOIE",
-        "NOIE",
-        "NOTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "POTE",
-      "target": "SONO",
-      "solution": [
-        "POTE",
+        "JOUR",
+        "JOUE",
+        "VOUE",
         "VOTE",
-        "VOLE",
-        "SOLE",
-        "SOLO",
-        "SONO"
+        "VITE",
+        "VICE"
       ],
-      "steps": 5,
-      "difficulty": 3
+      "steps": 6,
+      "difficulty": 4
     },
     {
-      "start": "BAVE",
-      "target": "GRIS",
+      "start": "CUBES",
+      "target": "PORTE",
       "solution": [
-        "BAVE",
-        "GAVE",
-        "GAIE",
-        "GAIS",
-        "GRIS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "PERDE",
-      "target": "VENGE",
-      "solution": [
-        "PERDE",
-        "PERSE",
-        "VERSE",
-        "VERGE",
-        "VENGE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RIRES",
-      "target": "SAINS",
-      "solution": [
-        "RIRES",
-        "RARES",
-        "RAIES",
-        "BAIES",
-        "BAINS",
-        "SAINS"
+        "CUBES",
+        "CURES",
+        "PURES",
+        "PORES",
+        "PORTS",
+        "PORTE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
       "start": "PANS",
-      "target": "VAUX",
+      "target": "RASE",
       "solution": [
         "PANS",
-        "FANS",
-        "FAIS",
-        "FAIT",
-        "FAUT",
-        "VAUT",
-        "VAUX"
+        "PARS",
+        "PARE",
+        "RARE",
+        "RASE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "NORME",
+      "target": "TORTS",
+      "solution": [
+        "NORME",
+        "FORME",
+        "FORTE",
+        "FORTS",
+        "TORTS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LUES",
+      "target": "PANS",
+      "solution": [
+        "LUES",
+        "DUES",
+        "DURS",
+        "PURS",
+        "PARS",
+        "PANS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DITS",
+      "target": "SELF",
+      "solution": [
+        "DITS",
+        "BITS",
+        "BOTS",
+        "BOLS",
+        "SOLS",
+        "SELS",
+        "SELF"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "HUILE",
-      "target": "VERTE",
+      "start": "CUITS",
+      "target": "JOINS",
       "solution": [
-        "HUILE",
-        "TUILE",
-        "TULLE",
-        "TELLE",
-        "PELLE",
-        "PERLE",
-        "PERTE",
-        "VERTE"
+        "CUITS",
+        "CUITE",
+        "CUIRE",
+        "NUIRE",
+        "NOIRE",
+        "NOIRS",
+        "SOIRS",
+        "SOINS",
+        "JOINS"
       ],
-      "steps": 7,
+      "steps": 8,
       "difficulty": 5
+    },
+    {
+      "start": "LOTO",
+      "target": "PAIN",
+      "solution": [
+        "LOTO",
+        "MOTO",
+        "MOTS",
+        "MATS",
+        "MAIS",
+        "MAIN",
+        "PAIN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CODE",
+      "target": "PUIS",
+      "solution": [
+        "CODE",
+        "COTE",
+        "POTE",
+        "POTS",
+        "POIS",
+        "PUIS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "COURS",
+      "target": "POMPE",
+      "solution": [
+        "COURS",
+        "COUPS",
+        "COUPE",
+        "POUPE",
+        "POMPE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "RENDE",
+      "target": "VERBE",
+      "solution": [
+        "RENDE",
+        "VENDE",
+        "VENGE",
+        "VERGE",
+        "VERBE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BONS",
+      "target": "VITE",
+      "solution": [
+        "BONS",
+        "BOIS",
+        "VOIS",
+        "VOIE",
+        "VOTE",
+        "VITE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LENTES",
+      "target": "SORTIT",
+      "solution": [
+        "LENTES",
+        "PENTES",
+        "PERTES",
+        "PORTES",
+        "SORTES",
+        "SORTIS",
+        "SORTIT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "POKER",
+      "target": "SAINE",
+      "solution": [
+        "POKER",
+        "JOKER",
+        "JOUER",
+        "JOUES",
+        "JOIES",
+        "JOINS",
+        "SOINS",
+        "SAINS",
+        "SAINE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "LOBE",
+      "target": "PAYE",
+      "solution": [
+        "LOBE",
+        "ROBE",
+        "ROSE",
+        "POSE",
+        "POPE",
+        "PAPE",
+        "PAYE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BOUE",
+      "target": "HAIT",
+      "solution": [
+        "BOUE",
+        "BOUT",
+        "TOUT",
+        "TOIT",
+        "TAIT",
+        "HAIT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "COLS",
+      "target": "PRIS",
+      "solution": [
+        "COLS",
+        "BOLS",
+        "BOIS",
+        "POIS",
+        "PRIS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "COLLE",
+      "target": "DOUCE",
+      "solution": [
+        "COLLE",
+        "COULE",
+        "POULE",
+        "POUCE",
+        "DOUCE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PLANCHER",
+      "target": "TRANCHER",
+      "solution": [
+        "PLANCHER",
+        "PLANCHES",
+        "BLANCHES",
+        "BRANCHES",
+        "TRANCHES",
+        "TRANCHER"
+      ],
+      "steps": 5,
+      "difficulty": 3
     },
     {
       "start": "BORD",
-      "target": "MATH",
+      "target": "POUF",
       "solution": [
         "BORD",
-        "BOND",
-        "BONS",
-        "BOTS",
-        "MOTS",
-        "MATS",
-        "MATH"
+        "TORD",
+        "TORT",
+        "TOUT",
+        "TOUR",
+        "POUR",
+        "POUF"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "SUIT",
-      "target": "TAUX",
+      "start": "DETTE",
+      "target": "MAIRE",
       "solution": [
-        "SUIT",
-        "FUIT",
-        "FAIT",
-        "FAUT",
-        "FAUX",
-        "TAUX"
+        "DETTE",
+        "METTE",
+        "MOTTE",
+        "MORTE",
+        "MORNE",
+        "MARNE",
+        "MARRE",
+        "MAIRE"
       ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CENT",
-      "target": "TOIT",
-      "solution": [
-        "CENT",
-        "DENT",
-        "DONT",
-        "DOIT",
-        "TOIT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MOIS",
-      "target": "PARU",
-      "solution": [
-        "MOIS",
-        "MAIS",
-        "MARS",
-        "PARS",
-        "PARU"
-      ],
-      "steps": 4,
-      "difficulty": 2
+      "steps": 7,
+      "difficulty": 5
     },
     {
       "start": "PURE",
-      "target": "TOUT",
+      "target": "VENU",
       "solution": [
         "PURE",
-        "PARE",
-        "PART",
-        "PORT",
-        "TORT",
-        "TOUT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LISTES",
-      "target": "TENUES",
-      "solution": [
-        "LISTES",
-        "LISTER",
-        "LESTER",
-        "TESTER",
-        "TENTER",
-        "TENTES",
-        "TENUES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GERMES",
-      "target": "SOLDES",
-      "solution": [
-        "GERMES",
-        "FERMES",
-        "FORMES",
-        "FORTES",
-        "MORTES",
-        "MONTES",
-        "MONDES",
-        "SONDES",
-        "SOLDES"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "AILE",
-      "target": "EUES",
-      "solution": [
-        "AILE",
-        "AIRE",
-        "DIRE",
-        "DURE",
-        "DURS",
-        "DUES",
-        "EUES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PISTE",
-      "target": "VERSO",
-      "solution": [
-        "PISTE",
-        "PESTE",
-        "VESTE",
-        "VERTE",
-        "VERSE",
-        "VERSO"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FOIRE",
-      "target": "MARIE",
-      "solution": [
-        "FOIRE",
-        "FAIRE",
-        "MAIRE",
-        "MARRE",
-        "MARIE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HAIE",
-      "target": "PERS",
-      "solution": [
-        "HAIE",
-        "PAIE",
-        "PARE",
-        "PARS",
-        "PERS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RENDANT",
-      "target": "SENTAIS",
-      "solution": [
-        "RENDANT",
-        "TENDANT",
-        "TENTANT",
-        "SENTANT",
-        "SENTAIT",
-        "SENTAIS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CULTE",
-      "target": "VESTE",
-      "solution": [
-        "CULTE",
-        "CUITE",
-        "FUITE",
-        "FAITE",
-        "FASTE",
-        "VASTE",
-        "VESTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FONTE",
-      "target": "NOTEZ",
-      "solution": [
-        "FONTE",
-        "PONTE",
-        "PORTE",
-        "PORTS",
-        "PORES",
-        "POTES",
-        "NOTES",
-        "NOTEZ"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "JASER",
-      "target": "MULES",
-      "solution": [
-        "JASER",
-        "BASER",
-        "BASES",
-        "BISES",
-        "MISES",
-        "MUSES",
-        "MULES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HAUT",
-      "target": "JADE",
-      "solution": [
-        "HAUT",
-        "HAIT",
-        "HAIE",
-        "RAIE",
-        "RADE",
-        "JADE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "VALAIT",
-      "target": "VOTENT",
-      "solution": [
-        "VALAIT",
-        "VOLAIT",
-        "VOLANT",
-        "VOTANT",
-        "VOTENT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DOIS",
-      "target": "PARS",
-      "solution": [
-        "DOIS",
-        "MOIS",
-        "MAIS",
-        "MARS",
-        "PARS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "COUPE",
-      "target": "FONDU",
-      "solution": [
-        "COUPE",
-        "SOUPE",
-        "SOUDE",
-        "SONDE",
-        "FONDE",
-        "FONDU"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FILM",
-      "target": "TUBE",
-      "solution": [
-        "FILM",
-        "FILE",
-        "AILE",
-        "AINE",
-        "AUNE",
-        "AUBE",
-        "TUBE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MARES",
-      "target": "MODES",
-      "solution": [
-        "MARES",
-        "RARES",
-        "RIRES",
-        "RITES",
-        "CITES",
-        "COTES",
-        "CODES",
-        "MODES"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "PAGE",
-      "target": "TOUS",
-      "solution": [
-        "PAGE",
-        "MAGE",
-        "MATE",
-        "MATS",
-        "MOTS",
-        "MOUS",
-        "TOUS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PALE",
-      "target": "POND",
-      "solution": [
-        "PALE",
-        "PARE",
-        "PART",
-        "PORT",
-        "PONT",
-        "POND"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MAGIE",
-      "target": "PARUS",
-      "solution": [
-        "MAGIE",
-        "MARIE",
-        "PARIE",
-        "PARUE",
-        "PARUS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FAIRE",
-      "target": "PAPES",
-      "solution": [
-        "FAIRE",
-        "PAIRE",
-        "PAIRS",
-        "PAIES",
-        "PAPES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "VERSET",
-      "target": "VERTUS",
-      "solution": [
-        "VERSET",
-        "VERSER",
-        "VERGER",
-        "VERGES",
-        "VERTES",
-        "VERTUS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BRIO",
-      "target": "SURE",
-      "solution": [
-        "BRIO",
-        "BRIE",
-        "PRIE",
-        "PAIE",
-        "PARE",
-        "PURE",
-        "SURE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PORTA",
-      "target": "RAIDE",
-      "solution": [
-        "PORTA",
-        "PORTS",
-        "PORES",
-        "PIRES",
-        "RIRES",
-        "RARES",
-        "RAIES",
-        "RAIDS",
-        "RAIDE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "DUNE",
-      "target": "LAMA",
-      "solution": [
-        "DUNE",
-        "AUNE",
-        "AINE",
-        "AIME",
-        "LIME",
-        "LAME",
-        "LAMA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CONTRE",
-      "target": "TENDUS",
-      "solution": [
-        "CONTRE",
-        "CENTRE",
-        "CENDRE",
-        "TENDRE",
-        "TENDUE",
-        "TENDUS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "COUPE",
-      "target": "SELLE",
-      "solution": [
-        "COUPE",
-        "COULE",
-        "COLLE",
-        "CELLE",
-        "SELLE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BRIN",
-      "target": "PALE",
-      "solution": [
-        "BRIN",
-        "BAIN",
-        "PAIN",
-        "PAIE",
-        "PALE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BADGE",
-      "target": "VENUE",
-      "solution": [
-        "BADGE",
-        "BARGE",
-        "BERGE",
-        "VERGE",
-        "VENGE",
-        "VENUE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MUSE",
-      "target": "SECS",
-      "solution": [
-        "MUSE",
-        "MISE",
-        "MISS",
-        "MESS",
+        "PURS",
+        "MURS",
+        "MERS",
         "MENS",
-        "SENS",
-        "SECS"
+        "MENU",
+        "VENU"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "BAUME",
-      "target": "JOKER",
+      "start": "FAIS",
+      "target": "RING",
       "solution": [
-        "BAUME",
-        "BRUME",
-        "BRUTE",
-        "BRUTS",
-        "BOUTS",
-        "BOUES",
-        "JOUES",
-        "JOUER",
-        "JOKER"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "CRIENT",
-      "target": "FUMENT",
-      "solution": [
-        "CRIENT",
-        "PRIENT",
-        "PAIENT",
-        "PARENT",
-        "PURENT",
-        "FURENT",
-        "FUMENT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BRIO",
-      "target": "MARS",
-      "solution": [
-        "BRIO",
-        "BRIN",
-        "BAIN",
-        "MAIN",
-        "MAIS",
-        "MARS"
+        "FAIS",
+        "SAIS",
+        "SANS",
+        "SANG",
+        "RANG",
+        "RING"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "FAIRE",
-      "target": "PARIE",
+      "start": "FAIT",
+      "target": "SOLS",
       "solution": [
-        "FAIRE",
-        "MAIRE",
-        "MARRE",
-        "MARIE",
-        "PARIE"
+        "FAIT",
+        "SAIT",
+        "SOIT",
+        "SOIS",
+        "SOLS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BRUT",
-      "target": "VOUS",
+      "start": "BRIQUE",
+      "target": "FLAQUE",
       "solution": [
-        "BRUT",
-        "BOUT",
-        "TOUT",
-        "TOUS",
-        "VOUS"
+        "BRIQUE",
+        "BRAQUE",
+        "CRAQUE",
+        "CLAQUE",
+        "FLAQUE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "PEUT",
-      "target": "VOIR",
+      "start": "SENT",
+      "target": "TACT",
       "solution": [
-        "PEUT",
-        "VEUT",
+        "SENT",
         "VENT",
-        "VONT",
-        "VOIT",
-        "VOIR"
+        "VINT",
+        "TINT",
+        "TANT",
+        "TACT"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "GAINE",
-      "target": "NONCE",
+      "start": "FACE",
+      "target": "MOIS",
       "solution": [
+        "FACE",
+        "RACE",
+        "RAIE",
+        "GAIE",
+        "GAIS",
+        "MAIS",
+        "MOIS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GAGNE",
+      "target": "TENTA",
+      "solution": [
+        "GAGNE",
         "GAINE",
         "VAINE",
         "VANNE",
-        "CANNE",
-        "CONNE",
-        "NONNE",
-        "NONCE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "ARME",
-      "target": "TRIE",
-      "solution": [
-        "ARME",
-        "AIME",
-        "RIME",
-        "RAME",
-        "RAIE",
-        "BAIE",
-        "BRIE",
-        "TRIE"
+        "VANTE",
+        "TANTE",
+        "TENTE",
+        "TENTA"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "MOUE",
-      "target": "SAUT",
+      "start": "NAINE",
+      "target": "VOIRE",
       "solution": [
-        "MOUE",
+        "NAINE",
+        "NAINS",
+        "PAINS",
+        "PAIRS",
+        "PAIRE",
+        "POIRE",
+        "VOIRE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "COUDE",
+      "target": "FORME",
+      "solution": [
+        "COUDE",
+        "SOUDE",
+        "SOUTE",
+        "SORTE",
+        "FORTE",
+        "FORME"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BOUGEZ",
+      "target": "SONDER",
+      "solution": [
+        "BOUGEZ",
+        "BOUGER",
+        "BOUDER",
+        "SOUDER",
+        "SONDER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BISE",
+      "target": "FINI",
+      "solution": [
+        "BISE",
+        "AISE",
+        "AINE",
+        "FINE",
+        "FINI"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LENTES",
+      "target": "VAINES",
+      "solution": [
+        "LENTES",
+        "RENTES",
+        "RENNES",
+        "REINES",
+        "VEINES",
+        "VAINES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BONUS",
+      "target": "CENTS",
+      "solution": [
+        "BONUS",
+        "BONDS",
+        "RONDS",
+        "RENDS",
+        "VENDS",
+        "VENTS",
+        "CENTS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MATIN",
+      "target": "SAINE",
+      "solution": [
+        "MATIN",
+        "MARIN",
+        "MARIE",
+        "MANIE",
+        "MANNE",
+        "VANNE",
+        "VAINE",
+        "SAINE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "POMPE",
+      "target": "TAULE",
+      "solution": [
+        "POMPE",
+        "POUPE",
+        "SOUPE",
+        "SOUTE",
+        "SAUTE",
+        "SAULE",
+        "TAULE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PONTE",
+      "target": "SERGE",
+      "solution": [
+        "PONTE",
+        "PENTE",
+        "VENTE",
+        "VERTE",
+        "VERGE",
+        "SERGE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DISES",
+      "target": "JURER",
+      "solution": [
+        "DISES",
+        "DIRES",
+        "DURES",
+        "DURER",
+        "JURER"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BUTE",
+      "target": "OURS",
+      "solution": [
+        "BUTE",
+        "BURE",
+        "DURE",
+        "DURS",
+        "OURS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CUBE",
+      "target": "MARK",
+      "solution": [
+        "CUBE",
+        "CURE",
+        "PURE",
+        "PARE",
+        "MARE",
+        "MARK"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GAIN",
+      "target": "SURF",
+      "solution": [
+        "GAIN",
+        "PAIN",
+        "PAIE",
+        "PARE",
+        "PURE",
+        "SURE",
+        "SURF"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CHUT",
+      "target": "VINT",
+      "solution": [
+        "CHUT",
+        "CRUT",
+        "BRUT",
+        "BOUT",
+        "BOIT",
+        "VOIT",
+        "VONT",
+        "VINT"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "MAIRE",
+      "target": "SEULE",
+      "solution": [
+        "MAIRE",
+        "FAIRE",
+        "FAITE",
+        "FAUTE",
+        "SAUTE",
+        "SAULE",
+        "SEULE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "POULE",
+      "target": "RONDS",
+      "solution": [
+        "POULE",
+        "ROULE",
+        "ROUGE",
+        "RONGE",
+        "RONDE",
+        "RONDS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MONTA",
+      "target": "NETTE",
+      "solution": [
+        "MONTA",
+        "MONTE",
+        "MOTTE",
+        "METTE",
+        "NETTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "POND",
+      "target": "SOUS",
+      "solution": [
+        "POND",
+        "BOND",
+        "BONS",
+        "SONS",
+        "SOUS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "LOUE",
+      "target": "SAIT",
+      "solution": [
+        "LOUE",
         "BOUE",
         "BOUT",
         "BOIT",
         "SOIT",
-        "SAIT",
-        "SAUT"
+        "SAIT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FOUR",
+      "target": "TANK",
+      "solution": [
+        "FOUR",
+        "TOUR",
+        "TOUT",
+        "TOIT",
+        "TAIT",
+        "TANT",
+        "TANK"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DITS",
+      "start": "BERGE",
+      "target": "SOMME",
+      "solution": [
+        "BERGE",
+        "BERNE",
+        "TERNE",
+        "TERME",
+        "FERME",
+        "FORME",
+        "NORME",
+        "NOMME",
+        "SOMME"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "AIDE",
+      "target": "OSEZ",
+      "solution": [
+        "AIDE",
+        "AIRE",
+        "AIRS",
+        "AIES",
+        "OIES",
+        "OSES",
+        "OSEZ"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DISES",
+      "target": "JOUEZ",
+      "solution": [
+        "DISES",
+        "DOSES",
+        "ROSES",
+        "ROUES",
+        "JOUES",
+        "JOUEZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PERDUE",
+      "target": "VENTRE",
+      "solution": [
+        "PERDUE",
+        "PERDRE",
+        "PENDRE",
+        "VENDRE",
+        "VENTRE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PAYER",
+      "target": "PIRES",
+      "solution": [
+        "PAYER",
+        "PAYES",
+        "PAGES",
+        "PIGES",
+        "PIRES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "NUIT",
+      "target": "TOUS",
+      "solution": [
+        "NUIT",
+        "FUIT",
+        "FUIS",
+        "FOIS",
+        "FOUS",
+        "TOUS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LIER",
+      "target": "PUIS",
+      "solution": [
+        "LIER",
+        "LIES",
+        "LUES",
+        "DUES",
+        "DURS",
+        "PURS",
+        "PUIS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "POILS",
+      "target": "SENTE",
+      "solution": [
+        "POILS",
+        "POULS",
+        "POULE",
+        "POUCE",
+        "PONCE",
+        "PONTE",
+        "PENTE",
+        "SENTE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BRUT",
+      "target": "KART",
+      "solution": [
+        "BRUT",
+        "BOUT",
+        "TOUT",
+        "TORT",
+        "PORT",
+        "PART",
+        "KART"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GALA",
+      "target": "VISE",
+      "solution": [
+        "GALA",
+        "GALE",
+        "CALE",
+        "CASE",
+        "VASE",
+        "VISE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SAGA",
+      "target": "SORS",
+      "solution": [
+        "SAGA",
+        "SANA",
+        "SANS",
+        "SONS",
+        "SORS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DENSE",
+      "target": "VENDE",
+      "solution": [
+        "DENSE",
+        "PENSE",
+        "PENTE",
+        "VENTE",
+        "VENDE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MOINE",
+      "target": "SERGE",
+      "solution": [
+        "MOINE",
+        "MORNE",
+        "BORNE",
+        "BERNE",
+        "BERGE",
+        "SERGE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PION",
+      "target": "VOIT",
+      "solution": [
+        "PION",
+        "PAON",
+        "PAIN",
+        "SAIN",
+        "SOIN",
+        "SOIT",
+        "VOIT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PATIO",
+      "target": "REJET",
+      "solution": [
+        "PATIO",
+        "RATIO",
+        "RADIO",
+        "RADIS",
+        "REDIS",
+        "REMIS",
+        "REMIT",
+        "REMET",
+        "REJET"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "CASER",
+      "target": "RIDER",
+      "solution": [
+        "CASER",
+        "RASER",
+        "RATER",
+        "RATES",
+        "RITES",
+        "RIDES",
+        "RIDER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SAGE",
       "target": "SETS",
       "solution": [
-        "DITS",
-        "BITS",
-        "BATS",
+        "SAGE",
+        "MAGE",
+        "MATE",
         "MATS",
         "METS",
         "SETS"
@@ -1811,790 +2718,88 @@
       "difficulty": 3
     },
     {
-      "start": "CAPTE",
-      "target": "GESTE",
+      "start": "FOUS",
+      "target": "VERS",
       "solution": [
-        "CAPTE",
-        "CASTE",
-        "VASTE",
-        "VESTE",
-        "GESTE"
+        "FOUS",
+        "SOUS",
+        "SORS",
+        "SERS",
+        "VERS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BOYS",
-      "target": "TRIE",
+      "start": "FACE",
+      "target": "PAIN",
       "solution": [
-        "BOYS",
-        "BOIS",
-        "BRIS",
-        "BRIE",
-        "TRIE"
+        "FACE",
+        "RACE",
+        "RAIE",
+        "PAIE",
+        "PAIN"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MENTEZ",
-      "target": "PORTEZ",
+      "start": "BULBE",
+      "target": "FABLE",
       "solution": [
-        "MENTEZ",
-        "MONTEZ",
-        "MONTES",
-        "MORTES",
-        "PORTES",
-        "PORTEZ"
+        "BULBE",
+        "BULLE",
+        "BALLE",
+        "SALLE",
+        "SABLE",
+        "FABLE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "MENA",
-      "target": "RUES",
+      "start": "CORDE",
+      "target": "PENSE",
       "solution": [
-        "MENA",
-        "MENS",
-        "MERS",
+        "CORDE",
+        "CORNE",
+        "CONNE",
+        "CONTE",
+        "PONTE",
+        "PENTE",
+        "PENSE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CONNE",
+      "target": "DUPES",
+      "solution": [
+        "CONNE",
+        "CONTE",
+        "PONTE",
+        "PORTE",
+        "PORTS",
+        "PORES",
+        "PURES",
+        "DURES",
+        "DUPES"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "MARI",
+      "target": "QUEL",
+      "solution": [
+        "MARI",
+        "MARS",
         "MURS",
         "DURS",
         "DUES",
-        "RUES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "JOUER",
-      "target": "PAPES",
-      "solution": [
-        "JOUER",
-        "NOUER",
-        "NOTER",
-        "NOTES",
-        "POTES",
-        "PORES",
-        "PIRES",
-        "PIPES",
-        "PAPES"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FASSE",
-      "target": "TERRE",
-      "solution": [
-        "FASSE",
-        "FASTE",
-        "VASTE",
-        "VESTE",
-        "VERTE",
-        "VERRE",
-        "TERRE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SONGE",
-      "target": "VENGE",
-      "solution": [
-        "SONGE",
-        "RONGE",
-        "RONDE",
-        "RENDE",
-        "VENDE",
-        "VENGE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FIXER",
-      "target": "MULES",
-      "solution": [
-        "FIXER",
-        "FILER",
-        "FILES",
-        "MILES",
-        "MULES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SITE",
-      "target": "VOIR",
-      "solution": [
-        "SITE",
-        "VITE",
-        "VOTE",
-        "VOIE",
-        "VOIR"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FONDU",
-      "target": "TANTE",
-      "solution": [
-        "FONDU",
-        "FONDE",
-        "FONTE",
-        "HONTE",
-        "HANTE",
-        "TANTE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FILM",
-      "target": "MAIN",
-      "solution": [
-        "FILM",
-        "FILE",
-        "PILE",
-        "PALE",
-        "PAIE",
-        "PAIN",
-        "MAIN"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HOULE",
-      "target": "TOILE",
-      "solution": [
-        "HOULE",
-        "COULE",
-        "COLLE",
-        "CELLE",
-        "TELLE",
-        "TULLE",
-        "TUILE",
-        "TOILE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "CORSET",
-      "target": "VESTES",
-      "solution": [
-        "CORSET",
-        "CORNET",
-        "CORNES",
-        "CERNES",
-        "CERTES",
-        "VERTES",
-        "VESTES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CLIP",
-      "target": "JOIE",
-      "solution": [
-        "CLIP",
-        "CLIN",
-        "COIN",
-        "FOIN",
-        "FOIE",
-        "JOIE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FORMEL",
-      "target": "SORTEZ",
-      "solution": [
-        "FORMEL",
-        "FORMES",
-        "FORTES",
-        "SORTES",
-        "SORTEZ"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "HANTE",
-      "target": "RONDE",
-      "solution": [
-        "HANTE",
-        "HONTE",
-        "FONTE",
-        "FONDE",
-        "RONDE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CAPE",
-      "target": "SEIN",
-      "solution": [
-        "CAPE",
-        "PAPE",
-        "PAIE",
-        "PAIN",
-        "SAIN",
-        "SEIN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CASE",
-      "target": "MENA",
-      "solution": [
-        "CASE",
-        "BASE",
-        "BISE",
-        "MISE",
-        "MINE",
-        "MINA",
-        "MENA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BONDS",
-      "target": "GARDA",
-      "solution": [
-        "BONDS",
-        "FONDS",
-        "FONDE",
-        "FONCE",
-        "FORCE",
-        "FARCE",
-        "GARCE",
-        "GARDE",
-        "GARDA"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FOIRE",
-      "target": "MARES",
-      "solution": [
-        "FOIRE",
-        "FAIRE",
-        "MAIRE",
-        "MARRE",
-        "MARIE",
-        "MARIS",
-        "MARES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BISE",
-      "target": "ROUX",
-      "solution": [
-        "BISE",
-        "DISE",
-        "DOSE",
-        "ROSE",
-        "ROUE",
-        "ROUX"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "GANT",
-      "target": "VOIT",
-      "solution": [
-        "GANT",
-        "TANT",
-        "TAIT",
-        "TOIT",
-        "VOIT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SOLS",
-      "target": "TAIT",
-      "solution": [
-        "SOLS",
-        "SOIS",
-        "SAIS",
-        "TAIS",
-        "TAIT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FADE",
-      "target": "LAIT",
-      "solution": [
-        "FADE",
-        "RADE",
-        "RAIE",
-        "HAIE",
-        "HAIT",
-        "LAIT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "ARME",
-      "target": "PICS",
-      "solution": [
-        "ARME",
-        "AIME",
-        "AINE",
-        "FINE",
-        "FINS",
-        "PINS",
-        "PICS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BRISE",
-      "target": "SEULE",
-      "solution": [
-        "BRISE",
-        "FRISE",
-        "FRITE",
-        "FAITE",
-        "FAUTE",
-        "SAUTE",
-        "SAULE",
-        "SEULE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "HEIN",
-      "target": "JOUI",
-      "solution": [
-        "HEIN",
-        "SEIN",
-        "SOIN",
-        "SOIE",
-        "JOIE",
-        "JOUE",
-        "JOUI"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SOLS",
-      "target": "VIDE",
-      "solution": [
-        "SOLS",
-        "VOLS",
-        "VOLE",
-        "VOTE",
-        "VITE",
-        "VIDE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LARGE",
-      "target": "MORUE",
-      "solution": [
-        "LARGE",
-        "MARGE",
-        "MARNE",
-        "MORNE",
-        "MORUE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DUCS",
-      "target": "LOTS",
-      "solution": [
-        "DUCS",
-        "DURS",
-        "DORS",
-        "LORS",
-        "LOTS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CASSE",
-      "target": "VERSE",
-      "solution": [
-        "CASSE",
-        "CASTE",
-        "VASTE",
-        "VESTE",
-        "VERTE",
-        "VERSE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MARNE",
-      "target": "NOIRS",
-      "solution": [
-        "MARNE",
-        "MORNE",
-        "MOINE",
-        "MOINS",
-        "SOINS",
-        "SOIRS",
-        "NOIRS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PERTES",
-      "target": "POULES",
-      "solution": [
-        "PERTES",
-        "PERLES",
-        "PELLES",
-        "CELLES",
-        "COLLES",
-        "FOLLES",
-        "FOULES",
-        "POULES"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DATE",
-      "target": "SORS",
-      "solution": [
-        "DATE",
-        "MATE",
-        "MARE",
-        "MARS",
-        "CARS",
-        "CORS",
-        "SORS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SAIS",
-      "target": "VEUX",
-      "solution": [
-        "SAIS",
-        "SAIT",
-        "SAUT",
-        "VAUT",
-        "VEUT",
-        "VEUX"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "IRAS",
-      "target": "ROIS",
-      "solution": [
-        "IRAS",
-        "BRAS",
-        "BRIS",
-        "BOIS",
-        "ROIS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MATH",
-      "target": "PURS",
-      "solution": [
-        "MATH",
-        "MATS",
-        "MARS",
-        "PARS",
-        "PURS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "PAON",
-      "target": "RAVI",
-      "solution": [
-        "PAON",
-        "PAIN",
-        "PAIE",
-        "RAIE",
-        "RAVE",
-        "RAVI"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CAGES",
-      "target": "SORTS",
-      "solution": [
-        "CAGES",
-        "PAGES",
-        "PIGES",
-        "PIRES",
-        "PORES",
-        "PORTS",
-        "SORTS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "IBIS",
-      "target": "MILE",
-      "solution": [
-        "IBIS",
-        "IRIS",
-        "PRIS",
-        "PRIE",
-        "PAIE",
-        "PALE",
-        "PILE",
-        "MILE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "NAINE",
-      "target": "PIGER",
-      "solution": [
-        "NAINE",
-        "NAINS",
-        "PAINS",
-        "PAIES",
-        "PAGES",
-        "PIGES",
-        "PIGER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DORA",
-      "target": "PAGE",
-      "solution": [
-        "DORA",
-        "DIRA",
-        "DIRE",
-        "PIRE",
-        "PARE",
-        "PAGE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BATTU",
-      "target": "PARTS",
-      "solution": [
-        "BATTU",
-        "BATTE",
-        "PATTE",
-        "PARTE",
-        "PARTS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BAIN",
-      "target": "VOUS",
-      "solution": [
-        "BAIN",
-        "VAIN",
-        "VAIS",
-        "VOIS",
-        "VOUS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CANNE",
-      "target": "PARUE",
-      "solution": [
-        "CANNE",
-        "MANNE",
-        "MARNE",
-        "MARIE",
-        "PARIE",
-        "PARUE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CESSE",
-      "target": "HAUTS",
-      "solution": [
-        "CESSE",
-        "FESSE",
-        "FASSE",
-        "FASTE",
-        "FAUTE",
-        "HAUTE",
-        "HAUTS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CRUT",
-      "target": "LION",
-      "solution": [
-        "CRUT",
-        "BRUT",
-        "BRUN",
-        "BRIN",
-        "BAIN",
-        "PAIN",
-        "PAON",
-        "PION",
-        "LION"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FANS",
-      "target": "LAME",
-      "solution": [
-        "FANS",
-        "PANS",
-        "PARS",
-        "PARE",
-        "RARE",
-        "RAME",
-        "LAME"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "HAUTE",
-      "target": "SONNE",
-      "solution": [
-        "HAUTE",
-        "SAUTE",
-        "SOUTE",
-        "SOUDE",
-        "SONDE",
-        "SONNE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BOXE",
-      "target": "NOTA",
-      "solution": [
-        "BOXE",
-        "BOUE",
-        "NOUE",
-        "NOTE",
-        "NOTA"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FAIS",
-      "target": "RANG",
-      "solution": [
-        "FAIS",
-        "SAIS",
-        "SANS",
-        "SANG",
-        "RANG"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "SIRE",
-      "target": "TORT",
-      "solution": [
-        "SIRE",
-        "DIRE",
-        "DIRA",
-        "DORA",
-        "DORT",
-        "TORT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BRINS",
-      "target": "DIRES",
-      "solution": [
-        "BRINS",
-        "BAINS",
-        "BAIES",
-        "RAIES",
-        "RARES",
-        "RIRES",
-        "DIRES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CAPTE",
-      "target": "DORMI",
-      "solution": [
-        "CAPTE",
-        "CARTE",
-        "PARTE",
-        "PORTE",
-        "FORTE",
-        "FORME",
-        "DORME",
-        "DORMI"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "FORMES",
-      "target": "VASTES",
-      "solution": [
-        "FORMES",
-        "FORTES",
-        "PORTES",
-        "PERTES",
-        "VERTES",
-        "VESTES",
-        "VASTES"
+        "DUEL",
+        "QUEL"
       ],
       "steps": 6,
       "difficulty": 4
@@ -2614,198 +2819,38 @@
       "difficulty": 3
     },
     {
-      "start": "TAIT",
-      "target": "YARD",
+      "start": "RESTA",
+      "target": "VERVE",
       "solution": [
-        "TAIT",
-        "LAIT",
-        "LAID",
-        "LARD",
-        "YARD"
+        "RESTA",
+        "RESTE",
+        "VESTE",
+        "VERTE",
+        "VERVE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MOTS",
-      "target": "NOIR",
+      "start": "BORNE",
+      "target": "JARRE",
       "solution": [
-        "MOTS",
-        "LOTS",
-        "LOIS",
-        "LOIR",
-        "NOIR"
+        "BORNE",
+        "MORNE",
+        "MARNE",
+        "MARRE",
+        "JARRE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "JOUE",
-      "target": "SAGE",
-      "solution": [
-        "JOUE",
-        "ROUE",
-        "ROSE",
-        "RASE",
-        "RAGE",
-        "SAGE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "JOURS",
-      "target": "JOUTE",
-      "solution": [
-        "JOURS",
-        "COURS",
-        "COUPS",
-        "COUPE",
-        "SOUPE",
-        "SOUTE",
-        "JOUTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "JOUIT",
-      "target": "VOYEZ",
-      "solution": [
-        "JOUIT",
-        "JOUET",
-        "JOUER",
-        "NOUER",
-        "NOTER",
-        "VOTER",
-        "VOTEZ",
-        "VOYEZ"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "SORTIS",
-      "target": "TENTER",
-      "solution": [
-        "SORTIS",
-        "SORTES",
-        "PORTES",
-        "PERTES",
-        "PENTES",
-        "TENTES",
-        "TENTER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SOLE",
-      "target": "TRIE",
-      "solution": [
-        "SOLE",
-        "SALE",
-        "PALE",
-        "PAIE",
-        "PRIE",
-        "TRIE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "PART",
-      "target": "SOIR",
-      "solution": [
-        "PART",
-        "PORT",
-        "SORT",
-        "SOIT",
-        "SOIR"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FONDA",
-      "target": "RENIE",
-      "solution": [
-        "FONDA",
-        "FONDE",
-        "RONDE",
-        "RENDE",
-        "RENIE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CILS",
-      "target": "GALE",
-      "solution": [
-        "CILS",
-        "FILS",
-        "FILE",
-        "PILE",
-        "PALE",
-        "GALE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LOIR",
-      "target": "PIPE",
-      "solution": [
-        "LOIR",
-        "NOIR",
-        "NOIE",
-        "NOTE",
-        "POTE",
-        "POPE",
-        "PIPE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DOTE",
-      "target": "LEST",
-      "solution": [
-        "DOTE",
-        "VOTE",
-        "VOIE",
-        "VOIT",
-        "VONT",
-        "VENT",
-        "LENT",
-        "LEST"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "MORTS",
-      "target": "VIRER",
-      "solution": [
-        "MORTS",
-        "PORTS",
-        "PORES",
-        "PIRES",
-        "TIRES",
-        "TIRER",
-        "VIRER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BASES",
+      "start": "BAYER",
       "target": "TIGES",
       "solution": [
-        "BASES",
-        "CASES",
-        "CAGES",
+        "BAYER",
+        "PAYER",
+        "PAYES",
         "PAGES",
         "PIGES",
         "TIGES"
@@ -2814,39 +2859,301 @@
       "difficulty": 3
     },
     {
-      "start": "DATA",
-      "target": "PIRE",
+      "start": "FRITES",
+      "target": "SAUVEZ",
       "solution": [
-        "DATA",
-        "DATE",
-        "DITE",
-        "DIRE",
-        "PIRE"
+        "FRITES",
+        "FAITES",
+        "FAUTES",
+        "SAUTES",
+        "SAUTER",
+        "SAUVER",
+        "SAUVEZ"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FUIR",
+      "target": "JEAN",
+      "solution": [
+        "FUIR",
+        "FUIT",
+        "FAIT",
+        "FAUT",
+        "FAUX",
+        "FEUX",
+        "JEUX",
+        "JEUN",
+        "JEAN"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "IONS",
+      "target": "LONG",
+      "solution": [
+        "IONS",
+        "SONS",
+        "SANS",
+        "SANG",
+        "GANG",
+        "GONG",
+        "LONG"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LARVES",
+      "target": "RANGEZ",
+      "solution": [
+        "LARVES",
+        "LARGES",
+        "MARGES",
+        "MANGES",
+        "MANGEZ",
+        "RANGEZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SECS",
+      "target": "VOUS",
+      "solution": [
+        "SECS",
+        "SELS",
+        "SOLS",
+        "VOLS",
+        "VOUS"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "SAGE",
-      "target": "SONO",
+      "start": "DIRAS",
+      "target": "DUPER",
       "solution": [
-        "SAGE",
-        "SALE",
-        "SOLE",
-        "SOLO",
-        "SONO"
+        "DIRAS",
+        "DIRES",
+        "DURES",
+        "DUPES",
+        "DUPER"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MERS",
-      "target": "VOIX",
+      "start": "PIRES",
+      "target": "SUPER",
       "solution": [
-        "MERS",
-        "SERS",
+        "PIRES",
+        "DIRES",
+        "DURES",
+        "DUPES",
+        "DUPER",
+        "SUPER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CURES",
+      "target": "FIXER",
+      "solution": [
+        "CURES",
+        "PURES",
+        "PIRES",
+        "PILES",
+        "FILES",
+        "FIXES",
+        "FIXER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GROS",
+      "target": "VENT",
+      "solution": [
+        "GROS",
+        "GRIS",
+        "BRIS",
+        "BOIS",
+        "VOIS",
+        "VOIT",
+        "VONT",
+        "VENT"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "LION",
+      "target": "MOTO",
+      "solution": [
+        "LION",
+        "LIEN",
+        "LIES",
+        "LITS",
+        "LOTS",
+        "MOTS",
+        "MOTO"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BARS",
+      "target": "SOIN",
+      "solution": [
+        "BARS",
+        "CARS",
+        "CORS",
         "SORS",
         "SOIS",
+        "SOIN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FILM",
+      "target": "PICS",
+      "solution": [
+        "FILM",
+        "FILS",
+        "FINS",
+        "PINS",
+        "PICS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PONTE",
+      "target": "VERTS",
+      "solution": [
+        "PONTE",
+        "PENTE",
+        "VENTE",
+        "VERTE",
+        "VERTS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CORPS",
+      "target": "FOLLE",
+      "solution": [
+        "CORPS",
+        "COUPS",
+        "COUPE",
+        "COULE",
+        "FOULE",
+        "FOLLE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LIEN",
+      "target": "SETS",
+      "solution": [
+        "LIEN",
+        "LIES",
+        "LITS",
+        "LOTS",
+        "MOTS",
+        "METS",
+        "SETS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "HERBE",
+      "target": "SABLE",
+      "solution": [
+        "HERBE",
+        "VERBE",
+        "VERGE",
+        "BERGE",
+        "BELGE",
+        "BELLE",
+        "SELLE",
+        "SALLE",
+        "SABLE"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "DARD",
+      "target": "ROSE",
+      "solution": [
+        "DARD",
+        "LARD",
+        "LAID",
+        "RAID",
+        "RAIE",
+        "RASE",
+        "ROSE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FERS",
+      "target": "SUIT",
+      "solution": [
+        "FERS",
+        "PERS",
+        "PURS",
+        "PUIS",
+        "SUIS",
+        "SUIT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HORS",
+      "target": "MENS",
+      "solution": [
+        "HORS",
+        "SORS",
+        "SERS",
+        "MERS",
+        "MENS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FOIS",
+      "target": "MESS",
+      "solution": [
+        "FOIS",
+        "MOIS",
+        "MOTS",
+        "METS",
+        "MESS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "MARK",
+      "target": "VOIX",
+      "solution": [
+        "MARK",
+        "MARS",
+        "MAIS",
+        "VAIS",
         "VOIS",
         "VOIX"
       ],
@@ -2854,803 +3161,2003 @@
       "difficulty": 3
     },
     {
-      "start": "GRAS",
-      "target": "KITS",
+      "start": "CONNU",
+      "target": "MAIRE",
       "solution": [
-        "GRAS",
-        "BRAS",
-        "BRIS",
-        "BOIS",
-        "BOTS",
-        "BITS",
-        "KITS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CHAT",
-      "target": "MAUX",
-      "solution": [
-        "CHAT",
-        "CHUT",
-        "CRUT",
-        "BRUT",
-        "BOUT",
-        "TOUT",
-        "TOUX",
-        "TAUX",
-        "MAUX"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "GAINS",
-      "target": "PURES",
-      "solution": [
-        "GAINS",
-        "PAINS",
-        "PAIES",
-        "PAGES",
-        "PIGES",
-        "PIRES",
-        "PURES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "RARE",
-      "target": "SOIS",
-      "solution": [
-        "RARE",
-        "GARE",
-        "GAIE",
-        "GAIS",
-        "SAIS",
-        "SOIS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MOINE",
-      "target": "SONNE",
-      "solution": [
-        "MOINE",
-        "MORNE",
-        "BORNE",
-        "BONNE",
-        "SONNE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "COLS",
-      "target": "FUIS",
-      "solution": [
-        "COLS",
-        "BOLS",
-        "BOIS",
-        "FOIS",
-        "FUIS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FORTS",
-      "target": "HAUTE",
-      "solution": [
-        "FORTS",
-        "SORTS",
-        "SORTE",
-        "SOUTE",
-        "SAUTE",
-        "HAUTE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LOIS",
-      "target": "RAGE",
-      "solution": [
-        "LOIS",
-        "BOIS",
-        "BRIS",
-        "BRIE",
-        "BAIE",
-        "RAIE",
-        "RAGE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "PASSEZ",
-      "target": "TEXTES",
-      "solution": [
-        "PASSEZ",
-        "CASSEZ",
-        "CASSES",
-        "CASTES",
-        "VASTES",
-        "VESTES",
-        "VENTES",
-        "TENTES",
-        "TEXTES"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "LOUPE",
-      "target": "MONTA",
-      "solution": [
-        "LOUPE",
-        "POUPE",
-        "POUCE",
-        "PONCE",
-        "PONTE",
-        "MONTE",
-        "MONTA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CORS",
-      "target": "FLOT",
-      "solution": [
-        "CORS",
-        "DORS",
-        "DORT",
-        "FORT",
-        "FOOT",
-        "FLOT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MARNE",
-      "target": "PACTE",
-      "solution": [
+        "CONNU",
+        "CONNE",
+        "CANNE",
+        "MANNE",
         "MARNE",
-        "MARIE",
-        "PARIE",
-        "PARTE",
-        "PACTE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GENDRE",
-      "target": "PERDUS",
-      "solution": [
-        "GENDRE",
-        "PENDRE",
-        "PERDRE",
-        "PERDUE",
-        "PERDUS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DOIS",
-      "target": "TANK",
-      "solution": [
-        "DOIS",
-        "DOIT",
-        "TOIT",
-        "TAIT",
-        "TANT",
-        "TANK"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CELLE",
-      "target": "SONGE",
-      "solution": [
-        "CELLE",
-        "COLLE",
-        "COULE",
-        "ROULE",
-        "ROUGE",
-        "RONGE",
-        "SONGE"
+        "MARRE",
+        "MAIRE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "LARGE",
-      "target": "RADIO",
+      "start": "LIGNE",
+      "target": "PERLE",
       "solution": [
-        "LARGE",
-        "MARGE",
-        "MARIE",
-        "MARIN",
-        "MATIN",
-        "PATIN",
-        "PATIO",
-        "RATIO",
-        "RADIO"
+        "LIGNE",
+        "SIGNE",
+        "SIGLE",
+        "AIGLE",
+        "AILLE",
+        "BILLE",
+        "BELLE",
+        "PELLE",
+        "PERLE"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "MODE",
-      "target": "RAMA",
+      "start": "AIDEZ",
+      "target": "RAGER",
       "solution": [
-        "MODE",
-        "CODE",
-        "COKE",
-        "CAKE",
-        "CAME",
-        "RAME",
-        "RAMA"
+        "AIDEZ",
+        "AIDES",
+        "RIDES",
+        "RITES",
+        "RATES",
+        "RATER",
+        "RAGER"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "CLIP",
-      "target": "FAIS",
+      "start": "AIMER",
+      "target": "FINIS",
       "solution": [
-        "CLIP",
-        "CLIN",
-        "COIN",
-        "FOIN",
-        "FOIS",
-        "FAIS"
+        "AIMER",
+        "AIMES",
+        "AILES",
+        "FILES",
+        "FINES",
+        "FINIS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "SETS",
-      "target": "SILO",
+      "start": "FILMS",
+      "target": "VIOLE",
       "solution": [
-        "SETS",
-        "SELS",
-        "SOLS",
-        "SOLO",
-        "SILO"
+        "FILMS",
+        "FILME",
+        "FILLE",
+        "VILLE",
+        "VIOLE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BURE",
-      "target": "MARK",
+      "start": "RAIDS",
+      "target": "VAINE",
       "solution": [
-        "BURE",
-        "PURE",
-        "PARE",
-        "MARE",
-        "MARK"
+        "RAIDS",
+        "RAIDE",
+        "LAIDE",
+        "LAINE",
+        "VAINE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "DOIS",
-      "target": "PAON",
+      "start": "GRUE",
+      "target": "POIS",
       "solution": [
-        "DOIS",
-        "MOIS",
-        "MAIS",
-        "MAIN",
-        "PAIN",
-        "PAON"
+        "GRUE",
+        "CRUE",
+        "CRIE",
+        "PRIE",
+        "PRIS",
+        "POIS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "RIEN",
-      "target": "SOIS",
+      "start": "FOLLE",
+      "target": "TERNE",
       "solution": [
-        "RIEN",
-        "LIEN",
-        "LIES",
-        "LITS",
-        "LOTS",
-        "LOIS",
-        "SOIS"
+        "FOLLE",
+        "FILLE",
+        "FILME",
+        "FIRME",
+        "FERME",
+        "TERME",
+        "TERNE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "PULL",
-      "target": "VINT",
-      "solution": [
-        "PULL",
-        "FULL",
-        "FUEL",
-        "DUEL",
-        "DUES",
-        "VUES",
-        "VIES",
-        "VINS",
-        "VINT"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "NAIN",
+      "start": "COIN",
       "target": "RUSH",
       "solution": [
-        "NAIN",
-        "BAIN",
-        "BAIE",
-        "RAIE",
-        "RASE",
+        "COIN",
+        "FOIN",
+        "FOIE",
+        "JOIE",
+        "JOUE",
+        "ROUE",
+        "ROSE",
         "RUSE",
         "RUSH"
       ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BOUT",
-      "target": "PRIX",
-      "solution": [
-        "BOUT",
-        "BOIT",
-        "BOIS",
-        "POIS",
-        "PRIS",
-        "PRIX"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CONNE",
-      "target": "ROUGE",
-      "solution": [
-        "CONNE",
-        "SONNE",
-        "SONGE",
-        "RONGE",
-        "ROUGE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DIRAS",
-      "target": "VIRER",
-      "solution": [
-        "DIRAS",
-        "DIRES",
-        "TIRES",
-        "TIRER",
-        "VIRER"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DURER",
-      "target": "RIDER",
-      "solution": [
-        "DURER",
-        "DURES",
-        "DIRES",
-        "RIRES",
-        "RIDES",
-        "RIDER"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "LARVE",
-      "target": "PARUS",
-      "solution": [
-        "LARVE",
-        "LARGE",
-        "MARGE",
-        "MARIE",
-        "PARIE",
-        "PARUE",
-        "PARUS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MIEN",
-      "target": "PEUT",
-      "solution": [
-        "MIEN",
-        "LIEN",
-        "LIES",
-        "VIES",
-        "VINS",
-        "VINT",
-        "VENT",
-        "VEUT",
-        "PEUT"
-      ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "LICE",
-      "target": "SOIT",
+      "start": "FONT",
+      "target": "TIRS",
       "solution": [
-        "LICE",
-        "VICE",
-        "VITE",
-        "VOTE",
-        "VOIE",
-        "SOIE",
-        "SOIT"
+        "FONT",
+        "DONT",
+        "DORT",
+        "DORA",
+        "DIRA",
+        "TIRA",
+        "TIRS"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "NOMS",
-      "target": "VAUX",
+      "start": "CRUT",
+      "target": "PAGE",
       "solution": [
-        "NOMS",
-        "NOUS",
-        "TOUS",
-        "TOUX",
-        "TAUX",
-        "VAUX"
+        "CRUT",
+        "CRUE",
+        "CRIE",
+        "PRIE",
+        "PAIE",
+        "PAGE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "FAUT",
-      "target": "FOIN",
+      "start": "MARC",
+      "target": "MINA",
       "solution": [
-        "FAUT",
-        "FAIT",
-        "FAIS",
-        "FOIS",
-        "FOIN"
+        "MARC",
+        "MARE",
+        "MIRE",
+        "MINE",
+        "MINA"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "BAIE",
-      "target": "VOIS",
+      "start": "FINE",
+      "target": "PAPE",
       "solution": [
-        "BAIE",
-        "GAIE",
-        "GAIS",
-        "VAIS",
-        "VOIS"
+        "FINE",
+        "FILE",
+        "PILE",
+        "PALE",
+        "PAPE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "FINS",
-      "target": "SELF",
+      "start": "CELA",
+      "target": "TELS",
       "solution": [
-        "FINS",
-        "FANS",
-        "SANS",
-        "SENS",
+        "CELA",
+        "COLA",
+        "COLS",
+        "SOLS",
         "SELS",
-        "SELF"
+        "TELS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "NOMS",
-      "target": "TACT",
+      "start": "PERD",
+      "target": "RITE",
       "solution": [
-        "NOMS",
-        "NOUS",
-        "TOUS",
-        "TOUT",
-        "TOIT",
-        "TAIT",
-        "TACT"
+        "PERD",
+        "PERS",
+        "PARS",
+        "PARE",
+        "RARE",
+        "RIRE",
+        "RITE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "DURA",
-      "target": "IRAI",
+      "start": "BAYER",
+      "target": "LOUER",
       "solution": [
-        "DURA",
-        "DURS",
-        "PURS",
-        "PUIS",
-        "PRIS",
-        "IRIS",
-        "IRAS",
-        "IRAI"
+        "BAYER",
+        "RAYER",
+        "RATER",
+        "DATER",
+        "DOTER",
+        "NOTER",
+        "NOUER",
+        "LOUER"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "FAUTE",
-      "target": "VERRA",
+      "start": "BULLE",
+      "target": "VOTRE",
       "solution": [
-        "FAUTE",
-        "FASTE",
-        "VASTE",
-        "VESTE",
+        "BULLE",
+        "TULLE",
+        "TUILE",
+        "TOILE",
+        "VOILE",
+        "VOIRE",
+        "VOTRE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PUCES",
+      "target": "SORTI",
+      "solution": [
+        "PUCES",
+        "PURES",
+        "PORES",
+        "PORTS",
+        "SORTS",
+        "SORTI"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BULLE",
+      "target": "TAULE",
+      "solution": [
+        "BULLE",
+        "BALLE",
+        "SALLE",
+        "SAULE",
+        "TAULE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PERDS",
+      "target": "VENTE",
+      "solution": [
+        "PERDS",
+        "PERDE",
+        "PERTE",
         "VERTE",
-        "VERRE",
-        "VERRA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MEUTE",
-      "target": "VERSE",
-      "solution": [
-        "MEUTE",
-        "MEULE",
-        "MERLE",
-        "PERLE",
-        "PERSE",
-        "VERSE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BAIES",
-      "target": "PIRES",
-      "solution": [
-        "BAIES",
-        "PAIES",
-        "PAGES",
-        "PIGES",
-        "PIRES"
+        "VENTE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "GRIS",
-      "target": "RAME",
+      "start": "DALLE",
+      "target": "HUILE",
       "solution": [
-        "GRIS",
-        "GAIS",
-        "GAIE",
-        "RAIE",
-        "RAME"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MARGE",
-      "target": "RACES",
-      "solution": [
-        "MARGE",
-        "MARIE",
-        "MARIS",
-        "MARES",
-        "RARES",
-        "RACES"
+        "DALLE",
+        "BALLE",
+        "BULLE",
+        "TULLE",
+        "TUILE",
+        "HUILE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "HEIN",
-      "target": "SALI",
+      "start": "CHUT",
+      "target": "JOIE",
       "solution": [
-        "HEIN",
-        "SEIN",
-        "SOIN",
-        "SOIE",
-        "SOLE",
-        "SALE",
-        "SALI"
+        "CHUT",
+        "CRUT",
+        "BRUT",
+        "BOUT",
+        "BOUE",
+        "JOUE",
+        "JOIE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "CERF",
-      "target": "TOUS",
+      "start": "PENDRE",
+      "target": "SOURCE",
       "solution": [
-        "CERF",
-        "NERF",
-        "NEUF",
-        "VEUF",
-        "VEUX",
-        "DEUX",
-        "DOUX",
-        "TOUX",
-        "TOUS"
+        "PENDRE",
+        "FENDRE",
+        "FONDRE",
+        "FOUDRE",
+        "FOURRE",
+        "BOURRE",
+        "BOURDE",
+        "SOURDE",
+        "SOURCE"
       ],
       "steps": 8,
       "difficulty": 5
     },
     {
-      "start": "SUIS",
-      "target": "VIVE",
+      "start": "LINGE",
+      "target": "PONCE",
       "solution": [
-        "SUIS",
-        "PUIS",
-        "PURS",
-        "PURE",
-        "PIRE",
-        "VIRE",
-        "VIVE"
+        "LINGE",
+        "SINGE",
+        "SONGE",
+        "SONDE",
+        "FONDE",
+        "FONCE",
+        "PONCE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "PAPA",
-      "target": "SENS",
+      "start": "REIN",
+      "target": "SELS",
       "solution": [
-        "PAPA",
-        "PARA",
-        "PARS",
-        "PERS",
-        "SERS",
-        "SENS"
+        "REIN",
+        "SEIN",
+        "SOIN",
+        "SOIS",
+        "SOLS",
+        "SELS"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "RAME",
+      "start": "NAIN",
+      "target": "SOLE",
+      "solution": [
+        "NAIN",
+        "SAIN",
+        "SOIN",
+        "SOIE",
+        "SOLE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BILE",
+      "target": "COLS",
+      "solution": [
+        "BILE",
+        "FILE",
+        "FILS",
+        "CILS",
+        "COLS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PARLES",
+      "target": "VERGER",
+      "solution": [
+        "PARLES",
+        "PERLES",
+        "PERTES",
+        "VERTES",
+        "VERGES",
+        "VERGER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "HORDE",
+      "target": "VARIE",
+      "solution": [
+        "HORDE",
+        "BORDE",
+        "BORNE",
+        "MORNE",
+        "MARNE",
+        "MARIE",
+        "VARIE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FAUX",
+      "target": "PURE",
+      "solution": [
+        "FAUX",
+        "FAUT",
+        "HAUT",
+        "HAIT",
+        "HAIE",
+        "PAIE",
+        "PARE",
+        "PURE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BOIRE",
+      "target": "PORTA",
+      "solution": [
+        "BOIRE",
+        "BOITE",
+        "BOTTE",
+        "MOTTE",
+        "MORTE",
+        "PORTE",
+        "PORTA"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "NAIN",
+      "target": "POTS",
+      "solution": [
+        "NAIN",
+        "MAIN",
+        "MAIS",
+        "MOIS",
+        "POIS",
+        "POTS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "NONNE",
+      "target": "VAINE",
+      "solution": [
+        "NONNE",
+        "CONNE",
+        "CANNE",
+        "VANNE",
+        "VAINE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DURS",
+      "target": "MENT",
+      "solution": [
+        "DURS",
+        "MURS",
+        "MERS",
+        "MENS",
+        "MENT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FONCE",
+      "target": "MEULE",
+      "solution": [
+        "FONCE",
+        "PONCE",
+        "POUCE",
+        "POULE",
+        "MOULE",
+        "MEULE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "TANT",
+      "target": "TRIE",
+      "solution": [
+        "TANT",
+        "TAIT",
+        "FAIT",
+        "FRIT",
+        "PRIT",
+        "PRIE",
+        "TRIE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CONNU",
+      "target": "LARME",
+      "solution": [
+        "CONNU",
+        "CONNE",
+        "SONNE",
+        "SONGE",
+        "LONGE",
+        "LANGE",
+        "LARGE",
+        "LARME"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "MARKS",
+      "target": "RANGS",
+      "solution": [
+        "MARKS",
+        "MARIS",
+        "MARIE",
+        "MANIE",
+        "MANGE",
+        "RANGE",
+        "RANGS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BORD",
+      "target": "BRIN",
+      "solution": [
+        "BORD",
+        "BOND",
+        "BONS",
+        "BOIS",
+        "BRIS",
+        "BRIN"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "VEUT",
+      "target": "VOIR",
+      "solution": [
+        "VEUT",
+        "VENT",
+        "VONT",
+        "VOIT",
+        "VOIR"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FARD",
+      "target": "HAIT",
+      "solution": [
+        "FARD",
+        "LARD",
+        "LAID",
+        "LAIT",
+        "HAIT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "PONT",
+      "target": "SALA",
+      "solution": [
+        "PONT",
+        "SONT",
+        "SONS",
+        "SANS",
+        "SANA",
+        "SALA"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BRINS",
+      "target": "MATER",
+      "solution": [
+        "BRINS",
+        "BAINS",
+        "BAIES",
+        "RAIES",
+        "RATES",
+        "RATER",
+        "MATER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BALLE",
+      "target": "SECTE",
+      "solution": [
+        "BALLE",
+        "HALLE",
+        "HALTE",
+        "HANTE",
+        "TANTE",
+        "TENTE",
+        "SENTE",
+        "SECTE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "BARGE",
+      "target": "BOUGE",
+      "solution": [
+        "BARGE",
+        "LARGE",
+        "LANGE",
+        "RANGE",
+        "RONGE",
+        "ROUGE",
+        "BOUGE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "PAPES",
+      "target": "VIDES",
+      "solution": [
+        "PAPES",
+        "PIPES",
+        "PILES",
+        "AILES",
+        "AIDES",
+        "VIDES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GALE",
+      "target": "POTE",
+      "solution": [
+        "GALE",
+        "PALE",
+        "PAPE",
+        "POPE",
+        "POTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "AINE",
+      "target": "OIES",
+      "solution": [
+        "AINE",
+        "AIRE",
+        "AIRS",
+        "AIES",
+        "OIES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BRUN",
+      "target": "LOBE",
+      "solution": [
+        "BRUN",
+        "BRUT",
+        "BOUT",
+        "BOUE",
+        "LOUE",
+        "LOBE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "AIMEZ",
+      "target": "MIXER",
+      "solution": [
+        "AIMEZ",
+        "AIDEZ",
+        "AIDER",
+        "VIDER",
+        "VISER",
+        "MISER",
+        "MIXER"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "RAMA",
+      "target": "TOUT",
+      "solution": [
+        "RAMA",
+        "RAME",
+        "RAIE",
+        "HAIE",
+        "HAIT",
+        "TAIT",
+        "TOIT",
+        "TOUT"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "CONTINU",
+      "target": "SENTANT",
+      "solution": [
+        "CONTINU",
+        "CONTENU",
+        "CONTENT",
+        "MONTENT",
+        "MENTENT",
+        "SENTENT",
+        "SENTANT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "SEULE",
+      "target": "VALSE",
+      "solution": [
+        "SEULE",
+        "SAULE",
+        "SALLE",
+        "SALUE",
+        "VALUE",
+        "VALSE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DORA",
+      "target": "FANS",
+      "solution": [
+        "DORA",
+        "DORS",
+        "DONS",
+        "DANS",
+        "FANS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DISES",
+      "target": "HAIES",
+      "solution": [
+        "DISES",
+        "BISES",
+        "BASES",
+        "BAIES",
+        "HAIES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BORDS",
+      "target": "MARIE",
+      "solution": [
+        "BORDS",
+        "BORDE",
+        "BORNE",
+        "MORNE",
+        "MARNE",
+        "MARIE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GAIN",
+      "target": "JOUA",
+      "solution": [
+        "GAIN",
+        "SAIN",
+        "SOIN",
+        "SOIE",
+        "JOIE",
+        "JOUE",
+        "JOUA"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LUTTE",
+      "target": "MARIS",
+      "solution": [
+        "LUTTE",
+        "BUTTE",
+        "BATTE",
+        "PATTE",
+        "PARTE",
+        "PARIE",
+        "MARIE",
+        "MARIS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "DUPER",
+      "target": "POSEZ",
+      "solution": [
+        "DUPER",
+        "DURER",
+        "DURES",
+        "PURES",
+        "PORES",
+        "POSES",
+        "POSEZ"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CARPE",
+      "target": "HALTE",
+      "solution": [
+        "CARPE",
+        "CARTE",
+        "TARTE",
+        "TANTE",
+        "HANTE",
+        "HALTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "COTE",
+      "target": "PAIE",
+      "solution": [
+        "COTE",
+        "POTE",
+        "POPE",
+        "PAPE",
+        "PAIE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FASTE",
+      "target": "SUIVE",
+      "solution": [
+        "FASTE",
+        "FAITE",
+        "FUITE",
+        "SUITE",
+        "SUIVE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CAVE",
+      "target": "COQS",
+      "solution": [
+        "CAVE",
+        "CAPE",
+        "CAPS",
+        "CARS",
+        "CORS",
+        "COQS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "RAID",
+      "target": "VEUT",
+      "solution": [
+        "RAID",
+        "LAID",
+        "LAIT",
+        "FAIT",
+        "FAUT",
+        "VAUT",
+        "VEUT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "JETS",
+      "target": "VAUX",
+      "solution": [
+        "JETS",
+        "METS",
+        "MOTS",
+        "MOUS",
+        "TOUS",
+        "TOUX",
+        "TAUX",
+        "VAUX"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "CLAIRS",
+      "target": "PLATES",
+      "solution": [
+        "CLAIRS",
+        "CLAIRE",
+        "PLAIRE",
+        "PLAINE",
+        "PLAINS",
+        "PLAIES",
+        "PLATES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DIRAS",
+      "target": "RATEZ",
+      "solution": [
+        "DIRAS",
+        "DIRES",
+        "RIRES",
+        "RARES",
+        "RATES",
+        "RATEZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "GONG",
+      "target": "TINT",
+      "solution": [
+        "GONG",
+        "GANG",
+        "GANT",
+        "TANT",
+        "TINT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BOXE",
+      "target": "NOIR",
+      "solution": [
+        "BOXE",
+        "BOUE",
+        "NOUE",
+        "NOIE",
+        "NOIR"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DONNA",
+      "target": "TORSE",
+      "solution": [
+        "DONNA",
+        "DONNE",
+        "CONNE",
+        "CORNE",
+        "CORSE",
+        "TORSE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CURE",
+      "target": "FEND",
+      "solution": [
+        "CURE",
+        "PURE",
+        "PURS",
+        "PERS",
+        "PERD",
+        "PEND",
+        "FEND"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LOUER",
+      "target": "PORTE",
+      "solution": [
+        "LOUER",
+        "NOUER",
+        "NOTER",
+        "NOTES",
+        "POTES",
+        "PORES",
+        "PORTS",
+        "PORTE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "GONG",
+      "target": "LOIS",
+      "solution": [
+        "GONG",
+        "GANG",
+        "SANG",
+        "SANS",
+        "SONS",
+        "SOIS",
+        "LOIS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MORSE",
+      "target": "VERTU",
+      "solution": [
+        "MORSE",
+        "MORTE",
+        "PORTE",
+        "PERTE",
+        "VERTE",
+        "VERTU"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "AUNE",
+      "target": "DORS",
+      "solution": [
+        "AUNE",
+        "DUNE",
+        "DURE",
+        "DURS",
+        "DORS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "ROBES",
+      "target": "VOTES",
+      "solution": [
+        "ROBES",
+        "ROSES",
+        "POSES",
+        "POTES",
+        "VOTES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "AIDES",
+      "target": "SAGES",
+      "solution": [
+        "AIDES",
+        "AILES",
+        "PILES",
+        "PIGES",
+        "PAGES",
+        "SAGES"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PARTS",
+      "target": "PUNIE",
+      "solution": [
+        "PARTS",
+        "PARIS",
+        "MARIS",
+        "MARIE",
+        "MANIE",
+        "MUNIE",
+        "PUNIE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "POTES",
+      "target": "TEXTE",
+      "solution": [
+        "POTES",
+        "PORES",
+        "PORTS",
+        "PONTS",
+        "PONTE",
+        "PENTE",
+        "TENTE",
+        "TEXTE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "METTE",
+      "target": "RENDU",
+      "solution": [
+        "METTE",
+        "MOTTE",
+        "MONTE",
+        "MONDE",
+        "RONDE",
+        "RENDE",
+        "RENDU"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GAIN",
+      "target": "ROUE",
+      "solution": [
+        "GAIN",
+        "GAIE",
+        "RAIE",
+        "RASE",
+        "ROSE",
+        "ROUE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FAIRE",
+      "target": "VANTE",
+      "solution": [
+        "FAIRE",
+        "FAITE",
+        "FASTE",
+        "VASTE",
+        "VANTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "AIMER",
+      "target": "DURES",
+      "solution": [
+        "AIMER",
+        "AIMES",
+        "AIRES",
+        "DIRES",
+        "DURES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BAIES",
+      "target": "MIXER",
+      "solution": [
+        "BAIES",
+        "BASES",
+        "BISES",
+        "MISES",
+        "MISER",
+        "MIXER"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "DISE",
+      "target": "JOLI",
+      "solution": [
+        "DISE",
+        "DOSE",
+        "ROSE",
+        "ROUE",
+        "JOUE",
+        "JOUI",
+        "JOLI"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FAUX",
+      "target": "PIRE",
+      "solution": [
+        "FAUX",
+        "FAUT",
+        "HAUT",
+        "HAIT",
+        "HAIE",
+        "PAIE",
+        "PARE",
+        "PIRE"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "CASTES",
+      "target": "POSTEZ",
+      "solution": [
+        "CASTES",
+        "CARTES",
+        "CERTES",
+        "PERTES",
+        "PORTES",
+        "POSTES",
+        "POSTEZ"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FINS",
+      "target": "OSEZ",
+      "solution": [
+        "FINS",
+        "VINS",
+        "VIES",
+        "OIES",
+        "OSES",
+        "OSEZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "MONTA",
+      "target": "VANTE",
+      "solution": [
+        "MONTA",
+        "MONTE",
+        "HONTE",
+        "HANTE",
+        "VANTE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FOIS",
+      "target": "JOUG",
+      "solution": [
+        "FOIS",
+        "FOUS",
+        "FOUR",
+        "JOUR",
+        "JOUG"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "GERBE",
+      "target": "PENSA",
+      "solution": [
+        "GERBE",
+        "VERBE",
+        "VERSE",
+        "PERSE",
+        "PENSE",
+        "PENSA"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "POUCE",
+      "target": "TOITS",
+      "solution": [
+        "POUCE",
+        "PONCE",
+        "PONTE",
+        "PORTE",
+        "PORTS",
+        "TORTS",
+        "TOITS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "MARES",
+      "target": "VOLET",
+      "solution": [
+        "MARES",
+        "RARES",
+        "RATES",
+        "DATES",
+        "DATER",
+        "DOTER",
+        "VOTER",
+        "VOLER",
+        "VOLET"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "FLOU",
+      "target": "SOIN",
+      "solution": [
+        "FLOU",
+        "FLOT",
+        "FOOT",
+        "FONT",
+        "SONT",
+        "SOIT",
+        "SOIN"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "FOIS",
+      "target": "RARE",
+      "solution": [
+        "FOIS",
+        "MOIS",
+        "MAIS",
+        "MARS",
+        "MARE",
+        "RARE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SENTI",
+      "target": "TENUS",
+      "solution": [
+        "SENTI",
+        "SENTE",
+        "TENTE",
+        "TENUE",
+        "TENUS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FILES",
+      "target": "POTES",
+      "solution": [
+        "FILES",
+        "PILES",
+        "PIRES",
+        "PORES",
+        "POTES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DORMI",
+      "target": "POMPE",
+      "solution": [
+        "DORMI",
+        "DORME",
+        "NORME",
+        "NOMME",
+        "POMME",
+        "POMPE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "CUIT",
+      "target": "PAYS",
+      "solution": [
+        "CUIT",
+        "FUIT",
+        "FAIT",
+        "FAIS",
+        "FANS",
+        "PANS",
+        "PAYS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "NETS",
+      "target": "QUEL",
+      "solution": [
+        "NETS",
+        "METS",
+        "MERS",
+        "MURS",
+        "DURS",
+        "DUES",
+        "DUEL",
+        "QUEL"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "MONDE",
+      "target": "TERME",
+      "solution": [
+        "MONDE",
+        "FONDE",
+        "FONCE",
+        "FORCE",
+        "FORME",
+        "FERME",
+        "TERME"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CHAUX",
+      "target": "TROIS",
+      "solution": [
+        "CHAUX",
+        "CHOUX",
+        "CHOIX",
+        "CROIX",
+        "CROIS",
+        "TROIS"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "OIES",
+      "target": "VENT",
+      "solution": [
+        "OIES",
+        "VIES",
+        "VINS",
+        "VINT",
+        "VENT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "METTE",
+      "target": "ROULE",
+      "solution": [
+        "METTE",
+        "MEUTE",
+        "MEULE",
+        "MOULE",
+        "ROULE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CILS",
+      "target": "PONT",
+      "solution": [
+        "CILS",
+        "COLS",
+        "SOLS",
+        "SONS",
+        "SONT",
+        "PONT"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PIPER",
+      "target": "SAINT",
+      "solution": [
+        "PIPER",
+        "PIPES",
+        "PAPES",
+        "PAIES",
+        "PAINS",
+        "SAINS",
+        "SAINT"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "BEIGE",
+      "target": "VOILA",
+      "solution": [
+        "BEIGE",
+        "BELGE",
+        "BELLE",
+        "TELLE",
+        "TULLE",
+        "TUILE",
+        "TOILE",
+        "VOILE",
+        "VOILA"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "BOXE",
+      "target": "VISA",
+      "solution": [
+        "BOXE",
+        "BOUE",
+        "VOUE",
+        "VOTE",
+        "VITE",
+        "VISE",
+        "VISA"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DURES",
+      "target": "PONTE",
+      "solution": [
+        "DURES",
+        "PURES",
+        "PORES",
+        "PORTS",
+        "PONTS",
+        "PONTE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LAME",
+      "target": "VIVE",
+      "solution": [
+        "LAME",
+        "RAME",
+        "RIME",
+        "RIVE",
+        "VIVE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "CERTES",
+      "target": "SELLES",
+      "solution": [
+        "CERTES",
+        "PERTES",
+        "PERLES",
+        "PELLES",
+        "SELLES"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BORNE",
+      "target": "FEMME",
+      "solution": [
+        "BORNE",
+        "BERNE",
+        "TERNE",
+        "TERME",
+        "FERME",
+        "FEMME"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "BOXE",
+      "target": "PORC",
+      "solution": [
+        "BOXE",
+        "BOUE",
+        "BOUT",
+        "TOUT",
+        "TORT",
+        "PORT",
+        "PORC"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "REMIT",
+      "target": "VENTS",
+      "solution": [
+        "REMIT",
+        "REMIS",
+        "RELIS",
+        "RELIE",
+        "RENIE",
+        "RENTE",
+        "VENTE",
+        "VENTS"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "COUPEZ",
+      "target": "RONDES",
+      "solution": [
+        "COUPEZ",
+        "COUPER",
+        "SOUPER",
+        "SOUDER",
+        "SONDER",
+        "SONDES",
+        "RONDES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DUPE",
+      "target": "GAIE",
+      "solution": [
+        "DUPE",
+        "DOPE",
+        "POPE",
+        "PAPE",
+        "PAIE",
+        "GAIE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "AIME",
+      "target": "DURS",
+      "solution": [
+        "AIME",
+        "AIRE",
+        "DIRE",
+        "DURE",
+        "DURS"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "BUIS",
+      "target": "SORT",
+      "solution": [
+        "BUIS",
+        "SUIS",
+        "SOIS",
+        "SORS",
+        "SORT"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "JETA",
+      "target": "LOTO",
+      "solution": [
+        "JETA",
+        "JETS",
+        "METS",
+        "MOTS",
+        "LOTS",
+        "LOTO"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "SUITE",
+      "target": "VOTRE",
+      "solution": [
+        "SUITE",
+        "CUITE",
+        "CUIRE",
+        "NUIRE",
+        "NOIRE",
+        "VOIRE",
+        "VOTRE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "GAGES",
+      "target": "PATIO",
+      "solution": [
+        "GAGES",
+        "MAGES",
+        "MARES",
+        "MARIS",
+        "MARIN",
+        "MATIN",
+        "PATIN",
+        "PATIO"
+      ],
+      "steps": 7,
+      "difficulty": 5
+    },
+    {
+      "start": "LASER",
+      "target": "VOTES",
+      "solution": [
+        "LASER",
+        "RASER",
+        "RATER",
+        "DATER",
+        "DOTER",
+        "VOTER",
+        "VOTES"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CRIS",
+      "target": "RASE",
+      "solution": [
+        "CRIS",
+        "BRIS",
+        "BRIE",
+        "BAIE",
+        "RAIE",
+        "RASE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "PAIE",
       "target": "SISE",
       "solution": [
-        "RAME",
-        "LAME",
-        "LIME",
-        "LISE",
+        "PAIE",
+        "BAIE",
+        "BASE",
+        "BISE",
         "SISE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "CUITS",
-      "target": "FASTE",
+      "start": "DOIS",
+      "target": "MORD",
       "solution": [
-        "CUITS",
-        "CUITE",
-        "FUITE",
-        "FAITE",
-        "FASTE"
+        "DOIS",
+        "DORS",
+        "DORT",
+        "MORT",
+        "MORD"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "CAUSA",
-      "target": "HISSE",
+      "start": "IRAS",
+      "target": "VOIX",
       "solution": [
-        "CAUSA",
-        "CAUSE",
-        "CASSE",
-        "LASSE",
-        "LISSE",
-        "HISSE"
+        "IRAS",
+        "BRAS",
+        "BRIS",
+        "BOIS",
+        "VOIS",
+        "VOIX"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CRUE",
-      "target": "POUX",
+      "start": "MUSE",
+      "target": "PEUX",
       "solution": [
-        "CRUE",
-        "CRUT",
-        "BRUT",
-        "BOUT",
-        "TOUT",
-        "TOUX",
-        "POUX"
+        "MUSE",
+        "RUSE",
+        "ROSE",
+        "ROUE",
+        "ROUX",
+        "POUX",
+        "PEUX"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FIRME",
-      "target": "RENDU",
+      "start": "HAIE",
+      "target": "SLIP",
       "solution": [
-        "FIRME",
-        "FORME",
-        "FORCE",
-        "FONCE",
-        "FONDE",
-        "RONDE",
-        "RENDE",
-        "RENDU"
+        "HAIE",
+        "BAIE",
+        "BAIN",
+        "SAIN",
+        "SOIN",
+        "COIN",
+        "CLIN",
+        "CLIP",
+        "SLIP"
+      ],
+      "steps": 8,
+      "difficulty": 5
+    },
+    {
+      "start": "CYGNE",
+      "target": "POUPE",
+      "solution": [
+        "CYGNE",
+        "COGNE",
+        "CORNE",
+        "CORDE",
+        "COUDE",
+        "COUPE",
+        "POUPE"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "LIEN",
+      "target": "SUEZ",
+      "solution": [
+        "LIEN",
+        "LIES",
+        "LUES",
+        "TUES",
+        "TUEZ",
+        "SUEZ"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "LOUCHE",
+      "target": "PERCHE",
+      "solution": [
+        "LOUCHE",
+        "TOUCHE",
+        "TORCHE",
+        "PORCHE",
+        "PERCHE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "FAITE",
+      "target": "GAULE",
+      "solution": [
+        "FAITE",
+        "FAUTE",
+        "SAUTE",
+        "SAULE",
+        "GAULE"
+      ],
+      "steps": 4,
+      "difficulty": 2
+    },
+    {
+      "start": "DALLE",
+      "target": "NEIGE",
+      "solution": [
+        "DALLE",
+        "BALLE",
+        "BELLE",
+        "BELGE",
+        "BEIGE",
+        "NEIGE"
+      ],
+      "steps": 5,
+      "difficulty": 3
+    },
+    {
+      "start": "FORTS",
+      "target": "HAUTS",
+      "solution": [
+        "FORTS",
+        "SORTS",
+        "SORTE",
+        "SOUTE",
+        "SAUTE",
+        "HAUTE",
+        "HAUTS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "DONNA",
+      "target": "PATTE",
+      "solution": [
+        "DONNA",
+        "DONNE",
+        "CONNE",
+        "CONTE",
+        "PONTE",
+        "PORTE",
+        "PARTE",
+        "PATTE"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "CARTE",
-      "target": "SOLDE",
+      "start": "BASSE",
+      "target": "VARIE",
       "solution": [
+        "BASSE",
+        "CASSE",
+        "CASTE",
         "CARTE",
         "PARTE",
-        "PORTE",
-        "SORTE",
-        "SOUTE",
-        "SOUDE",
-        "SOLDE"
+        "PARIE",
+        "VARIE"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "GESTES",
-      "target": "MASSES",
+      "start": "MINES",
+      "target": "VIVES",
       "solution": [
-        "GESTES",
-        "VESTES",
-        "VASTES",
-        "CASTES",
-        "CASSES",
-        "MASSES"
+        "MINES",
+        "MILES",
+        "AILES",
+        "AIDES",
+        "VIDES",
+        "VIVES"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "FILS",
-      "target": "NUES",
+      "start": "LIVRET",
+      "target": "TIGRES",
       "solution": [
-        "FILS",
-        "CILS",
-        "CULS",
-        "NULS",
-        "NUES"
+        "LIVRET",
+        "LIVRES",
+        "LITRES",
+        "TITRES",
+        "TIGRES"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "ROUE",
-      "target": "VEUX",
+      "start": "AIDER",
+      "target": "FIXES",
       "solution": [
-        "ROUE",
-        "ROUX",
-        "DOUX",
-        "DEUX",
-        "VEUX"
+        "AIDER",
+        "AIDES",
+        "AILES",
+        "FILES",
+        "FIXES"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MILE",
+      "start": "MISE",
       "target": "SANS",
       "solution": [
-        "MILE",
-        "FILE",
+        "MISE",
+        "MINE",
         "FINE",
         "FINS",
         "FANS",
@@ -3660,1458 +5167,90 @@
       "difficulty": 3
     },
     {
-      "start": "RIME",
-      "target": "VINT",
-      "solution": [
-        "RIME",
-        "AIME",
-        "AINE",
-        "FINE",
-        "FINS",
-        "VINS",
-        "VINT"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "NETTE",
-      "target": "POMPE",
-      "solution": [
-        "NETTE",
-        "METTE",
-        "MEUTE",
-        "MEULE",
-        "MOULE",
-        "POULE",
-        "POUPE",
-        "POMPE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "COUPE",
-      "target": "PESTE",
-      "solution": [
-        "COUPE",
-        "POUPE",
-        "POUCE",
-        "PONCE",
-        "PONTE",
-        "PENTE",
-        "PESTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DOSES",
-      "target": "FILET",
-      "solution": [
-        "DOSES",
-        "DISES",
-        "MISES",
-        "MILES",
-        "FILES",
-        "FILET"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CAPTE",
-      "target": "FAUNE",
-      "solution": [
-        "CAPTE",
-        "CASTE",
-        "FASTE",
-        "FAUTE",
-        "FAUNE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FAIM",
-      "target": "POTS",
-      "solution": [
-        "FAIM",
-        "FAIS",
-        "FOIS",
-        "POIS",
-        "POTS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BASSES",
-      "target": "HISSER",
-      "solution": [
-        "BASSES",
-        "CASSES",
-        "CASSER",
-        "LASSER",
-        "LISSER",
-        "HISSER"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FINE",
-      "target": "TANK",
-      "solution": [
-        "FINE",
-        "FINS",
-        "VINS",
-        "VINT",
-        "TINT",
-        "TANT",
-        "TANK"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BASSE",
-      "target": "TENUS",
-      "solution": [
-        "BASSE",
-        "CASSE",
-        "CASTE",
-        "VASTE",
-        "VESTE",
-        "VENTE",
-        "TENTE",
-        "TENUE",
-        "TENUS"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "FRITE",
-      "target": "SELLE",
-      "solution": [
-        "FRITE",
-        "FAITE",
-        "FAUTE",
-        "SAUTE",
-        "SAULE",
-        "SEULE",
-        "SELLE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BUTE",
-      "target": "GROS",
-      "solution": [
-        "BUTE",
-        "BUTS",
-        "BUIS",
-        "BRIS",
-        "GRIS",
-        "GROS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DONS",
-      "target": "JOIE",
-      "solution": [
-        "DONS",
-        "SONS",
-        "SOIS",
-        "SOIE",
-        "JOIE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LISE",
-      "target": "POPE",
-      "solution": [
-        "LISE",
-        "DISE",
-        "DOSE",
-        "POSE",
-        "POPE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RITES",
-      "target": "SAINS",
-      "solution": [
-        "RITES",
-        "RATES",
-        "RAIES",
-        "BAIES",
-        "BAINS",
-        "SAINS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BADGE",
-      "target": "MALLE",
-      "solution": [
-        "BADGE",
-        "BARGE",
-        "BERGE",
-        "BELGE",
-        "BELLE",
-        "BALLE",
-        "MALLE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "LEUR",
-      "target": "MUSE",
-      "solution": [
-        "LEUR",
-        "PEUR",
-        "POUR",
-        "JOUR",
-        "JOUE",
-        "ROUE",
-        "ROSE",
-        "RUSE",
-        "MUSE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "MAIN",
-      "target": "RING",
-      "solution": [
-        "MAIN",
-        "SAIN",
-        "SAIS",
-        "SANS",
-        "SANG",
-        "RANG",
-        "RING"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DUES",
-      "target": "KART",
-      "solution": [
-        "DUES",
-        "DURS",
-        "PURS",
-        "PARS",
-        "PART",
-        "KART"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BOLS",
-      "target": "IBIS",
-      "solution": [
-        "BOLS",
-        "BOIS",
-        "BRIS",
-        "IRIS",
-        "IBIS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FORT",
-      "target": "PANS",
-      "solution": [
-        "FORT",
-        "PORT",
-        "PART",
-        "PARS",
-        "PANS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BUTS",
-      "target": "COIN",
-      "solution": [
-        "BUTS",
-        "BOTS",
-        "BOIS",
-        "FOIS",
-        "FOIN",
-        "COIN"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MORTE",
-      "target": "REINS",
-      "solution": [
-        "MORTE",
-        "MORNE",
-        "MOINE",
-        "MOINS",
-        "SOINS",
-        "SEINS",
-        "REINS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "GAINS",
-      "target": "VOILA",
-      "solution": [
-        "GAINS",
-        "PAINS",
-        "PAIRS",
-        "PAIRE",
-        "POIRE",
-        "VOIRE",
-        "VOILE",
-        "VOILA"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "RANCE",
-      "target": "VENTE",
-      "solution": [
-        "RANCE",
-        "RANGE",
-        "MANGE",
-        "MANNE",
-        "VANNE",
-        "VANTE",
-        "VENTE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BACS",
-      "target": "SITE",
-      "solution": [
-        "BACS",
-        "BATS",
-        "RATS",
-        "RATE",
-        "RITE",
-        "SITE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BATS",
-      "target": "RAMA",
-      "solution": [
-        "BATS",
-        "RATS",
-        "RATE",
-        "RAME",
-        "RAMA"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GOMME",
-      "target": "SOUPE",
-      "solution": [
-        "GOMME",
-        "POMME",
-        "POMPE",
-        "POUPE",
-        "SOUPE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "CASSE",
-      "target": "PONTE",
-      "solution": [
-        "CASSE",
-        "CASTE",
-        "CARTE",
-        "PARTE",
-        "PORTE",
-        "PONTE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MATE",
-      "target": "PLUS",
-      "solution": [
-        "MATE",
-        "RATE",
-        "RAIE",
-        "PAIE",
-        "PLIE",
-        "PLIS",
-        "PLUS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BORDE",
-      "target": "NOIRS",
-      "solution": [
-        "BORDE",
-        "BORNE",
-        "MORNE",
-        "MOINE",
-        "MOINS",
-        "SOINS",
-        "SOIRS",
-        "NOIRS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "TAIT",
-      "target": "VIRE",
-      "solution": [
-        "TAIT",
-        "HAIT",
-        "HAIE",
-        "PAIE",
-        "PARE",
-        "PIRE",
-        "VIRE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FASTE",
-      "target": "VEUVE",
-      "solution": [
-        "FASTE",
-        "VASTE",
-        "VESTE",
-        "VERTE",
-        "VERVE",
-        "VEUVE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "AIRES",
-      "target": "CAPES",
-      "solution": [
-        "AIRES",
-        "PIRES",
-        "PIPES",
-        "PAPES",
-        "CAPES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MAIS",
-      "target": "MENU",
-      "solution": [
-        "MAIS",
-        "MARS",
-        "MERS",
-        "MENS",
-        "MENU"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "RAIDE",
-      "target": "SITES",
-      "solution": [
-        "RAIDE",
-        "RAIDS",
-        "RAIES",
-        "RATES",
-        "RITES",
-        "SITES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CAGE",
-      "target": "VOIX",
-      "solution": [
-        "CAGE",
-        "GAGE",
-        "GAIE",
-        "GAIS",
-        "VAIS",
-        "VOIS",
-        "VOIX"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BILLE",
-      "target": "VENDS",
-      "solution": [
-        "BILLE",
-        "BELLE",
-        "BELGE",
-        "BERGE",
-        "VERGE",
-        "VENGE",
-        "VENDE",
-        "VENDS"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "AIES",
-      "target": "RAIL",
-      "solution": [
-        "AIES",
-        "AIRS",
-        "AIRE",
-        "RIRE",
-        "RARE",
-        "RAIE",
-        "RAIL"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "MAGES",
-      "target": "TAXIS",
-      "solution": [
-        "MAGES",
-        "CAGES",
-        "CAPES",
-        "TAPES",
-        "TAXES",
-        "TAXIS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CORNES",
-      "target": "PORTES",
-      "solution": [
-        "CORNES",
-        "CERNES",
-        "CERTES",
-        "PERTES",
-        "PORTES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "DUOS",
-      "target": "LUNE",
-      "solution": [
-        "DUOS",
-        "DURS",
-        "DURE",
-        "DUNE",
-        "LUNE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BRUN",
-      "target": "FAIS",
-      "solution": [
-        "BRUN",
-        "BRIN",
-        "BAIN",
-        "GAIN",
-        "GAIS",
-        "FAIS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "MISER",
-      "target": "PAIRS",
-      "solution": [
-        "MISER",
-        "MISES",
-        "BISES",
-        "BASES",
-        "BAIES",
-        "PAIES",
-        "PAIRS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CARTE",
-      "target": "SALUE",
-      "solution": [
-        "CARTE",
-        "PARTE",
-        "PERTE",
-        "PERLE",
-        "PELLE",
-        "SELLE",
-        "SALLE",
-        "SALUE"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "DOPE",
-      "target": "IRIS",
-      "solution": [
-        "DOPE",
-        "POPE",
-        "PAPE",
-        "PAIE",
-        "PRIE",
-        "PRIS",
-        "IRIS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FOND",
-      "target": "SEAU",
-      "solution": [
-        "FOND",
-        "FEND",
-        "VEND",
-        "VENU",
-        "VEAU",
-        "SEAU"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "CAGE",
-      "target": "VOLE",
-      "solution": [
-        "CAGE",
-        "SAGE",
-        "SALE",
-        "SOLE",
-        "VOLE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "AILE",
-      "target": "CAGE",
-      "solution": [
-        "AILE",
-        "PILE",
-        "PALE",
-        "CALE",
-        "CAGE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GARES",
-      "target": "PARUT",
-      "solution": [
-        "GARES",
-        "MARES",
-        "MARIS",
-        "PARIS",
-        "PARUS",
-        "PARUT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DENT",
-      "target": "FILM",
-      "solution": [
-        "DENT",
-        "VENT",
-        "VINT",
-        "VINS",
-        "FINS",
-        "FILS",
-        "FILM"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "AINE",
-      "target": "HEIN",
-      "solution": [
-        "AINE",
-        "FINE",
-        "FINS",
-        "FANS",
-        "SANS",
-        "SAIS",
-        "SAIN",
-        "SEIN",
-        "HEIN"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "CROCS",
-      "target": "FRAIS",
-      "solution": [
-        "CROCS",
-        "CROIS",
-        "CROIE",
-        "CRAIE",
-        "VRAIE",
-        "VRAIS",
-        "FRAIS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FAIM",
-      "target": "SOLO",
-      "solution": [
-        "FAIM",
-        "FAIS",
-        "SAIS",
-        "SOIS",
-        "SOLS",
-        "SOLO"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "RANGER",
-      "target": "SINGES",
-      "solution": [
-        "RANGER",
-        "RONGER",
-        "SONGER",
-        "SINGER",
-        "SINGES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "COURT",
-      "target": "LOUPE",
-      "solution": [
-        "COURT",
-        "COURS",
-        "COUPS",
-        "LOUPS",
-        "LOUPE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "ROUES",
-      "target": "SEINS",
-      "solution": [
-        "ROUES",
-        "JOUES",
-        "JOIES",
-        "JOINS",
-        "SOINS",
-        "SEINS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BOUTS",
-      "target": "VOTER",
-      "solution": [
-        "BOUTS",
-        "BOUES",
-        "JOUES",
-        "JOIES",
-        "VOIES",
-        "VOTES",
-        "VOTER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CRUS",
-      "target": "FUEL",
-      "solution": [
-        "CRUS",
-        "CRIS",
-        "PRIS",
-        "PUIS",
-        "PURS",
-        "DURS",
-        "DUES",
-        "DUEL",
-        "FUEL"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "DAMES",
-      "target": "PARUS",
-      "solution": [
-        "DAMES",
-        "RAMES",
-        "RARES",
-        "MARES",
-        "MARIS",
-        "PARIS",
-        "PARUS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SAUTS",
-      "target": "SONNE",
-      "solution": [
-        "SAUTS",
-        "SAUTE",
-        "SOUTE",
-        "SOUDE",
-        "SONDE",
-        "SONNE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DUNES",
-      "target": "MISES",
-      "solution": [
-        "DUNES",
-        "DURES",
-        "DIRES",
-        "DISES",
-        "MISES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FORME",
-      "target": "PARIE",
-      "solution": [
-        "FORME",
-        "FORCE",
-        "FARCE",
-        "PARCE",
-        "PARIE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GANG",
-      "target": "MATS",
-      "solution": [
-        "GANG",
-        "SANG",
-        "SANS",
-        "SAIS",
-        "MAIS",
-        "MATS"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BOULE",
-      "target": "MANGA",
-      "solution": [
-        "BOULE",
-        "ROULE",
-        "ROUGE",
-        "RONGE",
-        "RANGE",
-        "MANGE",
-        "MANGA"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BONNES",
-      "target": "PORTEZ",
-      "solution": [
-        "BONNES",
-        "BORNES",
-        "CORNES",
-        "CERNES",
-        "CERTES",
-        "PERTES",
-        "PORTES",
-        "PORTEZ"
-      ],
-      "steps": 7,
-      "difficulty": 5
-    },
-    {
-      "start": "FILES",
-      "target": "RAYER",
-      "solution": [
-        "FILES",
-        "PILES",
-        "PIGES",
-        "PAGES",
-        "PAYES",
-        "PAYER",
-        "RAYER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "DIRAS",
-      "target": "FILET",
-      "solution": [
-        "DIRAS",
-        "DIRES",
-        "AIRES",
-        "AILES",
-        "FILES",
-        "FILET"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "METTAIT",
-      "target": "SENTENT",
-      "solution": [
-        "METTAIT",
-        "METTANT",
-        "METTENT",
-        "MENTENT",
-        "SENTENT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BARS",
-      "target": "CIRE",
-      "solution": [
-        "BARS",
-        "MARS",
-        "MARE",
-        "MIRE",
-        "CIRE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "AIMEZ",
-      "target": "MINER",
-      "solution": [
-        "AIMEZ",
-        "AIMES",
-        "AILES",
-        "MILES",
-        "MINES",
-        "MINER"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "DEUX",
-      "target": "SOIR",
-      "solution": [
-        "DEUX",
-        "DOUX",
-        "TOUX",
-        "TOUS",
-        "SOUS",
-        "SOIS",
-        "SOIR"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "JEUNE",
-      "target": "LENTE",
-      "solution": [
-        "JEUNE",
-        "JAUNE",
-        "FAUNE",
-        "FAUTE",
-        "HAUTE",
-        "HANTE",
-        "TANTE",
-        "TENTE",
-        "LENTE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "PRIX",
-      "target": "SURF",
-      "solution": [
-        "PRIX",
-        "PAIX",
-        "PAIE",
-        "PARE",
-        "PURE",
-        "SURE",
-        "SURF"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "SOUPE",
-      "target": "TANTE",
-      "solution": [
-        "SOUPE",
-        "SOUTE",
-        "SAUTE",
-        "HAUTE",
-        "HANTE",
-        "TANTE"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BOIT",
-      "target": "MAIN",
-      "solution": [
-        "BOIT",
-        "SOIT",
-        "SAIT",
-        "SAIN",
-        "MAIN"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "LARGE",
-      "target": "VENGE",
-      "solution": [
-        "LARGE",
-        "BARGE",
-        "BERGE",
-        "VERGE",
-        "VENGE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BOYS",
-      "target": "SAGA",
-      "solution": [
-        "BOYS",
-        "BONS",
-        "SONS",
-        "SANS",
-        "SANA",
-        "SAGA"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FARCE",
-      "target": "RAMPE",
-      "solution": [
-        "FARCE",
-        "PARCE",
-        "PARTE",
-        "CARTE",
-        "CARPE",
-        "CAMPE",
-        "RAMPE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BEIGE",
-      "target": "CAMPE",
-      "solution": [
-        "BEIGE",
-        "BERGE",
-        "VERGE",
-        "VERTE",
-        "PERTE",
-        "PARTE",
-        "CARTE",
-        "CARPE",
-        "CAMPE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "BISES",
-      "target": "FORTS",
-      "solution": [
-        "BISES",
-        "DISES",
-        "DOSES",
-        "POSES",
-        "PORES",
-        "PORTS",
-        "FORTS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "BONNE",
-      "target": "PORTO",
-      "solution": [
-        "BONNE",
-        "CONNE",
-        "CONTE",
-        "PONTE",
-        "PORTE",
-        "PORTO"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "OURS",
-      "target": "PAIE",
-      "solution": [
-        "OURS",
-        "PURS",
-        "PARS",
-        "PARE",
-        "PAIE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "MONT",
-      "target": "TAIT",
-      "solution": [
-        "MONT",
-        "DONT",
-        "DOIT",
-        "TOIT",
-        "TAIT"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "GAGS",
-      "target": "PONT",
-      "solution": [
-        "GAGS",
-        "GARS",
-        "PARS",
-        "PART",
-        "PORT",
-        "PONT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "BAIN",
-      "target": "DUOS",
-      "solution": [
-        "BAIN",
-        "MAIN",
-        "MAIS",
-        "MARS",
-        "MURS",
-        "DURS",
-        "DUOS"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "OEUF",
-      "target": "TAIS",
-      "solution": [
-        "OEUF",
-        "VEUF",
-        "VEUT",
-        "VAUT",
+      "start": "FEUX",
+      "target": "ROIS",
+      "solution": [
+        "FEUX",
+        "FAUX",
         "FAUT",
         "FAIT",
-        "TAIT",
-        "TAIS"
+        "FAIS",
+        "FOIS",
+        "ROIS"
+      ],
+      "steps": 6,
+      "difficulty": 4
+    },
+    {
+      "start": "CILS",
+      "target": "VAUX",
+      "solution": [
+        "CILS",
+        "COLS",
+        "SOLS",
+        "SOUS",
+        "TOUS",
+        "TOUX",
+        "TAUX",
+        "VAUX"
       ],
       "steps": 7,
       "difficulty": 5
     },
     {
-      "start": "MONTANT",
-      "target": "VENDANT",
+      "start": "PERD",
+      "target": "TEST",
       "solution": [
-        "MONTANT",
-        "MONTENT",
-        "MENTENT",
-        "TENTENT",
-        "TENDENT",
-        "VENDENT",
-        "VENDANT"
+        "PERD",
+        "PEND",
+        "VEND",
+        "VENT",
+        "LENT",
+        "LEST",
+        "TEST"
       ],
       "steps": 6,
       "difficulty": 4
     },
     {
-      "start": "FONTE",
-      "target": "RANCE",
+      "start": "PUBS",
+      "target": "VITE",
       "solution": [
-        "FONTE",
-        "FONDE",
-        "RONDE",
-        "RONGE",
-        "RANGE",
-        "RANCE"
+        "PUBS",
+        "PURS",
+        "PURE",
+        "PIRE",
+        "VIRE",
+        "VITE"
       ],
       "steps": 5,
       "difficulty": 3
     },
     {
-      "start": "CAPS",
-      "target": "MIRE",
+      "start": "PAGES",
+      "target": "TAIRE",
       "solution": [
-        "CAPS",
-        "CARS",
-        "MARS",
-        "MARE",
-        "MIRE"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FOYER",
-      "target": "POTES",
-      "solution": [
-        "FOYER",
-        "NOYER",
-        "NOTER",
-        "NOTES",
-        "POTES"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "BOTS",
-      "target": "LAIT",
-      "solution": [
-        "BOTS",
-        "BOIS",
-        "FOIS",
-        "FAIS",
-        "FAIT",
-        "LAIT"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "PAYES",
-      "target": "RIDER",
-      "solution": [
-        "PAYES",
         "PAGES",
-        "PIGES",
-        "PIRES",
-        "RIRES",
-        "RIDES",
-        "RIDER"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CANNE",
-      "target": "TIRES",
-      "solution": [
-        "CANNE",
-        "MANNE",
-        "MARNE",
-        "MARIE",
-        "MARIS",
-        "MARES",
-        "RARES",
-        "RIRES",
-        "TIRES"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "RONDS",
-      "target": "SERGE",
-      "solution": [
-        "RONDS",
-        "RENDS",
-        "VENDS",
-        "VENDE",
-        "VENGE",
-        "VERGE",
-        "SERGE"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "FORTE",
-      "target": "NOTES",
-      "solution": [
-        "FORTE",
-        "PORTE",
-        "PORTS",
-        "PORES",
-        "POTES",
-        "NOTES"
-      ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "HAIS",
-      "target": "VASE",
-      "solution": [
-        "HAIS",
-        "HAIE",
-        "BAIE",
-        "BASE",
-        "VASE"
+        "PAIES",
+        "PAIRS",
+        "PAIRE",
+        "TAIRE"
       ],
       "steps": 4,
       "difficulty": 2
     },
     {
-      "start": "MANIE",
-      "target": "PARCS",
+      "start": "PION",
+      "target": "PRIE",
       "solution": [
-        "MANIE",
-        "MARIE",
-        "PARIE",
-        "PARCE",
-        "PARCS"
-      ],
-      "steps": 4,
-      "difficulty": 2
-    },
-    {
-      "start": "FOIN",
-      "target": "PAYE",
-      "solution": [
-        "FOIN",
-        "SOIN",
-        "SAIN",
+        "PION",
+        "PAON",
         "PAIN",
         "PAIE",
-        "PAYE"
+        "PRIE"
       ],
-      "steps": 5,
-      "difficulty": 3
-    },
-    {
-      "start": "FORCE",
-      "target": "VOTES",
-      "solution": [
-        "FORCE",
-        "FORTE",
-        "PORTE",
-        "PORTS",
-        "PORES",
-        "POTES",
-        "VOTES"
-      ],
-      "steps": 6,
-      "difficulty": 4
-    },
-    {
-      "start": "CONNU",
-      "target": "JUSTE",
-      "solution": [
-        "CONNU",
-        "CONNE",
-        "CONTE",
-        "MONTE",
-        "MOTTE",
-        "BOTTE",
-        "BUTTE",
-        "BUSTE",
-        "JUSTE"
-      ],
-      "steps": 8,
-      "difficulty": 5
-    },
-    {
-      "start": "RELIS",
-      "target": "VERTU",
-      "solution": [
-        "RELIS",
-        "RELIE",
-        "RENIE",
-        "RENTE",
-        "VENTE",
-        "VERTE",
-        "VERTU"
-      ],
-      "steps": 6,
-      "difficulty": 4
+      "steps": 4,
+      "difficulty": 2
     }
   ]
 }
