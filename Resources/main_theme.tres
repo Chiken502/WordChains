@@ -152,16 +152,18 @@ expand_margin_top = 6.0
 expand_margin_bottom = 6.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ohexs"]
-bg_color = Color(0.447059, 0.690196, 0.992157, 1)
+bg_color = Color(0.227451, 0.52549, 1, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
-expand_margin_top = 6.0
-expand_margin_bottom = 6.0
+expand_margin_left = 1.0
+expand_margin_top = 7.0
+expand_margin_right = 1.0
+expand_margin_bottom = 7.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3j6r5"]
-bg_color = Color(1, 1, 1, 1)
+bg_color = Color(0.447059, 0.690196, 0.992157, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
@@ -329,7 +331,7 @@ BigSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_42u4b")
 BigSlider/styles/slider = SubResource("StyleBoxFlat_jgdaq")
 Button/colors/font_color = Color(0.588235, 0.847059, 0.996078, 1)
 Button/colors/font_disabled_color = Color(0.447059, 0.690196, 0.992157, 1)
-Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_color = Color(0.588235, 0.847059, 0.996078, 1)
 Button/colors/font_pressed_color = Color(0.447059, 0.690196, 0.992157, 1)
 Button/constants/outline_size = 0
 Button/font_sizes/font_size = 50

@@ -12,7 +12,7 @@ class_name ColorAgent
 @export var texture_buttons: Array[TextureButton] 
 
 ## original colors
-var org_colors := ["3A86FF", "72B0FD", "96D8FE"]
+var org_colors := ["3A86FF", "72B0FD", "96D8FE", "052D6B", "99BBDD", "E6EFFF"]
 
 
 func _ready() -> void: # Changes colors of scene at the start to match ColorManager's current color
@@ -23,8 +23,10 @@ func _ready() -> void: # Changes colors of scene at the start to match ColorMana
 
 ## receives color change from ColorManager, and changes colors in the current scene
 func _on_colors_changed(old_colors):
-	bg_color_rect.color = ColorManager.colors[ColorManager.current_color][3]
-	ground_color_rect.color = ColorManager.colors[ColorManager.current_color][1]
+	var high_offset = 3 if ColorManager.high_contrast else 0
+	
+	bg_color_rect.color = ColorManager.colors[ColorManager.current_color][3 + high_offset]
+	ground_color_rect.color = ColorManager.colors[ColorManager.current_color][1 + high_offset]
 
 	for label in labels: # Changes label settings colors
 		var label_settings = label.label_settings

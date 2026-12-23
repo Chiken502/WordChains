@@ -56,6 +56,7 @@ func _ready() -> void:
 
 	$ScrollContainer/VBoxContainer/ScreenShake/CheckBox.button_pressed = GameManager.screen_shake_on
 	$ScrollContainer/VBoxContainer/HintFlash/CheckBox.button_pressed = GameManager.hint_flashing
+	$ScrollContainer/VBoxContainer/HighContrast/CheckBox.button_pressed = ColorManager.high_contrast
 
 	last_sound_feedback = Time.get_ticks_msec() / 1000.0 + 0.5
 
@@ -203,3 +204,9 @@ func _on_confirmation_dialog_confirmed() -> void:
 
 func _on_confirmation_dialog_canceled() -> void:
 	$"Dimming Panel".hide()
+
+
+func _on_high_contrast_pressed() -> void:
+	settings_changed = true
+	ColorManager.high_contrast = $ScrollContainer/VBoxContainer/HighContrast/CheckBox.button_pressed
+	ColorManager.change_color(ColorManager.current_color)

@@ -15,10 +15,11 @@ var hinted = false: ## If hinted the letter is highlighted to emphasize a hint
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	label_settings.font_color = ColorManager.colors[ColorManager.current_color][1]
-	label_settings.outline_color = ColorManager.colors[ColorManager.current_color][1]
+	var high_offset = 3 if ColorManager.high_contrast else 0
+	label_settings.font_color = ColorManager.colors[ColorManager.current_color][1 + high_offset]
+	label_settings.outline_color = ColorManager.colors[ColorManager.current_color][1 + high_offset]
 
-	$MainParticles.modulate = ColorManager.colors[ColorManager.current_color][1]
+	$MainParticles.modulate = ColorManager.colors[ColorManager.current_color][1 + high_offset]
 
 	_on_resized()
 

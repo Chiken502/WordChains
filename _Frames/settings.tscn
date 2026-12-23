@@ -249,6 +249,28 @@ offset_transform_enabled = true
 theme = ExtResource("2_klobn")
 button_pressed = true
 
+[node name="HighContrast" type="HBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1080492850]
+unique_name_in_owner = true
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_constants/separation = 86
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/HighContrast" unique_id=1924078189]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_HIGH_CONTRAST"
+label_settings = ExtResource("4_h37ls")
+resize_font_to_fit = true
+maximum_font_size = 32
+
+[node name="CheckBox" type="CheckBox" parent="ScrollContainer/VBoxContainer/HighContrast" unique_id=1377548722]
+layout_mode = 2
+size_flags_horizontal = 8
+offset_transform_enabled = true
+theme = ExtResource("2_klobn")
+button_pressed = true
+
 [node name="Language" type="HBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=2019446118]
 unique_name_in_owner = true
 layout_mode = 2
@@ -390,6 +412,7 @@ theme = ExtResource("2_klobn")
 [connection signal="value_changed" from="ScrollContainer/VBoxContainer/Sound/HSlider" to="." method="_on_sound_slider_value_changed"]
 [connection signal="pressed" from="ScrollContainer/VBoxContainer/ScreenShake/CheckBox" to="." method="_on_check_box_pressed"]
 [connection signal="pressed" from="ScrollContainer/VBoxContainer/HintFlash/CheckBox" to="." method="_on_hint_flash_pressed"]
+[connection signal="pressed" from="ScrollContainer/VBoxContainer/HighContrast/CheckBox" to="." method="_on_high_contrast_pressed"]
 [connection signal="item_selected" from="ScrollContainer/VBoxContainer/Language/OptionButton" to="." method="_on_language_item_selected"]
 [connection signal="text_changed" from="ScrollContainer/VBoxContainer/Nickname/LineEdit" to="." method="_on_line_edit_text_changed"]
 [connection signal="pressed" from="ScrollContainer/VBoxContainer/TutorialReplay/TutorialButton" to="." method="_on_replay_tutorial_button_pressed"]

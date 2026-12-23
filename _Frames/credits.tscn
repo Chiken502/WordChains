@@ -10,12 +10,12 @@
 [sub_resource type="LabelSettings" id="LabelSettings_c5orr"]
 font = ExtResource("5_hkiig")
 font_size = 200
-font_color = Color(0.447059, 0.690196, 0.992157, 1)
+font_color = Color(0.44705883, 0.6901961, 0.99215686, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_hkiig"]
 font = ExtResource("6_lms4j")
 font_size = 40
-font_color = Color(0.22745098, 0.5254902, 1, 1)
+font_color = Color(0.227451, 0.52549, 1, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_sckn6"]
 font = ExtResource("5_hkiig")
@@ -113,13 +113,6 @@ grow_vertical = 2
 offset_transform_enabled = true
 theme = ExtResource("2_hkiig")
 text = "Home"
-
-[node name="ColorAgent" type="Node" parent="." unique_id=201434127 node_paths=PackedStringArray("bg_color_rect", "ground_color_rect", "labels")]
-script = ExtResource("6_vo65t")
-bg_color_rect = NodePath("../ColorRect")
-ground_color_rect = NodePath("../Bottom/ColorRect2")
-labels = [NodePath("../Title"), NodePath("../W"), NodePath("../W2"), NodePath("../W3"), NodePath("../W4"), NodePath("../W5"), NodePath("../VBoxContainer/Label"), NodePath("../VBoxContainer/Label2"), NodePath("../VBoxContainer/Label3"), NodePath("../VBoxContainer/Label4"), NodePath("../VBoxContainer/Label5"), NodePath("../VBoxContainer/Label6"), NodePath("../VBoxContainer/Label7"), NodePath("../VBoxContainer/Label8")]
-metadata/_custom_type_script = "uid://d2toi3smadpcb"
 
 [node name="W2" type="Label" parent="." unique_id=1814507081]
 layout_mode = 1
@@ -294,5 +287,12 @@ mouse_filter = 0
 text = "Font Awesome & Google Fonts"
 label_settings = SubResource("LabelSettings_m6sdx")
 horizontal_alignment = 1
+
+[node name="ColorAgent" type="Node" parent="." unique_id=201434127 node_paths=PackedStringArray("bg_color_rect", "ground_color_rect", "labels")]
+script = ExtResource("6_vo65t")
+bg_color_rect = NodePath("../ColorRect")
+ground_color_rect = NodePath("../Bottom/ColorRect2")
+labels = [NodePath("../W"), NodePath("../VBoxContainer/Label"), NodePath("../VBoxContainer/Label2"), NodePath("../VBoxContainer/Label4"), NodePath("../VBoxContainer/Label6"), NodePath("../VBoxContainer/Label8")]
+metadata/_custom_type_script = "uid://d2toi3smadpcb"
 
 [connection signal="pressed" from="Bottom/Home" to="." method="_on_home_pressed"]

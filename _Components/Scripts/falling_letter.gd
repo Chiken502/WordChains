@@ -57,7 +57,8 @@ var game: Control:
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	modulate = ColorManager.colors[ColorManager.current_color][1]
+	var high_offset = 3 if ColorManager.high_contrast else 0
+	modulate = ColorManager.colors[ColorManager.current_color][1 + high_offset]
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

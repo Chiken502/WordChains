@@ -14,7 +14,8 @@ func save_settings():
 		"gameColor": ColorManager.colors[ColorManager.current_color][0],
 		"cameraShake": GameManager.screen_shake_on,
 		"hintFlash": GameManager.hint_flashing,
-		"masterLanguage" : GameManager.master_language
+		"masterLanguage" : GameManager.master_language,
+		"highContrast" : ColorManager.high_contrast
 	}
 
 	settings_file.store_var(settings_data)
@@ -71,7 +72,9 @@ func load_game():
 		AudioServer.get_bus_index("Music Bus"),
 		settings_data.get("musicDB", 0),
 	)
+	ColorManager.high_contrast = settings_data.get("highContrast", false)
 	ColorManager.change_color(ColorManager.get_color_idx(settings_data.get("gameColor", "Blue")))
+	
 	GameManager.screen_shake_on = settings_data.get("cameraShake", true)
 	GameManager.hint_flashing = settings_data.get("hintFlash", true)
 	

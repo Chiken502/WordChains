@@ -7,6 +7,7 @@ var mouse_velocity: Vector2 = Vector2.ZERO ## Mouse velocity calculated based on
 
 var last_time_dragging = 0
 
+var high_offset = 3 if ColorManager.high_contrast else 0
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
@@ -44,7 +45,7 @@ func raycast_check():
 func _process(delta: float) -> void:
 	if letter_being_dragged: # Move letter to mouse
 		if letter_being_highlighted == letter_being_dragged:
-			letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][1]
+			letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][1 + high_offset]
 			letter_being_highlighted = null
 		
 		var mouse_pos = get_global_mouse_position()
@@ -68,13 +69,13 @@ func _process(delta: float) -> void:
 		if letter:
 			if letter_being_highlighted != letter.get_parent():
 				if letter_being_highlighted:
-					letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][1]
+					letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][1 + high_offset]
 				letter_being_highlighted = letter.get_parent()
 				letter_being_highlighted.being_highlighted = true
-				letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][2]
+				letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][2 + high_offset]
 			
 		else:
 			if letter_being_highlighted:
-				letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][1]
+				letter_being_highlighted.modulate = ColorManager.colors[ColorManager.current_color][1 + high_offset]
 				letter_being_highlighted = null
 			

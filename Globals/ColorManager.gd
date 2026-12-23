@@ -2,19 +2,22 @@ extends Node
 
 signal color_changed(old_colors: Array) ## Notify's listeners when the color has been changed
 
+
+var high_contrast = false
+
 # Starts as the idx of Blue, 
 # as blue is the base color that color manager uses to create all the others.
 var current_color := 5 
 
 var colors := [
-	["Red", "FF006E", "FD5C84", "FE9AAC"],
-	["Orange", "FB5607", "FD9A48", "FED496"],
-	["Yellow", "FFBE0B", "FEE767", "FEF8BA"],
-	["Green", "03D52D", "15E902", "9DFF5B"],
-	["Teal", "3AD8FF", "72E8FD", "96FEF0"],
-	["Blue", "3A86FF", "72B0FD", "96D8FE"],
-	["Purple", "8338EC", "AD72F1", "DCA0F3"],
-	["Black", "18003C", "403255", "837992"],
+	["Red", "FF006E", "FD5C84", "FE9AAC", "6B0532", "FF94C3", "FFE6F1"],
+	["Orange", "FB5607", "FD9A48", "FED496", "6B2605", "FFB794", "FFEEE6"],
+	["Yellow", "FFBE0B", "FEE767", "FEF8BA", "6B5005", "FFE394", "FFF8E6"],
+	["Green", "03D52D", "15E902", "9DFF5B", "056B19", "94FFA9", "E6FFEB"],
+	["Teal", "3AD8FF", "72E8FD", "96FEF0", "05576B", "94EAFF", "E6FAFF"],
+	["Blue", "3A86FF", "72B0FD", "96D8FE", "052D6B", "99BBDD", "E6EFFF"],
+	["Purple", "8338EC", "AD72F1", "DCA0F3", "30056B", "C194FF", "F0E6FF"],
+	["Black", "18003C", "403255", "837992", "18003C", "B8B2C1", "F5F3F8"],
 ]
 
 ## Gets the index from ColorManagers.colors that has the same name as color_name.
@@ -115,9 +118,11 @@ func modify_svg(path: String) -> ImageTexture:
 
 	var modified_svg = svg_txt
 
-	modified_svg = modified_svg.replace("3A86FF", colors[current_color][1])
-	modified_svg = modified_svg.replace("72B0FD", colors[current_color][2])
-	modified_svg = modified_svg.replace("96D8FE", colors[current_color][3])
+	var high_offset = 3 if high_contrast else 0
+
+	modified_svg = modified_svg.replace("3A86FF", colors[current_color][1 + high_offset])
+	modified_svg = modified_svg.replace("72B0FD", colors[current_color][2 + high_offset])
+	modified_svg = modified_svg.replace("96D8FE", colors[current_color][3 + high_offset])
 
 	var img = Image.new()
 	# The second argument determines the rendering scale (1.0 = native size)
@@ -137,5 +142,13 @@ func color_in_array(array: Array, color: Color) -> int:
 		if color.is_equal_approx(Color(array[i])):
 			idx = i
 			break
+
+	if idx <= -1:
+		return -1
+
+	if idx < 3 and high_contrast:
+		idx += 3
+	elif idx >= 3 and !high_contrast:
+		idx -= 3
 
 	return idx
