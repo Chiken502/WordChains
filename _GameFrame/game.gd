@@ -38,6 +38,14 @@ var timed_mode_seconds = 30
 var timed_mode_minutes = 1
 var timed_mode_levels_completed = 0
 
+# Letter Spawing
+const MAX_SPAWN_WIDTH := 900.0
+const SCREEN_MARGIN := 100.0
+const MIN_LETTER_SPACING := 60.0
+const ROW_SPACING := 100.0
+const START_Y := -80.0
+
+
 # Analytics
 var level_start_time = 0.0 ## Time (msec) that the level was started
 var hints_used = 0 ## Amount of hints used on this level
@@ -194,79 +202,59 @@ func get_ready():
 	$LetterControler.last_time_dragging = Time.get_ticks_msec()
 
 
-## Spawns falling letter nodes
+## Spawns falling letter nodes.
 func spawn_letters():
-	shuffled = solution.duplicate() # duplicate to avoid shuffling the original solution
-	if solution is PackedStringArray:
-		shuffled = Array(solution.duplicate())
+	var shuffled = Array(solution.duplicate())
 	shuffled.shuffle()
-	#print(shuffled)
-	var letter_pos = []
 
-	for l in shuffled: # Instantiate letters
-		letter_pos = spawn_letter(l, letter_pos)
+	var count := shuffled.size()
+	if count == 0:
+		return
+
+	var screen_width := get_viewport_rect().size.x
+	var spawn_width := minf(
+		MAX_SPAWN_WIDTH,
+		maxf(0.0, screen_width - SCREEN_MARGIN * 2.0)
+	)
+
+	# Fit as many letters as possible in each row.
+	var slots_per_row := maxi(
+		1, int(floor(spawn_width / MIN_LETTER_SPACING)) + 1
+	)
+	var row_count := ceili(float(count) / slots_per_row)
+	var center_x := screen_width / 2.0
+	var index := 0
+
+	for row in range(row_count):
+		# Balance the letters across rows.
+		var row_size := ceili(
+			float(count - index) / (row_count - row)
+		)
+
+		# Spread this row evenly around the screen center.
+		var spacing := 0.0
+		if row_size > 1:
+			spacing = spawn_width / (row_size - 1)
+
+		var first_x := center_x - spacing * (row_size - 1) / 2.0
+		var y := START_Y - row * ROW_SPACING
+
+		for slot in range(row_size):
+			var x := first_x + slot * spacing
+			spawn_letter(shuffled[index], Vector2(x, y))
+			index += 1
 
 
-## Spawns a falling letter
-func spawn_letter(l: String, letter_pos: Array):
+## Spawns a falling letter at its assigned position.
+func spawn_letter(l: String, spawn_position: Vector2):
 	var letter = FALLING_LETTER.instantiate()
-
 	add_child(letter)
 
 	letter.ground_collider = $Control/Bottom/Bottom
 	letter.game = self
-
-	letter.position = Vector2(randi_range(100, int(get_viewport_rect().size.x) - 100), -80)
-
-	# Check if the letter is going to collide with another
-	letter_pos = check_letter_position(letter_pos, letter)
+	letter.position = spawn_position
 	letter.letter = l
 	letter.get_ready()
-
-	return letter_pos
-
-
-## Makes sure that falling letters don't collide with each other
-func check_letter_position(letter_pos: Array, letter: Node2D) -> Array:
-	var min_x := 100
-	var max_x := int(get_viewport_rect().size.x) - 100
-	var y := -80
-
-	while y > -1000:
-		var possible_positions: Array[Vector2] = []
-
-		# Check every possible X position at this Y
-		for x in range(min_x, max_x + 1, 25):
-			var new_position := Vector2(x, y)
-			var safe := true
-
-			for pos in letter_pos:
-				var distance_x = abs(pos.x - new_position.x)
-				var distance_y = abs(pos.y - new_position.y)
-
-				# Make sure the new letter isn't too close
-				if distance_x < 150 and distance_y < 100:
-					safe = false
-					break
-
-			if safe:
-				possible_positions.append(new_position)
-
-		# If we found positions at this Y, pick one
-		if not possible_positions.is_empty():
-			var chosen_position = possible_positions.pick_random()
-
-			letter.position = chosen_position
-			letter_pos.append(chosen_position)
-
-			return letter_pos
-
-		# No X positions available, move 100 pixels upward
-		y -= 100
-
-	print("Couldn't find a safe position!")
-	return letter_pos
-
 
 ## When a word is attempted to change
 func _on_current_word_letter_changed(node, letter):
@@ -603,7 +591,7 @@ func _on_resized() -> void:
 func letter_off_screen(letter):
 	var l = letter.letter
 
-	spawn_letter(l, [])
+	spawn_letter(l, Vector2(get_viewport_rect().size.x, START_Y))
 
 
 func _on_reset_pressed() -> void:
@@ -616,7 +604,7 @@ func _on_reset_pressed() -> void:
 	for i in range(len(undo_history)):
 		for j in range(len(current_char)):
 			if prev_char[j] != current_char[j]:
-				spawn_letter(current_char[j], [])
+				spawn_letter(current_char[j], Vector2(get_viewport_rect().size.x, START_Y))
 				break
 		current_char = prev_char
 		if len(undo_history) > i + 1:
