@@ -44,8 +44,9 @@ func _on_home_pressed() -> void:
 
 
 func _level_selected(difficulty: int):
-	GameManager.load_level(difficulty, GameManager.progress[DictionaryManager.current_dict]["levelProg"][GameManager.last_difficulty])
 	GameManager.last_difficulty = difficulty
+	GameManager.load_level(difficulty, GameManager.progress[DictionaryManager.current_dict]["levelProg"][GameManager.last_difficulty])
+	FileManager.save_game()
 	GameManager.start_game()
 
 
