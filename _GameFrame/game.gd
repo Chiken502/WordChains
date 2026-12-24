@@ -37,6 +37,7 @@ var plural_requested := ""
 var timed_mode_seconds = 30
 var timed_mode_minutes = 1
 var timed_mode_levels_completed = 0
+var timed_mode_levels := []
 
 # Letter Spawing
 const MAX_SPAWN_WIDTH := 900.0
@@ -92,6 +93,7 @@ func _ready() -> void:
 		%Reset.disabled = true
 		%Hint.disabled = true
 		timed_timer.start()
+		timed_mode_levels.append(LevelDatabase.loaded_index)
 	else:
 		match GameManager.current_difficulty:
 			0:
@@ -397,8 +399,13 @@ func _process(_delta: float) -> void:
 
 					FileManager.save_game()
 
-				else:
-					success = await GameManager.load_level(1, randi_range(0, 50))
+				else: # Timed mode progress
+					for _i in range(LevelDatabase.get_total_levels_in_difficulty(1)):
+						var next_level = randi_range(0, LevelDatabase.get_total_levels_in_difficulty(1))
+						if timed_mode_levels.find(next_level) == -1:
+							success = await GameManager.load_level(1, next_level)
+							timed_mode_levels.append(next_level)
+							break
 
 				if success:
 					var level_time = (Time.get_ticks_msec() - level_start_time) / 1000.0

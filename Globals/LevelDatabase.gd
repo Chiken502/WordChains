@@ -13,6 +13,8 @@ signal level_load_fail ## Notifies listeners when a level failed to load
 var day_of_year: int = -1 
 var utc_datetime: String ## UTC datetime fetched from Time API, null if API hasn't been called
 
+var loaded_index := -1
+
 ## Loads the level at the difficulty and level number give.
 func load_level(difficulty: int, level: int):
 	await get_tree().process_frame
@@ -34,6 +36,7 @@ func load_level(difficulty: int, level: int):
 			GameManager.solution_long = puzzle["solution"]
 
 			GameManager.current_difficulty = difficulty
+			loaded_index = level
 			print("EMITTING SIGNAL")
 			level_loaded.emit()
 		else:
@@ -179,3 +182,12 @@ func get_total_levels() -> int:
 			total += data["total_puzzles"]
 	
 	return total
+
+func get_total_levels_in_difficulty(i: int):
+	if FileAccess.file_exists("res://Globals/Puzzles/%s/puzzles_%s_d%s.json" % [DictionaryManager.current_dict, DictionaryManager.current_dict.to_lower(), (i + 1)]):
+		var puzzle_file = FileAccess.open(
+			"res://Globals/Puzzles/%s/puzzles_%s_d%s.json" % [DictionaryManager.current_dict, DictionaryManager.current_dict.to_lower(), (i + 1)],
+			FileAccess.READ,
+		)
+		var data = JSON.parse_string(puzzle_file.get_as_text())
+		return data["total_puzzles"]
