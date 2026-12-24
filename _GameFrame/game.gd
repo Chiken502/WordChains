@@ -800,7 +800,8 @@ func _on_dictonary_request_completed(
 			_reset_lookup_flags()
 
 		elif data.has("pronunciations") and data["pronunciations"] is Array and not data["pronunciations"].is_empty():
-			$DictonaryPanel.pronunciation = str(data["pronunciations"][0]["sounds"][0].get("ipa", ""))
+			var ipa = str(data["pronunciations"][0]["sounds"][0].get("ipa", null))
+			$DictonaryPanel.pronunciation = ipa if ipa != null && ipa != "<null>" else " "
 
 		else:
 			_reset_lookup_flags()
