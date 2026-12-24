@@ -301,6 +301,7 @@ text = "X"
 label_settings = SubResource("LabelSettings_e2o6t")
 
 [node name="WrongWord" type="RichTextLabel" parent="Control/Control2/VBoxContainer" unique_id=2025210295]
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme = ExtResource("4_3g1ng")
 bbcode_enabled = true
