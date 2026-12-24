@@ -81,14 +81,16 @@ func _on_home_pressed() -> void:
 ## Saves and changes made
 func save_settings():
 	if nickname_changed:
-		if !CheddaBoards.is_logged_in():
-			CheddaBoards.login_anonymous()
-			await CheddaBoards.login_success
+		var new_nickname: String = $ScrollContainer/VBoxContainer/Nickname/LineEdit.text
+		if new_nickname.strip_edges() != "":
+			if !CheddaBoards.is_logged_in():
+				CheddaBoards.login_anonymous()
+				await CheddaBoards.login_success
 
-		GameManager.nickname = $ScrollContainer/VBoxContainer/Nickname/LineEdit.text
-		print(GameManager.nickname)
-		CheddaBoards.change_nickname(GameManager.nickname)
-		FileManager.save_game()
+			GameManager.nickname = new_nickname
+			print(GameManager.nickname)
+			CheddaBoards.change_nickname(GameManager.nickname)
+			FileManager.save_game()
 	if settings_changed:
 		FileManager.save_settings()
 
