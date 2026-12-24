@@ -16,6 +16,7 @@
 [ext_resource type="Script" uid="uid://cfqtlp2b80r4n" path="res://_GameFrame/tutorial_manager.gd" id="10_56ccj"]
 [ext_resource type="PackedScene" uid="uid://bhdbqn4chevmy" path="res://_Components/dictonary_panel.tscn" id="12_arg6f"]
 [ext_resource type="AudioStream" uid="uid://51eehw134jfx" path="res://Audio/Sfx/TMcountdown.wav" id="16_2h1tu"]
+[ext_resource type="AudioStream" uid="uid://dbp4k6jcgf6ws" path="res://Audio/Sfx/button_press.tres" id="17_c54k1"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_b2fto"]
 random_pitch = 1.0174797
@@ -440,6 +441,10 @@ offset_transform_enabled = true
 
 [node name="timedModeStatus" type="AudioStreamPlayer" parent="." unique_id=947573189]
 stream = ExtResource("16_2h1tu")
+bus = &"SFX Bus"
+
+[node name="clickMode" type="AudioStreamPlayer" parent="." unique_id=2127634609]
+stream = ExtResource("17_c54k1")
 bus = &"SFX Bus"
 
 [connection signal="resized" from="." to="." method="_on_resized"]

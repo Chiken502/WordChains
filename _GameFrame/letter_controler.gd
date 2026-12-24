@@ -10,6 +10,8 @@ var last_time_dragging = 0
 var high_offset = 3 if ColorManager.high_contrast else 0
 
 @onready var click_mode_station: Marker2D = $"../Control/Control2/VBoxContainer/Control/ClickModeStation"
+@onready var click_mode_audio: AudioStreamPlayer = $"../clickMode"
+
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
@@ -30,6 +32,8 @@ func _input(event: InputEvent) -> void:
 				letter_being_dragged = null
 		else: # Click Mode On
 			if event.pressed and letter_being_dragged == null:
+				click_mode_audio.play()
+
 				var letter = raycast_check() # Check if a letter is under the mouse
 				if letter: # if so, start dragging
 					letter_being_dragged = letter.get_parent()
@@ -38,6 +42,8 @@ func _input(event: InputEvent) -> void:
 					letter_being_dragged.freeze = true
 					letter_being_dragged.collisiion_enabled = false
 			elif event.pressed and letter_being_dragged != null:
+				click_mode_audio.play()
+
 				letter_being_dragged.freeze = false
 				letter_being_dragged.collisiion_enabled = true
 				
