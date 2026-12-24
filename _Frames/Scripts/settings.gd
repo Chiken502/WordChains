@@ -219,3 +219,16 @@ func _on_high_contrast_pressed() -> void:
 func _on_click_mode_pressed() -> void:
 	settings_changed = true
 	GameManager.click_mode = $ScrollContainer/VBoxContainer/ClickMode/CheckBox.button_pressed
+
+
+func _input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			for hbox: HBoxContainer in [%ScreenShake, %HintFlash, %HighContrast, %ClickMode]:
+				var checkbox: CheckBox = hbox.get_child(1)
+				var mouse_pos = get_global_mouse_position()
+				
+				if hbox.get_global_rect().has_point(mouse_pos):
+					if not checkbox.get_global_rect().has_point(mouse_pos):
+						checkbox.press()
+						break
