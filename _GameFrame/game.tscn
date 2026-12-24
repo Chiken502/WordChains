@@ -259,6 +259,13 @@ offset_transform_enabled = true
 theme_override_constants/separation = -13
 alignment = 1
 
+[node name="Control" type="Control" parent="Control/Control2/VBoxContainer" unique_id=542725333]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ClickModeStation" type="Marker2D" parent="Control/Control2/VBoxContainer/Control" unique_id=723556192]
+position = Vector2(0, -122)
+
 [node name="TargetWord" type="Label" parent="Control/Control2/VBoxContainer" unique_id=2052403758]
 layout_mode = 2
 offset_transform_enabled = true

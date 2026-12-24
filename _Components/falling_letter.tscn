@@ -11,6 +11,19 @@ outline_size = 5
 [sub_resource type="CircleShape2D" id="CircleShape2D_r0wbp"]
 radius = 40.0
 
+[sub_resource type="Gradient" id="Gradient_xa5e0"]
+offsets = PackedFloat32Array(0.7004219, 0.9746835, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.96202534, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bxlu1"]
+gradient = SubResource("Gradient_xa5e0")
+width = 122
+height = 122
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
 [node name="Falling Letter" type="RigidBody2D" unique_id=14734377 groups=["falling letter"]]
 modulate = Color(0.227451, 0.52549, 1, 1)
 contact_monitor = true
@@ -36,3 +49,13 @@ collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1705368897]
 shape = SubResource("CircleShape2D_r0wbp")
+
+[node name="ClickModeRing" type="Sprite2D" parent="." unique_id=702863877]
+visible = false
+texture = SubResource("GradientTexture2D_bxlu1")
+
+[node name="JustRelesed" type="Timer" parent="." unique_id=2075722575]
+wait_time = 0.5
+one_shot = true
+
+[connection signal="timeout" from="JustRelesed" to="." method="_on_just_relesed_timeout"]

@@ -41,7 +41,7 @@ func _on_resized() -> void:
 # handles a falling letter being put into this slot
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.is_in_group("falling letter"):
-		if body.being_dragged:
+		if body.being_dragged || body.just_released:
 			var new_letter = body.letter
 			colliding_body = body
 			letter_changed.emit(self, new_letter)

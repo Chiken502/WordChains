@@ -32,8 +32,21 @@ var letters = [
 	"Z",
 ]
 var letter = "" ## Letter that his node represents
-var being_dragged = false ## True if the player is dragging this node
+var being_dragged = false: ## True if the player is dragging this node
+	set(value):
+		being_dragged = value
+		$ClickModeRing.visible = true if GameManager.click_mode and value else false
+var just_released = false:
+	set(value):
+		if value == true:
+			$JustRelesed.start()
+		just_released = value
 var being_highlighted = false
+
+var collisiion_enabled = true:
+	set(value):
+		collisiion_enabled = value
+		$Area2D/CollisionShape2D.disabled = !value
 
 const COLLISION_THRESHOLD = 20.0 ## Threshold for how big of a collision is need to make a sound.
 const MAX_COLLISION_IMPULSE = 100.0 ## Max size of a collision for sound factor calculation
@@ -213,3 +226,7 @@ func _parent_resized():
 	if global_position.x > game.size.x:
 		game.letter_off_screen(self)
 		queue_free()
+
+
+func _on_just_relesed_timeout() -> void:
+	just_released = false
