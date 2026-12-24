@@ -131,24 +131,26 @@ autowrap_mode = 3
 resize_font_to_fit = true
 maximum_font_size = 30
 
-[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1171764996]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1499705814]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -197.0
-offset_top = -13.5
-offset_right = 197.0
-offset_bottom = 13.5
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_right = -15.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="HBoxContainer" unique_id=1171764996]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_horizontal = 19
+size_flags_vertical = 4
 theme = ExtResource("1_4yvfi")
 value = 50.0
 show_percentage = false
 
-[node name="HBoxContainer" type="HBoxContainer" parent="ProgressBar" unique_id=2016749781]
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/ProgressBar" unique_id=2016749781]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -162,16 +164,16 @@ offset_bottom = -16.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Label" type="Label" parent="ProgressBar/HBoxContainer" unique_id=1644936561]
+[node name="Label" type="Label" parent="HBoxContainer/ProgressBar/HBoxContainer" unique_id=1644936561]
 layout_mode = 2
 text = "LEADERBOARD_LOADING"
 label_settings = ExtResource("3_f07js")
 
-[node name="Label2" type="Label" parent="ProgressBar/HBoxContainer" unique_id=1574491210]
+[node name="Label2" type="Label" parent="HBoxContainer/ProgressBar/HBoxContainer" unique_id=1574491210]
 custom_minimum_size = Vector2(27, 0)
 layout_mode = 2
 text = "..."
 label_settings = ExtResource("3_f07js")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="ProgressBar/HBoxContainer" unique_id=853024742]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="HBoxContainer/ProgressBar/HBoxContainer" unique_id=853024742]
 libraries/ = SubResource("AnimationLibrary_l8oyq")

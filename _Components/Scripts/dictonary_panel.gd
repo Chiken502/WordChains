@@ -2,6 +2,8 @@ extends Control
 
 signal closed
 
+@onready var progress_bar := $HBoxContainer/ProgressBar
+
 var word : String = "Loading":
 	set(value):
 		word = value
@@ -20,11 +22,11 @@ var part_of_speech : String = "Noun":
 var loading : bool = false:
 	set(value):
 		loading = value
-		$ProgressBar.visible = value
+		progress_bar.visible = value
 		if loading:
 			$VBoxContainer.hide()
-			$ProgressBar.fill_mode = ProgressBar.FillMode.FILL_BEGIN_TO_END
-			$ProgressBar.value = 0
+			progress_bar.fill_mode = ProgressBar.FillMode.FILL_BEGIN_TO_END
+			progress_bar.value = 0
 			start_loading()
 		else:
 			stop_loading()
@@ -39,10 +41,10 @@ var _tween : Tween = null
 
 func start_loading():
 	_tween = get_tree().create_tween().set_loops()
-	_tween.tween_property($ProgressBar, "value", 100, 0.75)
-	_tween.tween_callback($ProgressBar.set_fill_mode.bind(ProgressBar.FillMode.FILL_END_TO_BEGIN)).set_delay(0.5)
-	_tween.tween_property($ProgressBar, "value", 0, 0.75)
-	_tween.tween_callback($ProgressBar.set_fill_mode.bind(ProgressBar.FillMode.FILL_BEGIN_TO_END)).set_delay(0.5)
+	_tween.tween_property(progress_bar, "value", 100, 0.75)
+	_tween.tween_callback(progress_bar.set_fill_mode.bind(ProgressBar.FillMode.FILL_END_TO_BEGIN)).set_delay(0.5)
+	_tween.tween_property(progress_bar, "value", 0, 0.75)
+	_tween.tween_callback(progress_bar.set_fill_mode.bind(ProgressBar.FillMode.FILL_BEGIN_TO_END)).set_delay(0.5)
 
 func stop_loading():
 	if _tween:
