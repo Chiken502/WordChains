@@ -303,6 +303,9 @@ func _process(_delta: float) -> void:
 
 	if completed:
 		undo_button.disabled = true
+		%Dictonary.disabled = true
+	else:
+		%Dictonary.disabled = false
 
 	if GameManager.daily_mode:
 		%Hint.disabled = true
