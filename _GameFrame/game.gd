@@ -350,7 +350,6 @@ func _process(_delta: float) -> void:
 			await get_tree().create_timer(1).timeout
 			for child in cw_h_box.get_children():
 				child.success()
-			MusicManager.complete_sound()
 
 			$Control/Control2/VBoxContainer/Hint.text = ""
 
@@ -361,6 +360,9 @@ func _process(_delta: float) -> void:
 
 			if secret_solution:
 				$Control/Control2/VBoxContainer/WrongWord.text = "[wave]" + tr("GAME_SECRET_SOLUTION")
+				MusicManager.special_complete_sound()
+			else:
+				MusicManager.complete_sound()
 
 			await get_tree().create_timer(1).timeout
 

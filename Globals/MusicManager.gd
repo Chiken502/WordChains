@@ -31,6 +31,9 @@ func connect_sound():
 func complete_sound():
 	$Complete.play()
 
+func special_complete_sound():
+	$CompleteSpecial.play()
+
 
 func slide_sound():
 	$Slide.play()

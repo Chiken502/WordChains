@@ -7,6 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://bf62ptypehplv" path="res://Audio/Sfx/connect.tres" id="5_ikyyu"]
 [ext_resource type="AudioStream" uid="uid://bxfa0ji836cfm" path="res://Audio/Sfx/Completion.wav" id="6_58ywj"]
 [ext_resource type="AudioStream" uid="uid://3xdi5itq57ei" path="res://Audio/Sfx/error.wav" id="7_4qjg3"]
+[ext_resource type="AudioStream" uid="uid://dy7as3t6bl4ly" path="res://Audio/Sfx/CompletionSpecial.wav" id="7_dr02p"]
 [ext_resource type="AudioStream" uid="uid://bokxkaurj4tbf" path="res://Audio/Sfx/soundFeedback1.wav" id="8_58ywj"]
 [ext_resource type="AudioStream" uid="uid://cb6t56ih5ggad" path="res://Audio/Sfx/slide.tres" id="8_ikyyu"]
 
@@ -45,6 +46,11 @@ bus = &"SFX Bus"
 
 [node name="Complete" type="AudioStreamPlayer" parent="." unique_id=773588708]
 stream = SubResource("AudioStreamRandomizer_58ywj")
+volume_db = 15.0
+bus = &"SFX Bus"
+
+[node name="CompleteSpecial" type="AudioStreamPlayer" parent="." unique_id=1854747346]
+stream = ExtResource("7_dr02p")
 volume_db = 15.0
 bus = &"SFX Bus"
 
