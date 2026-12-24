@@ -3,7 +3,6 @@ extends Control
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void: # Connect signals for animations
-	MusicManager.scene_loaded()
 	for button in [%Settings, %Play, %Credits, %Stats, %LevelSelect]:
 		button.mouse_entered.connect(_on_control_mouse_entered.bind(button))
 		button.mouse_exited.connect(_on_control_mouse_exited.bind(button))

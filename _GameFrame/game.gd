@@ -69,7 +69,6 @@ const CURRENT_WORD_LETTER = preload("res://_Components/current_word_letter.tscn"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	MusicManager.scene_loaded()
 	get_ready()
 	hints = GameManager.amt_of_hints
 	$Control/Bottom/HBoxContainer/Hint/Panel/Label.text = str(hints)

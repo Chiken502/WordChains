@@ -5,8 +5,6 @@ var mode = "daily"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	MusicManager.scene_loaded()
-	
 	if !GameManager.check_connection():
 		GameManager.daily_mode = false
 		GameManager.timed_mode = false

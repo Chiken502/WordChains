@@ -15,7 +15,6 @@ func _ready() -> void:
 		button.button_down.connect(_on_button_down.bind(button))
 
 	ColorManager.change_color(ColorManager.current_color)
-	MusicManager.scene_loaded()
 
 	# Connect Control animations
 	$VBoxContainer/Title.mouse_entered.connect(_on_control_mouse_entered.bind($VBoxContainer/Title))

@@ -17,7 +17,6 @@ var other_langauges = ["EN", "ES", "DE", "FR"]
 func _ready() -> void:
 	%Version.text = GameManager.current_game_version
 
-	MusicManager.scene_loaded()
 	# Set up option buttons options
 	for colors in ColorManager.colors:
 		$ScrollContainer/VBoxContainer/Color/OptionButton.add_item(tr("COLORS_" + colors[0].to_upper()))
