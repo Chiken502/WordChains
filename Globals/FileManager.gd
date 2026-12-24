@@ -15,7 +15,8 @@ func save_settings():
 		"cameraShake": GameManager.screen_shake_on,
 		"hintFlash": GameManager.hint_flashing,
 		"masterLanguage" : GameManager.master_language,
-		"highContrast" : ColorManager.high_contrast
+		"highContrast" : ColorManager.high_contrast,
+		"clickMode" : GameManager.click_mode
 	}
 
 	settings_file.store_var(settings_data)
@@ -77,6 +78,7 @@ func load_game():
 	
 	GameManager.screen_shake_on = settings_data.get("cameraShake", true)
 	GameManager.hint_flashing = settings_data.get("hintFlash", true)
+	GameManager.click_mode = settings_data.get("clickMode", false)
 	
 	GameManager.master_language = settings_data.get("masterLanguage", "n/a")
 	

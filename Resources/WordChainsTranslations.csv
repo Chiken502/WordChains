@@ -59,6 +59,7 @@ SETTINGS_SOUND,,Sound,Son,Sonido,Audio
 SETTINGS_SCREEN_SHAKE,,Screen Shake,Secousse de l'écran,Vibración de la pantalla,Bildschirmwackeln
 SETTINGS_HINT_FLASHING,,Hint Flashing,Indice clignotant,Indicación parpadeante,Blinkender Hinweis
 SETTINGS_HIGH_CONTRAST,,High Contrast Mode,Mode contraste élevé,Modo de alto contraste,Kontrastreicher Modus
+SETTINGS_CLICK_MODE,,Click Mode,Mode clic,Modo clic,Klick-Modus
 SETTINGS_NOT_SET,,Not set yet,Pas encore défini,Aún no se ha establecido,Noch nicht festgelegt
 SETTINGS_REPLAY_TUTORIAL,,Replay Tutorial,Revoir le tutoriel,Repetir tutorial,Tutorial wiederholen
 SETTINGS_RESET_GAME,,Reset Game,Réinitialiser le jeu,Reiniciar juego,Spiel zurücksetzen

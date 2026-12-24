@@ -38,7 +38,9 @@ func _ready() -> void:
 		%TutorialButton,
 		%ResetButton,
 		%HintFlash,
-		%Language
+		%Language,
+		%HighContrast,
+		%ClickMode
 	]:
 		control.mouse_entered.connect(_on_control_mouse_entered.bind(control))
 		control.mouse_exited.connect(_on_control_mouse_exited.bind(control))
@@ -56,6 +58,7 @@ func _ready() -> void:
 	$ScrollContainer/VBoxContainer/ScreenShake/CheckBox.button_pressed = GameManager.screen_shake_on
 	$ScrollContainer/VBoxContainer/HintFlash/CheckBox.button_pressed = GameManager.hint_flashing
 	$ScrollContainer/VBoxContainer/HighContrast/CheckBox.button_pressed = ColorManager.high_contrast
+	$ScrollContainer/VBoxContainer/ClickMode/CheckBox.button_pressed = GameManager.click_mode
 
 	last_sound_feedback = Time.get_ticks_msec() / 1000.0 + 0.5
 
@@ -209,3 +212,8 @@ func _on_high_contrast_pressed() -> void:
 	settings_changed = true
 	ColorManager.high_contrast = $ScrollContainer/VBoxContainer/HighContrast/CheckBox.button_pressed
 	ColorManager.change_color(ColorManager.current_color)
+
+
+func _on_click_mode_pressed() -> void:
+	settings_changed = true
+	GameManager.click_mode = $ScrollContainer/VBoxContainer/ClickMode/CheckBox.button_pressed
