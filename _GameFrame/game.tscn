@@ -164,7 +164,7 @@ offset_right = 20.0
 offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 25
+theme_override_constants/separation = 60
 alignment = 1
 
 [node name="Undo" type="Button" parent="Control/Bottom/HBoxContainer" unique_id=1860289325]
