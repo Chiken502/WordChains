@@ -1,5 +1,5 @@
 # Word Chains
-current version : v0.7b
+Current version: v0.8b
 
 Word Chains is a word puzzle game made in Godot 4.8. In it you try to reach the target word by changing only one letter at a time. [Play it now on itch.io](https://chicken502.itch.io/word-chains)
 
@@ -21,7 +21,7 @@ Word Chains is a word puzzle game made in Godot 4.8. In it you try to reach the 
 This project was first started back in May of 2025, but once first published, it didn't receive any updates, although it was meant to. The old code can be viewed at https://github.com/Chiken502/Word-Chains. 
 Then in late July of 2026, I decided to come back to this project and I completely reworked most of the code. Since then I've been slowly updating it when I can and hopefully I will finish it this time around. (I'm almost there!) 
 
-So far the code base has been completely reworked, with completely new UI, effects, and music. Then I added more 400 new levels, a level select system, save files, daily puzzles, personal stat pages, a dynamic color swapping system, localization for 4 languages, and much more!
+So far the code base has been completely reworked, with completely new UI, effects, and music. Then I added more 400 new levels, a level select system, save files, daily puzzles, personal stat pages, a dynamic color swapping system, localization for 4 languages, and much more! Go check out the change log below to see everything!
 
 <img src="ExampleImgs/example.gif" height="400" /> <img src="ExampleImgs/levelselect.png" height="400" /> <img src="ExampleImgs/settings.png" height="400"/>
 
@@ -31,6 +31,12 @@ So far the code base has been completely reworked, with completely new UI, effec
 - This project is under 'MIT' License
 
 ## Updates
+### v0.8b, 12/24/26
+- High Contrast Color Mode
+- Click Mode; Click rather than drag letters
+- Tons of new sound effects!
+- Lots of Bug Fixes!
+
 ### v0.7b, 12/20/26
 - Full language support (all the UI is translated)
 - Fixed Daily and Timed Mode bugs
