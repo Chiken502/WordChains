@@ -239,12 +239,16 @@ bg_color = Color(0.447059, 0.690196, 0.992157, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_71mqq"]
 bg_color = Color(0.227451, 0.52549, 1, 1)
-border_width_top = 10
-border_color = Color(0.8, 0.8, 0.8, 0)
+border_width_bottom = 6
+border_color = Color(0.447059, 0.690196, 0.992157, 1)
+border_blend = true
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.15686275)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5lsc"]
 bg_color = Color(0.227451, 0.52549, 1, 1)
