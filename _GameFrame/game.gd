@@ -594,7 +594,7 @@ func _on_resized() -> void:
 func letter_off_screen(letter):
 	var l = letter.letter
 
-	spawn_letter(l, Vector2(get_viewport_rect().size.x, START_Y))
+	spawn_letter(l, Vector2(randf_range(SCREEN_MARGIN, get_viewport_rect().size.x - SCREEN_MARGIN), START_Y))
 
 
 func _on_reset_pressed() -> void:
@@ -607,7 +607,7 @@ func _on_reset_pressed() -> void:
 	for i in range(len(undo_history)):
 		for j in range(len(current_char)):
 			if prev_char[j] != current_char[j]:
-				spawn_letter(current_char[j], Vector2(get_viewport_rect().size.x, START_Y))
+				spawn_letter(current_char[j], Vector2(randf_range(SCREEN_MARGIN, get_viewport_rect().size.x - SCREEN_MARGIN), START_Y))
 				break
 		current_char = prev_char
 		if len(undo_history) > i + 1:
