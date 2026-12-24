@@ -72,6 +72,7 @@ var defult_progress : Dictionary = {
 # Settings Variables
 var screen_shake_on = true ## Controls wether the screen shakes when a word is not in the dictionary
 var hint_flashing = true
+var click_mode = false
 var master_language = "n/a"
 
 var tutorial_mode = false ## True if the player is in the tutorial
